@@ -1,3 +1,5 @@
+/// OBJETIVO DO APLICATIVO \\\
+
 ## Equipe
 
 |               Membro              |           Email           |       GitHub      |
