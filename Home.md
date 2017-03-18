@@ -11,4 +11,4 @@
 |   Kairon Velozo Brito	            |  kairon.vzb@gmail.com  | [@kairon-v](https://github.com/kairon-v) |
 |        Roger da Silva Lenke       |    rogerlenke@gmail.com   |[@Rdlenke](https://github.com/Rdlenke)|
 |    Ronyell Henrique dos Santos    | ronyellhenrique@gmail.com |[@Ronyell](https://github.com/Ronyell)|
-| Thiago Nogueira                   | thiagonf10@gmail.com | [@thiagonf](https://github.com/thiagonf)   |
+| Thiago Nogueira Freire            | thiagonf10@gmail.com | [@thiagonf](https://github.com/thiagonf)   |
