@@ -131,3 +131,9 @@ O sistema tem como objetivo proporcionar uma maneira interativa e simples do usu
 | Confiabilidade  | A aplicação deve usufruir de boas práticas de segurança afim de garantir a proteção de dados dos usuários e a frustração de possíveis ataques de mal-intecionados. |
 | Desempenho      | A aplicação deve oferecer desempenho rápido e satistatório em tarefas que envolvam feedback para o usuário.                                                        |
 | Suportabilidade | A aplicação deve ser compatível com os navegadores mais utilizados no mercado, tais como: Chrome, Firefox, Safari e Opera.                                         |
+
+## 6. Referências
+
+### 6.1. URI Online Judge. Disponível em <[www.urionlinejudge.com.br](www.urionlinejudge.com.br)>. Acesso em: 18/03/2017.
+### 6.2. Hackerrank. Disponível em <[https://www.hackerrank.com/aboutus](https://www.hackerrank.com/aboutus)>. Acesso em: 18/03/2017.
+### 6.3. Codecademy. Disponível em <[https://www.codecademy.com/pt/about](https://www.codecademy.com/pt/about)>. Acesso em: 18/03/2017.
