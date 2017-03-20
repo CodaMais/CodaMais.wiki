@@ -5,7 +5,7 @@
  * [Planejamento da Release](https://github.com/CodaMais/CodaMais/wiki/Planejamento-da-Release)
  * [Folha de Estilo](https://github.com/CodaMais/CodaMais/wiki/Folha-de-Estilo) 
    * [Português](https://github.com/CodaMais/CodaMais/wiki/Folha-de-Estilo)
-   * [Inglês](https://github.com/CodaMais/CodaMais/wiki/Folha-de-Estilo-Ingles) 
+   * [Inglês](https://github.com/CodaMais/CodaMais/wiki/Style-Sheet) 
  * [Plano de Gerenciamento de Ferramentas](https://github.com/CodaMais/CodaMais/wiki/Plano-de-Gerenciamento-de-Ferramentas)
 
 **Sprints**
