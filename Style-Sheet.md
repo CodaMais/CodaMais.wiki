@@ -41,7 +41,7 @@ def function():
 
 ```py
 def function():
-#Do something
+#Do something.
 ```
 * #### 3.5. In the tests, the comment should indicate the expected behavior of the test in a concise manner.
 * #### 3.6. Use TODO comments for code that is temporary, a short-term solution or good enough, but not perfect.
