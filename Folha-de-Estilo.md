@@ -41,19 +41,18 @@ def function():
 
 ### 5. IMPORTS
 * #### 5.1. Os _imports_ devem estar separados nos seguintes grupos:
-- Future	                 ( futuro )
-- Standard library	         ( biblioteca padrão)
-- Third-Party libraries          ( bibliotecas de terceiros)
-- Django 		         ( outros componentes do Django )
-- Local Django    	         ( componentes locais do Django )
-- Try / excepts
+  * Future	                 ( futuro )
+  * Standard library	         ( biblioteca padrão)
+  * Third-Party libraries          ( bibliotecas de terceiros)
+  * Django 		         ( outros componentes do Django )
+  * Local Django    	         ( componentes locais do Django )
+  * Try / excepts
 * #### 5.2. Classifique as linhas de cada grupo em ordem alfabética pelo nome completo do módulo.
 * #### 5.3. Coloque todas as instruções de módulo de importação antes de objetos de importação de módulo em cada seção.
 * #### 5.4. Utilize importações absolutas para outros componentes do Django e importações relativas para componentes locais.
 * #### 5.5. Em cada linha, elenque os itens agrupados com letras maiúsculas  antes dos itens em letras minúsculas.
 * #### 5.6. Linhas longas devem ser quebradas usando parênteses e linhas de continuação separadas por 4 espaços. Inclua uma vírgula à direita após a última importação e coloque o parêntese de fechamento em sua própria linha.
-* #### 5.7. Use uma única linha em branco entre a última importação e qualquer código de nível de módulo e use duas linhas em branco acima da primeira função ou classe.
-* ##### 5.7.1 Exemplo: 
+* #### 5.7. Use uma única linha em branco entre a última importação e qualquer código de nível de módulo e use duas linhas em branco acima da primeira função ou classe.Exemplo: 
 ```python
 # future
 from __future__ import unicode_literals
@@ -127,13 +126,14 @@ class Person(models.Model):
         verbose_name_plural = 'people'
 ```
 * #### 8.3. A ordem de _model inner classes_ e s_tandard methods_ deve ser a seguinte (observando que estes não são todos necessários):
-- Todos os campos de banco de dados
-- Atributos de gerenciador personalizados
-- Classe Meta
-- def __str__()
-- def save()
-- def get_absolute_url()
-- Quaisquer métodos personalizados
+  - Todos os campos de banco de dados
+  - Atributos de gerenciador personalizados
+  - Classe Meta
+  - def __str__()
+  - def save()
+  - def get_absolute_url()
+  - Quaisquer métodos personalizados
+
 * #### 8.4. Se as escolhas forem definidas para um determinado campo de modelo, defina cada escolha como uma tupla de tuplas, com um nome totalmente em maiúscula como um atributo de classe na model.Exemplo:
 ```python
 class MyModel(models.Model):
@@ -145,7 +145,7 @@ class MyModel(models.Model):
     )
 ```
 
-### 9. Use of django.conf.settings
+### 9. Uso do django.conf.settings
 * #### 9.1. Os módulos não devem, em geral, usar configurações armazenadas no django.conf.settings no nível superior (ou seja, avaliado quando o módulo é importado).
 
 ### 10. DIVERSOS
