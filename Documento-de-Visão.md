@@ -102,5 +102,7 @@ HackerRank é uma empresa de tecnologia que se concentra em desafios de programa
 | Kairon Velozo Brito               | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
 | Roger da Silva Lenke              | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
 | Ronyell Henrique dos Santos       | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
-| Thiago Nogueira Freire            | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+| Thiago Nogueira Freire            | Orientador e Avaliador do Projeto e Produto. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+| Maurício Serrano            | Membro da equipe de desenvolvimento. | Acompanhar, avaliar e orientar o desenvolvimento do projeto. |
+| (Coach)            | Orientador do Projeto. | Acompanhar e orientar o desenvolvimento do projeto. |
 
