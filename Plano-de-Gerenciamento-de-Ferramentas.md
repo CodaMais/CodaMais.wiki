@@ -36,7 +36,7 @@ O _hangouts_ é um recurso que permite a interação dos usuários através de v
 
 Será usado para o compartilhamento e armazenamento de arquivos.
 
-### 4. Ferramenta de Versionamento
+### 4. _GitHub_
 
 ![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/github.png)
 
@@ -48,8 +48,22 @@ Para o controle de versão será usada a ferramenta _GitHub_. Além de ser uma p
 
 O _ZenHub_ será a ferramenta para controle e distribuição de _issues_/histórias. Ele oferece um quadro inspirado em _KanBan_ para o gerenciamento do andamento do projeto, possibilita a criação de épicos, pontuação de histórias, acompanhamento do _burning down_, entre outras funcionalidades.
 
-### 6. Editor de Texto
+### 6. Python
 
-### 7. Integração Contínua
+Python é uma linguagem de programação orientada a objeto, de altíssimo nível (VHLL - Very High Level Language), interpretada e dinâmica, muito utilizada em aplicações _web_. 
 
-### 8. Analise de Código
+### 7. Django
+
+Django é um _framework fullstack_ usado para criação de aplicações _web_ utilizando a linguagem Python. O _framework_ adota como padrão de arquitetura o padrão MTV _(Model-Template-View)_.
+
+### 8. Atom
+
+Editor de texto que será utilizado para a criação do código-fonte da aplicação. É um editor de texto criado pelo próprio GitHub. 
+
+### 9. _Travis CI_
+
+O _Travis CI_ oferece serviço de integração contínua em nuvem. O _Travis CI_ é gratuíto para repositórios públicos, é fácil de usar e é integrado com repositórios no _GitHub_. 
+
+### 10. CodeClimate
+
+O _Code Climate_ é uma ferramenta de automatização de código. Ele utiliza a análize estática para gerar relatórios de pontos onde deve-se melhorar o código-fonte. Ele detecta duplicação, más práticas, nível de complexidade, vulnerabilidades, entre outros. Ele utiliza a métrica GPA como forma de indicar a qualidade geral do código da aplicação. O _Code Climate_ também indica o índice de cobertura de testes.
