@@ -65,10 +65,28 @@ Dessa forma, o CodaMais pode ser inserido no contexto do mercado de informação
 | Administrador | Pessoa que administra a plataforma de aprendizado da linguagem C                  | Acrescentar novos exercícios para os estudantes, acrescentar conteúdos para tornar o aprendizado mais completo e eficiente, verificar estudantes mal intencionados nos fóruns de dúvidas e afastá-los. |
 | Estudante     | Pessoa que irá utilizar a plataforma para obter maior conhecimento na linguagem C | Visualizar conteúdos de aprendizado, responder exercícios, sanar dúvidas.                                                                                                                              |
 
-### 3.2. Principais necessidades do usuário
+### 3.2. Principais Necessidades Do Usuário
 
 | Necessidade                                                           | Preocupações                                                   | Solução Proposta                                                                                                                                              | Solução Atual                                                                                                                   |
 |-----------------------------------------------------------------------|----------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
 | Aprender a programar em C de forma interativa                         | Fixar o conhecimento adquirido sobre programação               | Junção de conteúdo teórico e prático em um mesmo ambiente                                                                                                     | Plataformas apenas com teoria ou apenas com prática e sem foco em uma só linguagem.                                             |
 | Exercitar o raciocínio lógico para resolver exercícios de programação | Ajudar o entendimento de problemas de programação              | Obtenção de ajuda para entendimento do problema no próprio exercício ou em um fórum na própria plataforma                                                     | Obtenção de ajuda através de fóruns/sites de terceiros.                                                                         |
 | Praticar de forma constante a programação em Linguagem C              | Oferecer um meio de motivar a prática constante de forma justa | Exercícios avulsos e outras atividades na plataforma, que valem pontos para uma competição saudável entre os estudantes, onde a única linguagem permitida é C | Competição entre os usuários de sites referentes a problemas de programação, que podem ser resolvidos em mais de uma linguagem. |
+
+### 3.3. Ambiente do Usuário
+
+O software deve ser acessado a partir de um dispositivo conectado a internet, utilizando um navegador. A experiência do usuário deve ser similar em qualquer que seja o dispositivo, porém pode ser comprometida pela velocidade da internet.
+
+### 3.4. Alternativas e Competição
+
+#### 3.4.1. Codecademy
+
+É um site que possui uma plataforma interativa online e oferece aulas gratuitas de codificação em linguagens de programação. O serviço funciona de maneira que os usuários avancem nas lições, tendo contato com mais conceitos da linguagem progressivamente.
+
+#### 3.4.2. Hackerrank
+
+HackerRank é uma empresa de tecnologia que se concentra em desafios de programação competitiva para consumidores e empresas. Possui uma comunidade com mais de de mais de um milhão de programadores. Os desafios de programação do HackerRank podem ser resolvidos em uma variedade de linguagens de programação (incluindo Java, C ++, PHP, Python, SQL).
+
+#### 3.4.3. Uri Online Judge
+
+É uma plataforma que tem como finalidade a resolução de problemas e desafios em diferentes linguagens de programação, com formato competitivo. Além disso, existe um modo acadêmico, onde é possível que professores criem disciplinas e listas de exercícios para os alunos.
