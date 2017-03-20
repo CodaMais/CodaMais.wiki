@@ -250,3 +250,6 @@ class MyModel(models.Model):
   * Declarações de importação longas.
   * URL's nos comentários.
   
+### 11. REFERÊNCIAS
+  * [1]: [Django Project Style Guide](https://docs.djangoproject.com/en/1.10/internals/contributing/writing-code/coding-style/)
+  * [2]: [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
