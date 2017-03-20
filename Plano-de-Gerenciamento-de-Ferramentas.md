@@ -4,8 +4,8 @@
 |:---------:|:------:|:-------------:|:-------:|
 |20/03/2017 |  1.0   | Versão Inicial| Igor Gabriel |
 |20/03/2017 |  2.0   | Ferramentas de Comunicação| Igor Gabriel |
-|20/03/2017 |  3.0   | Ferramentas de Versionamento| Igor Gabriel |
-
+|20/03/2017 |  3.0   | GitHub| Igor Gabriel |
+|20/03/2017 |  4.0   | Python, Django, Atom, Travis CI, Code Climate| Igor Gabriel |
 -----
 
 ### 1. Objetivo
@@ -48,15 +48,15 @@ Para o controle de versão será usada a ferramenta _GitHub_. Além de ser uma p
 
 O _ZenHub_ será a ferramenta para controle e distribuição de _issues_/histórias. Ele oferece um quadro inspirado em _KanBan_ para o gerenciamento do andamento do projeto, possibilita a criação de épicos, pontuação de histórias, acompanhamento do _burning down_, entre outras funcionalidades.
 
-### 6. Python
+### 6. _Python_
 
-Python é uma linguagem de programação orientada a objeto, de altíssimo nível (VHLL - Very High Level Language), interpretada e dinâmica, muito utilizada em aplicações _web_. 
+_Python_ é uma linguagem de programação orientada a objeto, de altíssimo nível _(VHLL - Very High Level Language)_, interpretada e dinâmica, muito utilizada em aplicações _web_. 
 
-### 7. Django
+### 7. _Django_
 
-Django é um _framework fullstack_ usado para criação de aplicações _web_ utilizando a linguagem Python. O _framework_ adota como padrão de arquitetura o padrão MTV _(Model-Template-View)_.
+_Django_ é um _framework fullstack_ usado para criação de aplicações _web_ utilizando a linguagem _Python_. O _framework_ adota como padrão de arquitetura o padrão MTV _(Model-Template-View)_.
 
-### 8. Atom
+### 8. _Atom_
 
 Editor de texto que será utilizado para a criação do código-fonte da aplicação. É um editor de texto criado pelo próprio GitHub. 
 
@@ -64,6 +64,6 @@ Editor de texto que será utilizado para a criação do código-fonte da aplica�
 
 O _Travis CI_ oferece serviço de integração contínua em nuvem. O _Travis CI_ é gratuíto para repositórios públicos, é fácil de usar e é integrado com repositórios no _GitHub_. 
 
-### 10. CodeClimate
+### 10. _Code Climate_
 
 O _Code Climate_ é uma ferramenta de automatização de código. Ele utiliza a análize estática para gerar relatórios de pontos onde deve-se melhorar o código-fonte. Ele detecta duplicação, más práticas, nível de complexidade, vulnerabilidades, entre outros. Ele utiliza a métrica GPA como forma de indicar a qualidade geral do código da aplicação. O _Code Climate_ também indica o índice de cobertura de testes.
