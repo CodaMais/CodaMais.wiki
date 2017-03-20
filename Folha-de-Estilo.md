@@ -1,1 +1,156 @@
 Folha de Estilo
+
+### 1. NOMEAÇÃO
+* #### 1.1. Os atributos devem ser nomeados em caixa baixa, com cada palavra separada com um _underscore_ .
+          Exemplo : exemplo_de_variavel
+* #### 1.2. Os atributos devem ter nomes significativos e auto explicativos.
+* #### 1.3. Os métodos e parâmetros devem ser nomeados em caixa baixa, com cada palavra separada com um underscore.
+          Exemplo : exemplo_de_metodo()
+* #### 1.4. O nome do método deve representar claramente o que ele faz.
+* #### 1.5. As classes e interfaces devem ser nomeados com a primeira letra em caixa alta.
+* #### 1.6. Os acrônimos devem ser tratados como palavras.
+
+### 2. FORMATAÇÃO
+* #### 2.1. O código deve ser identado com espaços para identar, utilizando 4 espaços para cada nível de identação.
+* #### 2.2. Os grupos lógicos devem ser separados por uma linha sem nenhum conteúdo.
+
+### 3. COMENTÁRIOS
+* #### 3.1. Os comentários sempre devem possuir o ponto final, ".", no fechamento do comentário.
+* #### 3.2. Os comentários devem estar no mesmo idioma que está sendo utilizada como padrão de desenvolvimento.
+* #### 3.3. O início do comentário deve ser feito com uma letra Maiúscula.
+* #### 3.4. Deve ser usado # para comentários de uma linha e  para comentários com mais de uma linha o comentário deve estar entre as linhas que indicam o início e o fim do comentário ( “”     comentário      “”).
+* ##### 3.4.1 Exemplo 1 : 
+
+```py
+def function():
+    """
+    A test docstring looks like this (#123456).
+    """                  
+ ```
+
+* ##### 3.4.2 Exemplo 2 : 
+
+```py
+def function():
+#Do something
+```
+
+* #### 3.5. Nos testes, o comentário deve indicar o comportamento esperado do teste de forma concisa.
+
+### 4. TESTES
+* #### 4.1. Nos testes deve se usar _assertRaisesMessage()_ em vez de  _assertRaises()_ para que a mensagem de exceção possa ser checada.
+
+### 5. IMPORTS
+* #### 5.1. Os _imports_ devem estar separados nos seguintes grupos:
+- Future	                 ( futuro )
+- Standard library	         ( biblioteca padrão)
+- Third-Party libraries          ( bibliotecas de terceiros)
+- Django 		         ( outros componentes do Django )
+- Local Django    	         ( componentes locais do Django )
+- Try / excepts
+* #### 5.2. Classifique as linhas de cada grupo em ordem alfabética pelo nome completo do módulo.
+* #### 5.3. Coloque todas as instruções de módulo de importação antes de objetos de importação de módulo em cada seção.
+* #### 5.4. Utilize importações absolutas para outros componentes do Django e importações relativas para componentes locais.
+* #### 5.5. Em cada linha, elenque os itens agrupados com letras maiúsculas  antes dos itens em letras minúsculas.
+* #### 5.6. Linhas longas devem ser quebradas usando parênteses e linhas de continuação separadas por 4 espaços. Inclua uma vírgula à direita após a última importação e coloque o parêntese de fechamento em sua própria linha.
+* #### 5.7. Use uma única linha em branco entre a última importação e qualquer código de nível de módulo e use duas linhas em branco acima da primeira função ou classe.
+* ##### 5.7.1 Exemplo: 
+```python
+# future
+from __future__ import unicode_literals
+
+# standard library
+import json
+from itertools import chain
+
+# third-party
+import bcrypt
+
+ Django
+from django.http import Http404
+from django.http.response import (
+    Http404, HttpResponse, HttpResponseNotAllowed, StreamingHttpResponse,
+    cookie,
+)
+
+# local Django
+from .models import LogEntry
+
+# try/except
+try:
+    import yaml
+except ImportError:
+    yaml = None
+
+CONSTANT = 'foo'
+
+
+class Example(object):
+    # ...
+```
+
+* #### 5.9. Utilize importações de conveniência sempre que disponível. Por exemplo, faça :
+```python
+from django.views import View
+```
+####        Em vez de :
+```python
+from django.views.generic.base import View
+```
+
+### 6. ESTILO DO TEMPLATE
+* #### 6.1. Coloque um (e apenas um) espaço entre os colchetes e a informação presente.Exemplo:
+```py
+{{ information }}
+```
+
+### 7. VIEW STYLE
+* #### 7.1. O primeiro parâmetro em uma função de exibição deve ser chamado de _request_.Exemplo:
+```python
+def my_view(request, foo):
+    # ...
+```
+
+### 8. MODEL STYLE
+* #### 8.1. Os nomes dos campos devem ser todos minúsculos, usando _underscores_ em vez de _camelCase_.Exemplo:
+```python
+class Person(models.Model):
+    first_name = models.CharField(max_length=20)
+    last_name = models.CharField(max_length=40)
+```
+* #### 8.2. A classe Meta deve aparecer após a definição dos campos, com uma única linha em branco separando os campos e a definição de classe.Exemplo:
+```python
+class Person(models.Model):
+    first_name = models.CharField(max_length=20)
+    last_name = models.CharField(max_length=40)
+
+    class Meta:
+        verbose_name_plural = 'people'
+```
+* #### 8.3. A ordem de _model inner classes_ e s_tandard methods_ deve ser a seguinte (observando que estes não são todos necessários):
+            ->Todos os campos de banco de dados
+            ->Atributos de gerenciador personalizados
+            ->Classe Meta
+            ->def __str__()
+            ->def save()
+            ->def get_absolute_url()
+            ->Quaisquer métodos personalizados
+* #### 8.4. Se as escolhas forem definidas para um determinado campo de modelo, defina cada escolha como uma tupla de tuplas, com um nome totalmente em maiúscula como um atributo de classe na model.Exemplo:
+```python
+class MyModel(models.Model):
+    DIRECTION_UP = 'U'
+    DIRECTION_DOWN = 'D'
+    DIRECTION_CHOICES = (
+        (DIRECTION_UP, 'Up'),
+        (DIRECTION_DOWN, 'Down'),
+    )
+```
+
+### 9. Use of django.conf.settings
+* #### 9.1. Os módulos não devem, em geral, usar configurações armazenadas no django.conf.settings no nível superior (ou seja, avaliado quando o módulo é importado).
+
+### 10. DIVERSOS
+* #### 10.1. Todas strings devem ser marcadas para poderem ser traduzidas.
+* #### 10.2. Instruções de importação que não são mais usadas devem ser removidas quando o código for alterado.
+* #### 10.3 Se uma importação não utilizada precisa permanecer para compatibilidade com versões anteriores, marque o final dela com # NOQA.
+* #### 10.4. Todos os espaços em branco à direita do código devem ser removidos. 
