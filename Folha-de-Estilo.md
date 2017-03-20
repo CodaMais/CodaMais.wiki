@@ -1,4 +1,3 @@
-Folha de Estilo
 
 ### 1. NOMEAÇÃO
 * #### 1.1. Os atributos devem ser nomeados em caixa baixa, com cada palavra separada com um _underscore_ .
