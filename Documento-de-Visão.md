@@ -90,3 +90,17 @@ HackerRank é uma empresa de tecnologia que se concentra em desafios de programa
 #### 3.4.3. Uri Online Judge
 
 É uma plataforma que tem como finalidade a resolução de problemas e desafios em diferentes linguagens de programação, com formato competitivo. Além disso, existe um modo acadêmico, onde é possível que professores criem disciplinas e listas de exercícios para os alunos.
+
+## 4. Envolvidos
+
+| Nome                              | Descrição                            | Principais Responsabilidades                                              |
+|-----------------------------------|--------------------------------------|---------------------------------------------------------------------------|
+| Allan Jefrey Pereira Nobre        | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+| Hugo Alves dos Santos Barbosa     | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+| Igor Gabriel Marciano Evangelista | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+| João Paulo Nunes Soares           | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+| Kairon Velozo Brito               | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+| Roger da Silva Lenke              | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+| Ronyell Henrique dos Santos       | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+| Thiago Nogueira Freire            | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+
