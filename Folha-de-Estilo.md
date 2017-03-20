@@ -30,20 +30,20 @@ Menu
 * #### 1.6. Os acrônimos devem ser tratados como palavras.
 
 ### 2. FORMATAÇÃO
-* #### 2.1. O código deve ser identado com espaços para identar, utilizando 4 espaços para cada nível de identação.
+* #### 2.1. O código deve ser identado com espaços, utilizando 4 espaços para cada nível de identação.
 * #### 2.2. Os grupos lógicos devem ser separados por uma linha sem nenhum conteúdo.
 
 ### 3. COMENTÁRIOS
 * #### 3.1. Os comentários sempre devem possuir o ponto final, ".", no fechamento do comentário.
 * #### 3.2. Os comentários devem estar no mesmo idioma que está sendo utilizada como padrão de desenvolvimento.
 * #### 3.3. O início do comentário deve ser feito com uma letra Maiúscula.
-* #### 3.4. Deve ser usado # para comentários de uma linha e  para comentários com mais de uma linha o comentário deve estar entre as linhas que indicam o início e o fim do comentário ( “”     comentário      “”).
+* #### 3.4. Deve ser usado # para comentários de uma linha e  para comentários com mais de uma linha o comentário deve estar entre as aspas que indicam o início e o fim do comentário.
 * ##### 3.4.1 Exemplo 1 : 
 
 ```py
 def function():
     """
-    A test docstring looks like this (#123456).
+    A test docstring looks like this.
     """                  
  ```
 
@@ -59,7 +59,7 @@ def function():
 * #### 3.7. TODO's deve incluir a sequência TODO em caixa alta, seguido pelo nome da pessoa que melhor pode fornecer contexto sobre o problema referenciado pelo TODO, entre parênteses.Exemplo:
 
 ```py
-# TODO(Nome) Mudar esse formato de cálculo.
+# TODO(João) Mudar esse formato de cálculo.
 ```
 
 ### 4. TESTES
@@ -208,7 +208,7 @@ class MyModel(models.Model):
     )
 ```
 
-### 9. Uso do django.conf.settings
+### 9. Uso do `django.conf.settings`
 * #### 9.1. Os módulos não devem, em geral, usar configurações armazenadas no django.conf.settings no nível superior (ou seja, avaliado quando o módulo é importado).
 
 ### 10. Estruturas de Decisão
