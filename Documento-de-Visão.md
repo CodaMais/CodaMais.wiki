@@ -12,7 +12,7 @@
 | 18/03/2017 | 1.7    | Recursos.                                                                | Kairon Velozo                           |
 | 18/03/2017 | 1.8    | Envolvidos.                                                              | João Paulo                              |
 | 19/03/2017 | 1.9    | Oportunidade de Negócios, Sentença de Posição do Produto e Complementos. | Allan Jefrey                            |
-
+| 20/03/2017 | 2.0    | Requisitos Não Funcionas. | Kairon Velozo                            |
 ## 1. Introdução
 
 ### 1.1. Objetivos
@@ -106,3 +106,28 @@ HackerRank é uma empresa de tecnologia que se concentra em desafios de programa
 | Maurício Serrano            | Membro da equipe de desenvolvimento. | Acompanhar, avaliar e orientar o desenvolvimento do projeto. |
 | (Coach)            | Orientador do Projeto. | Acompanhar e orientar o desenvolvimento do projeto. |
 
+## 5. Visão Geral do Produto
+
+### 5.1. Pespectiva do Produto
+
+O sistema tem como objetivo proporcionar uma maneira interativa e simples do usuário aprender a lógica de programação e as estruturas da linguagem C de maneira gamificada, o que permite que esse aprendizado seja menos árduo e mais interessante.
+
+### 5.2. Recursos do Produto
+
+| Gerenciar perfil de usuário  | O recurso permitirá o cadastro do usuário através dados como email e senha. O usuário também terá a possibilidade de acessar a área restrita utilizando seus dados de acesso pessoais.                                                                                                                  |   |
+|------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|
+| Postar no fórum              | Possibilita a postagem de dúvidas sobre o conteúdo proposto na plataforma pelo usuário. O recurso proporciona uma maior interação entre os usuários da plataforma.                                                                                                                                      |   |
+| Visualizar conteúdo          | Este recurso permite a visualização de conteúdos da plataforma pelo usuário cadastro. Estes recursos poderão ser textos explicativos, imagens para auxílio à compreensão do conteúdo e vídeos relacionados com o tema.                                                                                  |   |
+| Visualizar exercícios        | Através de recurso os usuários da plataforma poderão visualizar os exercícios relacionados ao tópico estudado.                                                                                                                                                                                          |   |
+| Submeter exercícios          | A funcionalidade permitirá que os usuários submeta suas soluções aos exercícios propostos nos conteúdos. Além disso, o usuário poderá obter um feedback sobre a solução enviada.                                                                                                                        |   |
+| Obter ajuda sobre exercícios | Com esse recurso o usuário pode obter dicas sobre como solucionar exercícios, caso necessite.                                                                                                                                                                                                           |   |
+| Obter achievements           | Este recurso está relacionado à proposta de gamificação. Esta funcionalidade permitirá que o usuário obtenha achievements levando em consideração o seu engajamento com o conteúdo plataforma. Os achievements poderão ser obtidos também pelo o tempo de participação e interação com outros usuários. |   |
+| Ranking de Usuários          | Esta funcionalidade também está envolvida com a proposta de gamificação. Os usuários serão ranqueados levando em consideração os pontos obtidos durante a realização de diversas atividades disponíveis na plataforma, sejam elas teóricas ou práticas.                                                 |   |
+
+### 5.3. Requisitos Não Funcionais
+
+| Usabilidade     | A aplicação deve oferecer uma interface moderna e simples de ser utilizada, possibilitando uma boa experiência de uso ao usuário.                                  |
+|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Confiabilidade  | A aplicação deve usufruir de boas práticas de segurança afim de garantir a proteção de dados dos usuários e a frustração de possíveis ataques de mal-intecionados. |
+| Desempenho      | A aplicação deve oferecer desempenho rápido e satistatório em tarefas que envolvam feedback para o usuário.                                                        |
+| Suportabilidade | A aplicação deve ser compatível com os navegadores mais utilizados no mercado, tais como: Chrome, Firefox, Safari e Opera.                                         |
