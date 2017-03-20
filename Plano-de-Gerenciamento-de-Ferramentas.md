@@ -3,6 +3,8 @@
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
 |20/03/2017 |  1.0   | Versão Inicial| Igor Gabriel |
+|20/03/2017 |  2.0   | Ferramentas de Comunicação| Igor Gabriel |
+|20/03/2017 |  3.0   | Ferramentas de Versionamento| Igor Gabriel |
 
 -----
 
@@ -31,3 +33,13 @@ Será usado para o compartilhamento e armazenamento de arquivos.
 ### 4. Ferramenta de Versionamento
 
 Para o controle de versão será usada a ferramenta _GitHub_. Além de ser uma plataforma bem completa, existem diversas ferramentas de integração que facilita o desenvolvimento, como o _ZenHub_.  
+
+### 5. Distribuição de Tarefas/ _KanBan_
+
+O _ZenHub_ será a ferramenta para controle e distribuição de _issues_/histórias. Ele oferece um quadro inspirado em _KanBan_ para o gerenciamento do andamento do projeto, possibilita a criação de épicos, pontuação de histórias, acompanhamento do _burning down_, entre outras funcionalidades.
+
+### 6. Editor de Texto
+
+### 7. Integração Contínua
+
+### 8. Analise de Código
