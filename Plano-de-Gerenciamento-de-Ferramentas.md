@@ -5,7 +5,7 @@
 |20/03/2017 |  1.0   | Versão Inicial| Igor Gabriel |
 |20/03/2017 |  2.0   | Ferramentas de Comunicação| Igor Gabriel |
 |20/03/2017 |  3.0   | GitHub| Igor Gabriel |
-|20/03/2017 |  4.0   | Python, Django, Atom, Travis CI, Code Climate| Igor Gabriel |
+|20/03/2017 |  4.0   | Python, Django, Atom, Travis CI, Code Climate| Ronyell Henrique |
 -----
 
 ### 1. Objetivo
