@@ -235,3 +235,7 @@ class MyModel(models.Model):
 * #### 11.5. The maximum length of the line is 80 characters. The exceptions are:
    * Long import declarations.
    * URL's in comments.
+
+### 11. REFERENCES
+  * [1]: [Django Project Style Guide](https://docs.djangoproject.com/en/1.10/internals/contributing/writing-code/coding-style/)
+  * [2]: [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
