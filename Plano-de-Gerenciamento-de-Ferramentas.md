@@ -20,7 +20,7 @@ O plano de gerenciamento de ferramenta busca assegurar que a equipe esteja alinh
 
 #### 3.1 _Telegram_
 
-![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/telegram_logo.png)
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/telegram.png)
 
 _Telegram_ é um aplicativo para troca de mensagens, permitindo envio e recebimento de conteúdos em texto, vídeo, áudio e imagem. Além da versão para _smartphone_ é possível usa-lo em _browsers_, o que acaba facilitando a integração entre os membros do projeto.
 
@@ -50,20 +50,30 @@ O _ZenHub_ será a ferramenta para controle e distribuição de _issues_/histór
 
 ### 6. _Python_
 
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/python.png)
+
 _Python_ é uma linguagem de programação orientada a objeto, de altíssimo nível _(VHLL - Very High Level Language)_, interpretada e dinâmica, muito utilizada em aplicações _web_. 
 
 ### 7. _Django_
+
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/django.png)
 
 _Django_ é um _framework fullstack_ usado para criação de aplicações _web_ utilizando a linguagem _Python_. O _framework_ adota como padrão de arquitetura o padrão MTV _(Model-Template-View)_.
 
 ### 8. _Atom_
 
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/atom-editor.png)
+
 Editor de texto que será utilizado para a criação do código-fonte da aplicação. É um editor de texto criado pelo próprio GitHub. 
 
 ### 9. _Travis CI_
 
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/travis.png)
+
 O _Travis CI_ oferece serviço de integração contínua em nuvem. O _Travis CI_ é gratuíto para repositórios públicos, é fácil de usar e é integrado com repositórios no _GitHub_. 
 
 ### 10. _Code Climate_
+
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/code-climate.png)
 
 O _Code Climate_ é uma ferramenta de automatização de código. Ele utiliza a análize estática para gerar relatórios de pontos onde deve-se melhorar o código-fonte. Ele detecta duplicação, más práticas, nível de complexidade, vulnerabilidades, entre outros. Ele utiliza a métrica GPA como forma de indicar a qualidade geral do código da aplicação. O _Code Climate_ também indica o índice de cobertura de testes.
