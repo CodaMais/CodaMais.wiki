@@ -29,7 +29,7 @@ Este documento contém detalhes a respeito das características do sistema a ser
 
 A organização se dá da seguinte forma: inicialmente estão esclarecidas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. Posteriormente, são apresentados os recursos do produto e suas funcionalidades.
 
-## Posicionamento
+## 2. Posicionamento
 
 ### 2.1. Oportunidade de Negócios
 
@@ -37,7 +37,7 @@ O modelo tradicional de estudo, onde o professor expõe o conteúdo e o aluno  s
 
 Dessa forma, o CodaMais pode ser inserido no contexto do mercado de informação, de modo a apresentar conteúdos seguros, teoria e prática em um só lugar, uma forma de aprendizado independente e eficiente, bem como meios para manter o estudante interessado no conhecimento e constantemente praticando a programação em linguagem C para solucionar problemas lógicos que podem auxiliá-lo em problemas reais do dia a dia.
 
-### 2.2 Descrição do Problema
+### 2.2. Descrição do Problema
 
 | O problema seria        | A dificuldade em aprender e exercitar o uso da linguagem C das formas tradicionais,                                                                                                              |
 |-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -45,7 +45,7 @@ Dessa forma, o CodaMais pode ser inserido no contexto do mercado de informação
 | cujo impacto é          | o baixo rendimento no aprendizado da linguagem, tanto de forma independente quanto acadêmica                                                                                                     |
 | e uma boa solução seria | um software interativo que auxíliem os estudantes no aprendizado da linguagem C de uma forma intuitiva e simples, utilizando técnicas de gamificação para alcançar esse objetivo eficientemente. |
 
-### 2.3 Sentença de Posição do Produto
+### 2.3. Sentença de Posição do Produto
 
 | Para          | estudantes independentes                                                                                                                                                                                                                                                                                                                                                  |
 |---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -55,3 +55,20 @@ Dessa forma, o CodaMais pode ser inserido no contexto do mercado de informação
 | diferente de  | outros sites e ferramentas (Uri Online Judge, Codecademy, Hackerrank) que oferecem, em sua maioria, somente prática ou somente conteúdo em várias linguagens,                                                                                                                                                                                                             |
 | nosso produto | é focado no aprendizado grátis e eficiente da Linguagem C, unindo teoria - fonte de informação segura - e prática - exercícios de fixação e avulsos para manter a prática constante - em uma só plataforma, onde o estudante é estimulado por meio de técnicas de gamificação a solucionar problemas lógicos que fortalecem a noção de algoritmos e percepção de padrões. |
 
+
+## 3. Descrição do Usuário
+
+### 3.1. Usuário
+
+| Nome          | Descrição                                                                         | Responsabilidade                                                                                                                                                                                       |
+|---------------|-----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Administrador | Pessoa que administra a plataforma de aprendizado da linguagem C                  | Acrescentar novos exercícios para os estudantes, acrescentar conteúdos para tornar o aprendizado mais completo e eficiente, verificar estudantes mal intencionados nos fóruns de dúvidas e afastá-los. |
+| Estudante     | Pessoa que irá utilizar a plataforma para obter maior conhecimento na linguagem C | Visualizar conteúdos de aprendizado, responder exercícios, sanar dúvidas.                                                                                                                              |
+
+### 3.2. Principais necessidades do usuário
+
+| Necessidade                                                           | Preocupações                                                   | Solução Proposta                                                                                                                                              | Solução Atual                                                                                                                   |
+|-----------------------------------------------------------------------|----------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| Aprender a programar em C de forma interativa                         | Fixar o conhecimento adquirido sobre programação               | Junção de conteúdo teórico e prático em um mesmo ambiente                                                                                                     | Plataformas apenas com teoria ou apenas com prática e sem foco em uma só linguagem.                                             |
+| Exercitar o raciocínio lógico para resolver exercícios de programação | Ajudar o entendimento de problemas de programação              | Obtenção de ajuda para entendimento do problema no próprio exercício ou em um fórum na própria plataforma                                                     | Obtenção de ajuda através de fóruns/sites de terceiros.                                                                         |
+| Praticar de forma constante a programação em Linguagem C              | Oferecer um meio de motivar a prática constante de forma justa | Exercícios avulsos e outras atividades na plataforma, que valem pontos para uma competição saudável entre os estudantes, onde a única linguagem permitida é C | Competição entre os usuários de sites referentes a problemas de programação, que podem ser resolvidos em mais de uma linguagem. |
