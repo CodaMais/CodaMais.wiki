@@ -128,13 +128,13 @@ class Person(models.Model):
         verbose_name_plural = 'people'
 ```
 * #### 8.3. A ordem de _model inner classes_ e s_tandard methods_ deve ser a seguinte (observando que estes não são todos necessários):
-            ->Todos os campos de banco de dados
-            ->Atributos de gerenciador personalizados
-            ->Classe Meta
-            ->def __str__()
-            ->def save()
-            ->def get_absolute_url()
-            ->Quaisquer métodos personalizados
+- Todos os campos de banco de dados
+- Atributos de gerenciador personalizados
+- Classe Meta
+- def __str__()
+- def save()
+- def get_absolute_url()
+- Quaisquer métodos personalizados
 * #### 8.4. Se as escolhas forem definidas para um determinado campo de modelo, defina cada escolha como uma tupla de tuplas, com um nome totalmente em maiúscula como um atributo de classe na model.Exemplo:
 ```python
 class MyModel(models.Model):
