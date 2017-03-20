@@ -1,4 +1,21 @@
+### Histórico de Revisões
+|    Data    |  Versão  |          Descrição          |     Autor     |
+|:----------:|:--------:|:---------------------------:|:-------------:|
+| 19/03/2017 |   1.0    |      Início do documento    |  João Paulo   |
+| 19/03/2017 |   2.0    |  Construção do Documento    |  João Paulo   |
+| 20/03/2017 |   3.0    |  Ajuste do Documento    |  João Paulo   |
+-----
+Menu   
+[1. Nomeação](#1-nomeação)   
+[2. Formatação](#2-formatação)    
+[3. Comentários](#3-comentários)    
+[4. Teste](#4-teste)   
+[5. Imports](#5-imports)   
+[6. Estilo do Template](#6-estilo-do-template)   
+[7. View Style](#7-view-style)   
+[8. Model Style](#8-model-style)   
 
+------------------------------------------------------------------------
 ### 1. NOMEAÇÃO
 * #### 1.1. Os atributos devem ser nomeados em caixa baixa, com cada palavra separada com um _underscore_ .
           Exemplo : exemplo_de_variavel
@@ -97,26 +114,44 @@ from django.views.generic.base import View
 ```
 
 ### 6. ESTILO DO TEMPLATE
-* #### 6.1. Coloque um (e apenas um) espaço entre os colchetes e a informação presente.Exemplo:
+* #### 6.1. Coloque um (e apenas um) espaço entre os colchetes e a informação presente.Faça isso:
 ```py
 {{ information }}
 ```
+Em vez de :
+```py
+{{information}}
+```
 
 ### 7. VIEW STYLE
-* #### 7.1. O primeiro parâmetro em uma função de exibição deve ser chamado de _request_.Exemplo:
+* #### 7.1. O primeiro parâmetro em uma função de exibição deve ser chamado de _request_.Faça isso:
 ```python
 def my_view(request, foo):
     # ...
 ```
+Em vez de : 
+```python
+def my_view(req, foo):
+    # ...
+```
 
 ### 8. MODEL STYLE
-* #### 8.1. Os nomes dos campos devem ser todos minúsculos, usando _underscores_ em vez de _camelCase_.Exemplo:
+* #### 8.1. Os nomes dos campos devem ser minúsculos, usando _underscores_ em vez de _camelCase_.Exemplo:
+Faça isso:
 ```python
 class Person(models.Model):
     first_name = models.CharField(max_length=20)
     last_name = models.CharField(max_length=40)
 ```
+Em vez de: 
+```python
+class Person(models.Model):
+    First_name = models.CharField(max_length=20)
+    Last_name = models.CharField(max_length=40)
+```
+
 * #### 8.2. A classe Meta deve aparecer após a definição dos campos, com uma única linha em branco separando os campos e a definição de classe.Exemplo:
+Faça isso: 
 ```python
 class Person(models.Model):
     first_name = models.CharField(max_length=20)
@@ -125,6 +160,25 @@ class Person(models.Model):
     class Meta:
         verbose_name_plural = 'people'
 ```
+Em vez de:
+```python
+class Person(models.Model):
+    first_name = models.CharField(max_length=20)
+    last_name = models.CharField(max_length=40)
+    class Meta:
+        verbose_name_plural = 'people'
+```
+
+Não faça isso também:
+```python
+class Person(models.Model):
+    class Meta:
+        verbose_name_plural = 'people'
+
+    first_name = models.CharField(max_length=20)
+    last_name = models.CharField(max_length=40)
+```
+
 * #### 8.3. A ordem de _model inner classes_ e s_tandard methods_ deve ser a seguinte (observando que estes não são todos necessários):
   - Todos os campos de banco de dados
   - Atributos de gerenciador personalizados
