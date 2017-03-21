@@ -5,6 +5,7 @@
 | 20/03/2017 | 1.2 | Metodologias Utilizadas (Scrum) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.3 | Eventos (Sprint) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.4 | Eventos (Daily Scrum) | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 1.5 | Eventos (Sprint Planning Meeting) | Roger Lenke, Allan Jefrey |
 
 ------------------------------------
 
