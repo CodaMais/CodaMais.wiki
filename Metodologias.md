@@ -10,6 +10,7 @@
 | 20/03/2017 | 1.7 | Papéis (Product Owner) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.8 | Papéis (Scrum Team) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.9 | Eventos (Sprint Review Meeting) | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 2.0 | Eventos (Sprint Retrospective) | Roger Lenke, Allan Jefrey |
 
 ------------------------------------
 
@@ -35,7 +36,7 @@ O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além diss
 
 #### 2.1.1 **Papéis**
 
-* _**Scrum Master:**_  O *scrum master* é o responsável por assegurar que a equipe siga as práticas da metodologia, removendo os obstáculos que atrapalham a produtividade da equipe. Ele deve facilitar a realização das reuniões, o contato com os interessados no projeto e manter as informações sobre o projeto organizadas e disponíveis para o time. No projeto CodaMais, o *scrum master* muda a cada *sprint*,sendo ele o responsável por garantir a realização de todos os eventos e por organizar a lista de atividades e seu progresso. Também é sua responsabilidade analisar o código que está sendo desenvolvido, verificando se cada *pull request* atende à política de aprovação de código descrita no [Plano de Gerenciamento e Configuração de Software][Plano de Gerenciamento e Configuração de Software].
+* _**Scrum Master:**_  O *scrum master* é o responsável por assegurar que a equipe siga as práticas da metodologia, removendo os obstáculos que atrapalham a produtividade da equipe. Ele deve facilitar a realização das reuniões, o contato com os interessados no projeto e manter as informações sobre o projeto organizadas e disponíveis para o time. No projeto CodaMais, o *scrum master* muda a cada *sprint*, sendo ele o responsável por garantir a realização de todos os eventos e por organizar a lista de atividades e seu progresso. Também é sua responsabilidade analisar o código que está sendo desenvolvido, verificando se cada *pull request* atende à política de aprovação de código descrita no [Plano de Gerenciamento e Configuração de Software][Plano de Gerenciamento e Configuração de Software]. Ele também deve documentar, as informações relevantes do planejamento e os resultados de cada ciclo de desenvolvimento.
 
 * _**Product Owner:**_ O *product owner* é quem possui conhecimento sobre o negócio no qual o projeto está inserido. É ele que descreve os requisitos que o projeto deve cumprir, priorizando cada uma das funcionalidades do produto. Normalmente esse papel é realizado pelo cliente, ou um intermediário entre o cliente e a equipe de desenvolvimento. Porém, como o CodaMais não possui cliente, a equipe de desenvolvimento considerou este papel irrelevante para o projeto, sendo a própria equipe responsável por definir os requisitos e priorizá-los.
 
@@ -50,6 +51,8 @@ O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além diss
 * _**Sprint Planning Meeting:**_ A reunião de planejamento da *sprint* acontece no início de cada uma delas. Nesta reunião, o *Product Owner* prioriza quais funcionalidades que irão ser desenvolvidas. Porém, como foi decidido que este papel não seria adotado no projeto, a responsabilidade da priorização foi transferida para o time de desenvolvimento. A **sprint review meeting** é realizada presencialmente, porém, a equipe de desenvolvimento definiu que a reunião pode ser realizada remotamente caso seja necessário.
 
 * _**Sprint Review Meeting:**_ Esta reunião é realizada no fim de cada sprint, onde o *scrum team* mostra quais foram as funcionalidades desenvolvidas durante a *sprint*, e quais metas foram alcançadas. Normalmente a **sprint review meeting** é realizada presencialmente, porém, a equipe de desenvolvimento definiu que a reunião pode ser realizada remotamente caso seja necessário.
+
+* _**Sprint Retrospective:**_ É uma reunião realizada ao final da *sprint*, onde a equipe identifica o que funcionou, quais foram os pontos positivos e quais foram os pontos negativos.
 
 [CodaMais]:https://github.com/CodaMais/CodaMais/wiki
 [Plano de Gerenciamento de Ferramentas]:https://github.com/CodaMais/CodaMais/wiki/Plano-de-Gerenciamento-de-Ferramentas
