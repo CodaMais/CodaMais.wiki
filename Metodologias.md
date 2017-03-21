@@ -17,3 +17,9 @@ Este documento tem como objetivo explicar as metodologias utilizadas no projeto 
 ## **2. Metodologias utilizadas**
 
 As metodologias aqui descritas foram escolhidas em conjunto pela equipe de desenvolvimento, de modo a atender as necessidades do projeto. Tais processos foram adaptados para melhor se adequarem à realidade dos desenvolvedores, levando em consideração os aspectos avaliados na disciplina de Técnicas de Programação.
+
+### **2.1 Scrum**
+
+*Scrum* é uma metodologia ágil para gerenciamento de projetos. Nela, os projetos são divididos em várias funcionalidades, as quais são desenvolvidas durante um período de tempo determinado.
+
+O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além disso, a metodologia é adequada ao tamanho do projeto e à quantidade de integrantes da equipe.
