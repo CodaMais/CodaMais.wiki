@@ -1,6 +1,9 @@
 | Data | Versão | Descrição | Autor |
 |:-------:|:--------:|:------:|:-------:|
 | 20/03/2017 | 1.0 | Introdução | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 1.1 | Metodologias Utilizadas | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 1.2 | Metodologias Utilizadas (Scrum) | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 1.3 | Eventos (Sprint) | Roger Lenke, Allan Jefrey |
 
 ------------------------------------
 
@@ -23,3 +26,10 @@ As metodologias aqui descritas foram escolhidas em conjunto pela equipe de desen
 *Scrum* é uma metodologia ágil para gerenciamento de projetos. Nela, os projetos são divididos em várias funcionalidades, as quais são desenvolvidas durante um período de tempo determinado.
 
 O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além disso, a metodologia é adequada ao tamanho do projeto e à quantidade de integrantes da equipe.
+
+#### 2.1.2 **Eventos**
+
+* _**Sprint:**_ Uma *sprint* é, no *scrum*, um ciclo de desenvolvimento de tempo determinado, onde as funcionalidades de um projeto são, de fato, desenvolvidas. Para o *CodaMais*, o tempo de cada sprint foi definido para duas semanas. Esse tempo foi escolhido pela equipe, porque uma sprint mais longa possibilita um maior estudo da linguagem na qual o projeto irá ser realizado, além de permitir uma adaptação segura dos membros à forma como a equipe funciona.
+
+
+[CodaMais]:https://github.com/CodaMais/CodaMais/wiki
