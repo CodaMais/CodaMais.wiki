@@ -12,6 +12,7 @@
 | 20/03/2017 | 1.9 | Eventos (Sprint Review Meeting) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 2.0 | Eventos (Sprint Retrospective) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 2.1 | Artefatos (Product Backlog, Sprint Backlog) | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 2.2 | Metodologias Utilizadas (XP) | Roger Lenke, Allan Jefrey |
 
 ------------------------------------
 
@@ -60,6 +61,11 @@ O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além diss
 * _**Product Backlog:**_ É uma lista das funcionalidades que irão ser desenvolvidas no projeto, definidas e priorizadas pelo *product owner*. No CodaMais, este *backlog* será feito por completo pelo *scrum team* na fase de planejamento, já que o escopo é bem definido e o papel de *product owner* não foi utilizado.
 
 * _**Sprint Backlog:**_ Este *backlog* é originado da reunião de planejamento da *sprint*, onde são definidas quais funcionalidades serão construídas ao longo do ciclo de desenvolvimento, seguindo a ordem de prioridade escolhida pelo *scrum team*.
+
+### **2.2 eXtreme Programming (XP)**
+
+*eXtreme Programming* é uma metodologia de desenvolvimento de software que tem como objetivo criar produtos com uma maior qualidade. Muitas das regras desta metodologia são similares aos eventos utilizados no *scrum* e se relacionam com boas práticas de programação. Assim, o objetivo da disciplina pode ser alcançado de maneira mais eficiente.
+
 
 [CodaMais]:https://github.com/CodaMais/CodaMais/wiki
 [Plano de Gerenciamento de Ferramentas]:https://github.com/CodaMais/CodaMais/wiki/Plano-de-Gerenciamento-de-Ferramentas
