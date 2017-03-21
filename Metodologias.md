@@ -7,6 +7,7 @@
 | 20/03/2017 | 1.4 | Eventos (Daily Scrum) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.5 | Eventos (Sprint Planning Meeting) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.6 | Papéis (Scrum Master) | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 1.7 | Papéis (Product Owner) | Roger Lenke, Allan Jefrey |
 
 ------------------------------------
 
@@ -32,7 +33,9 @@ O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além diss
 
 #### 2.1.1 **Papéis**
 
-* _**Scrum Master:**_  O *scrum master* é o responsável por assegurar que a equipe siga as práticas da metodologia, removendo os obstáculos que atrapalham a produtividade da equipe. Ele deve facilitar a realização das reuniões, o contato com os interessados no projeto e manter as informações sobre o projeto organizadas e disponíveis para o time. No projeto CodaMais, o scrum master é responsável por garantir a realização de todos os eventos e por organizar a lista de atividades e seu progresso. Também é responsabilidade dele analisar o código que está sendo desenvolvido, verificando se cada *pull request* atende à política de aprovação de código descrita no [Plano de Gerenciamento e Configuração de Software][Plano de Gerenciamento e Configuração de Software].
+* _**Scrum Master:**_  O *scrum master* é o responsável por assegurar que a equipe siga as práticas da metodologia, removendo os obstáculos que atrapalham a produtividade da equipe. Ele deve facilitar a realização das reuniões, o contato com os interessados no projeto e manter as informações sobre o projeto organizadas e disponíveis para o time. No projeto CodaMais, o *scrum master* muda a cada *sprint*,sendo ele o responsável por garantir a realização de todos os eventos e por organizar a lista de atividades e seu progresso. Também é sua responsabilidade analisar o código que está sendo desenvolvido, verificando se cada *pull request* atende à política de aprovação de código descrita no [Plano de Gerenciamento e Configuração de Software][Plano de Gerenciamento e Configuração de Software].
+
+* _**Product Owner:**_ O *product owner* é quem possui conhecimento sobre o negócio no qual o projeto está inserido. É ele que descreve os requisitos que o projeto deve cumprir, priorizando cada uma das funcionalidades do produto. Normalmente esse papel é realizado pelo cliente, ou um intermediário entre o cliente e a equipe de desenvolvimento. Porém, como o CodaMais não possui cliente, a equipe de desenvolvimento considerou este papel irrelevante para o projeto, sendo a própria equipe responsável por definir os requisitos e priorizá-los.
 
 #### 2.1.2 **Eventos**
 
