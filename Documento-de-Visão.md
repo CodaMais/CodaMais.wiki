@@ -14,7 +14,7 @@
 | 19/03/2017 | 1.9    | Oportunidade de Negócios, Sentença de Posição do Produto e Complementos. | Allan Jefrey                            |
 | 20/03/2017 | 2.0    | Requisitos Não Funcionais. | Kairon Velozo                            |
 
-## Índice
+## Sumário
 
 [1. Introdução](#1-introdução)  
 &nbsp;&nbsp;[1.1. Objetivos](#11-objetivos)  
