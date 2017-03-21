@@ -1,4 +1,4 @@
-### Histórico de Versões
+## Histórico de Revisões
 
 | Data | Versão | Descrição | Autor |
 |:-------:|:--------:|:------:|:-------:|
@@ -23,6 +23,8 @@
 
 [1. Introdução](#1-introdução)  
 [2. Metodologias Utilizadas](#2-metodologias-utilizadas)  
+&nbsp;&nbsp;[2.1 Scrum](#21-scrum)  
+&nbsp;&nbsp;[2.2 eXtreme Programming (XP)](#22-extreme-programming-xp)
 
 ------------------------------------
 ## **1. Introdução**
