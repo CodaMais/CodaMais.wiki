@@ -37,7 +37,7 @@ As metodologias aqui descritas foram escolhidas em conjunto pela equipe de desen
 
 *Scrum* é uma metodologia ágil para gerenciamento de projetos. Nela, os projetos são divididos em várias funcionalidades, as quais são desenvolvidas durante um período de tempo determinado.
 
-O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além disso, a metodologia é adequada ao tamanho do projeto e à quantidade de integrantes da equipe.
+O *scrum* foi escolhido por ser um processo iterativo e adaptável. Além disso, a metodologia é adequada ao tamanho do projeto e à quantidade de integrantes da equipe.
 
 #### 2.1.1 **Papéis**
 
@@ -45,15 +45,15 @@ O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além diss
 
 * _**Product Owner:**_ O *product owner* é quem possui conhecimento sobre o negócio no qual o projeto está inserido. É ele que descreve os requisitos que o projeto deve cumprir, priorizando cada uma das funcionalidades do produto. Como o CodaMais não possui cliente, a equipe de desenvolvimento considerou este papel irrelevante para o projeto, sendo a própria equipe responsável por definir os requisitos e priorizá-los.
 
-* _**Scrum Team:**_ O time *scrum* é responsável pela execução do projeto, desenvolvendo todos os requisitos levantados pelo *product owner*. A equipe define a forma como as atividades serão realizadas e também a ordem de realização das funcionalidades num ciclo de desenvolvimento, respeitando a prioridade. No CodaMais, a equipe *scrum* possui mais responsabilidades, de modo que os desenvolvedores devam definir todos os requisitos do produto, bem como sua prioridade.
+* _**Scrum Team:**_ O time *scrum* é responsável pela execução do projeto, desenvolvendo todos os requisitos levantados pelo *product owner*. A equipe define a forma como as atividades serão realizadas e também a ordem de realização das funcionalidades num ciclo de desenvolvimento, respeitando a prioridade. No CodaMais, a equipe *scrum* possui mais responsabilidades, de modo que os desenvolvedores devam definir todos os requisitos do produto, e priorizá-los.
 
 #### 2.1.2 **Eventos**
 
 * _**Sprint:**_ Uma *sprint* é, no *scrum*, um ciclo de desenvolvimento de tempo determinado, onde as funcionalidades de um projeto são, de fato, desenvolvidas. Para o *CodaMais*, o tempo de cada sprint foi definido para duas semanas. Esse tempo foi escolhido pela equipe, porque uma sprint mais longa possibilita um maior estudo da linguagem na qual o projeto irá ser realizado, além de permitir uma adaptação segura dos membros à forma como a equipe funciona.
 
-* _**Daily Scrum:**_ O *daily scrum* é uma reunião realizada durante a *sprint*. O objetivo desta reunião é manter todos os membros atualizados sobre o que foi feito no dia anterior, as dificuldades que estão sendo encontradas e o que foi planejado para o dia em questão. A equipe do codaMais definiu que, caso não seja possível realizar a reunião presencialmente por conta de diferenças nos horários, ela deve ser realizada digitalmente, utilizando um dos meios de comunicação listadas no [Plano de Gerenciamento de Ferramentas][Plano de Gerenciamento de Ferramentas].
+* _**Daily Scrum:**_ O *daily scrum* é uma reunião realizada diariamente durante a *sprint*. O objetivo desta reunião é manter todos os membros atualizados sobre o que foi feito no dia anterior, as dificuldades que estão sendo encontradas e o que foi planejado para o dia em questão. A equipe do projeto definiu que, caso não seja possível realizar a reunião presencialmente por conta de diferenças nos horários, ela deve ser realizada digitalmente, utilizando um dos meios de comunicação listadas no [Plano de Gerenciamento de Ferramentas][Plano de Gerenciamento de Ferramentas].
 
-* _**Sprint Planning Meeting:**_ A reunião de planejamento da *sprint* acontece no início de cada uma delas. Nesta reunião, o *Product Owner* prioriza quais funcionalidades que irão ser desenvolvidas. Porém, como foi decidido que este papel não seria adotado no projeto, a responsabilidade da priorização foi transferida para o time de desenvolvimento. A **sprint review meeting** é realizada presencialmente, porém, a equipe de desenvolvimento definiu que a reunião pode ser realizada remotamente caso seja necessário.
+* _**Sprint Planning Meeting:**_ A reunião de planejamento da *sprint* acontece no início de cada uma delas. Nesta reunião, o *product owner* prioriza quais funcionalidades que irão ser desenvolvidas. Porém, como foi decidido que este papel não seria adotado no projeto, a responsabilidade da priorização foi transferida para o time de desenvolvimento. A *sprint review meeting* é realizada presencialmente, porém, a equipe de desenvolvimento definiu que a reunião pode ser realizada remotamente caso seja necessário.
 
 * _**Sprint Review Meeting:**_ Esta reunião é realizada no fim de cada sprint, onde o *scrum team* mostra quais foram as funcionalidades desenvolvidas durante a *sprint*, e quais metas foram alcançadas. No CodaMais, a equipe de desenvolvimento definiu que a reunião pode ser realizada remotamente caso seja necessário.
 
