@@ -1,15 +1,31 @@
 ------------------------------------------------------------------------
 
-### Histórico de Revisões
-|    Data    |  Versão  |          Descrição          |     Autor     |
+### Revision History
+|    Date    |  Version |          Description        |     Author    |
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 19/03/2017 |   1.0    |      Document start         |  João Paulo   |
 | 19/03/2017 |   2.0    |  Document Construction      |  João Paulo   |
 | 20/03/2017 |   3.0    |     Document Adjustment     |  João Paulo   |
+| 21/03/2017 |   4.0    |     Adding Menu             |  João Paulo   |
+
 
 ------------------------------------------------------------------------
 
-### 1. APPOINTMENT
+[1. Appointment](#1-appointment)   
+[2. Formating](#2-formating)    
+[3. Comments](#3-comments)    
+[4. Tests](#4-tests)    
+[5. Imports](#5-imports)    
+[6. Template Style](#6-template-style)    
+[7. View Style](#7-view-style)     
+[8. Model Style](#8-model-style)    
+[9. Use of django.conf.settings](#9-use-of-django.conf.settings)     
+[10. Decision Structures](#11-decision-structures)     
+[11. Miscellaneous](#11-miscellaneous)    
+
+-------------------------------------------------------------------------
+
+### 1. Appointment
 * #### 1.1. Attributes should be named in low case, with each word separated with an underscore.
   * Example: `variable_example`
 * #### 1.2. Attributes must have meaningful and self explanatory names.
@@ -19,11 +35,11 @@
 * #### 1.5. The classes and interfaces must be named with the first letter in the upper case.
 * #### 1.6. Acronyms should be treated as words.
 
-### 2. FORMATING
+### 2. Formating
 * #### 2.1. The code must be indented with spaces, using 4 spaces for each level of indentation.
 * #### 2.2. Logical groups must be separated by a line with no content.
 
-### 3. COMMENTS
+### 3. Comments
 * #### 3.1. Comments should always have the end point, ".", At the end of the comment.
 #### 3.2. Comments must be in the same language that is being used as the default.
 * #### 3.3. The beginning of the comment should be done with a capital letter.
@@ -51,10 +67,10 @@ def function():
 # TODO(John) Change this calculation format.
 ```
 
-### 4. TESTS
+### 4. Tests
 * #### 4.1. In tests, use assertRaisesMessage() instead of assertRaises() so you can check the exception message. 
 
-### 5. IMPORTS
+### 5. Imports
 * #### 5.1. Imports must be separated into the following groups:
   * Future	                 
   * Standard library	        
@@ -110,7 +126,7 @@ Instead of :
 from django.views.generic.base import View
 ```
 
-### 6. TEMPLATE STYLE
+### 6. Template Style
 * #### 6.1. Place one (and only one) space between the brackets and the present information. Do this:
 ```py
 {{ information }}
@@ -120,7 +136,7 @@ Instead of :
 {{information}}
 ```
 
-### 7. VIEW STYLE
+### 7. View Style
 * #### 7.1. The first parameter in a display function should be called _request_. Do this:
 ```python
 def my_view(request, foo):
@@ -132,7 +148,7 @@ def my_view(req, foo):
     # ...
 ```
 
-### 8. MODEL STYLE
+### 8. Model Style
 * #### 8.1. Field names should be tiny, using underscores instead of camelCase. Example:
 Do it:
 ```python
@@ -227,7 +243,7 @@ class MyModel(models.Model):
          self.handle_multiple_of_ten()
 ```
 
-### 11. MISCELLANEOUS
+### 11. Miscellaneous
 * #### 11.1. All strings must be marked to be translated.
 * #### 11.2. Importing instructions that are no longer in use should be removed when the code is changed.
 * #### 11.3 If an unused import must remain for backward compatibility, mark the end of it with `# NOQA`.
@@ -236,6 +252,6 @@ class MyModel(models.Model):
    * Long import declarations.
    * URL's in comments.
 
-### 11. REFERENCES
+### 11. References
   * [1]: [Django Project Style Guide](https://docs.djangoproject.com/en/1.10/internals/contributing/writing-code/coding-style/)
   * [2]: [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
