@@ -4,6 +4,7 @@
 | 20/03/2017 | 1.1 | Metodologias Utilizadas | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.2 | Metodologias Utilizadas (Scrum) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.3 | Eventos (Sprint) | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 1.4 | Eventos (Daily Scrum) | Roger Lenke, Allan Jefrey |
 
 ------------------------------------
 
@@ -31,5 +32,7 @@ O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além diss
 
 * _**Sprint:**_ Uma *sprint* é, no *scrum*, um ciclo de desenvolvimento de tempo determinado, onde as funcionalidades de um projeto são, de fato, desenvolvidas. Para o *CodaMais*, o tempo de cada sprint foi definido para duas semanas. Esse tempo foi escolhido pela equipe, porque uma sprint mais longa possibilita um maior estudo da linguagem na qual o projeto irá ser realizado, além de permitir uma adaptação segura dos membros à forma como a equipe funciona.
 
+* _**Daily Scrum:**_ O *daily scrum* é uma reunião realizada durante a *sprint*. O objetivo desta reunião é manter todos os membros atualizados sobre o que foi feito no dia anterior, as dificuldades que estão sendo encontradas e o que foi planejado para o dia em questão. Normalmente, essa reunião é realizada presencialmente e diariamente. Contudo, a equipe definiu que, caso não seja possível realizar a reunião presencialmente por conta de diferenças nos horários, ela deve ser realizada digitalmente, utilizando um dos meios de comunicação listadas no [Plano de Gerenciamento de Ferramentas][Plano de Gerenciamento de Ferramentas].
 
 [CodaMais]:https://github.com/CodaMais/CodaMais/wiki
+[Plano de Gerenciamento de Ferramentas]:https://github.com/CodaMais/CodaMais/wiki/Plano-de-Gerenciamento-de-Ferramentas
