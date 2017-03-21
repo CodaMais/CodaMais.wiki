@@ -6,6 +6,7 @@
 | 20/03/2017 | 1.3 | Eventos (Sprint) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.4 | Eventos (Daily Scrum) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.5 | Eventos (Sprint Planning Meeting) | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 1.6 | Papéis (Scrum Master) | Roger Lenke, Allan Jefrey |
 
 ------------------------------------
 
@@ -29,6 +30,10 @@ As metodologias aqui descritas foram escolhidas em conjunto pela equipe de desen
 
 O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além disso, a metodologia é adequada ao tamanho do projeto e à quantidade de integrantes da equipe.
 
+#### 2.1.1 **Papéis**
+
+* _**Scrum Master:**_  O *scrum master* é o responsável por assegurar que a equipe siga as práticas da metodologia, removendo os obstáculos que atrapalham a produtividade da equipe. Ele deve facilitar a realização das reuniões, o contato com os interessados no projeto e manter as informações sobre o projeto organizadas e disponíveis para o time. No projeto CodaMais, o scrum master é responsável por garantir a realização de todos os eventos e por organizar a lista de atividades e seu progresso. Também é responsabilidade dele analisar o código que está sendo desenvolvido, verificando se cada *pull request* atende à política de aprovação de código descrita no [Plano de Gerenciamento e Configuração de Software][Plano de Gerenciamento e Configuração de Software].
+
 #### 2.1.2 **Eventos**
 
 * _**Sprint:**_ Uma *sprint* é, no *scrum*, um ciclo de desenvolvimento de tempo determinado, onde as funcionalidades de um projeto são, de fato, desenvolvidas. Para o *CodaMais*, o tempo de cada sprint foi definido para duas semanas. Esse tempo foi escolhido pela equipe, porque uma sprint mais longa possibilita um maior estudo da linguagem na qual o projeto irá ser realizado, além de permitir uma adaptação segura dos membros à forma como a equipe funciona.
@@ -39,3 +44,4 @@ O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além diss
 
 [CodaMais]:https://github.com/CodaMais/CodaMais/wiki
 [Plano de Gerenciamento de Ferramentas]:https://github.com/CodaMais/CodaMais/wiki/Plano-de-Gerenciamento-de-Ferramentas
+[Plano de Gerenciamento e Configuração de Software]:https://github.com/CodaMais/CodaMais/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software
