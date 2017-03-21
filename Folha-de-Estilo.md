@@ -3,23 +3,23 @@
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 19/03/2017 |   1.0    |      Início do documento    |  João Paulo   |
 | 19/03/2017 |   2.0    |  Construção do Documento    |  João Paulo   |
-| 20/03/2017 |   3.0    |  Ajuste do Documento    |  João Paulo   |
------
-Menu   
+| 20/03/2017 |   3.0    |  Ajuste do Documento        |  João Paulo   |
+| 20/03/2017 |   4.0    |  Adição do Menu             |  João Paulo   |
+-----   
 [1. Nomeação](#1-nomeação)   
 [2. Formatação](#2-formatação)    
 [3. Comentários](#3-comentários)    
-[4. Teste](#4-teste)    
+[4. Teste](#4-testes)    
 [5. Imports](#5-imports)    
 [6. Estilo do Template](#6-estilo-do-template)    
-[7. View Style](#7-view-style)     
-[8. Model Style](#8-model-style)    
+[7. Estilo da View](#7-estilo-da-view)     
+[8. Estilo da Model](#8-estilo-da-model)    
 [9. Uso do django.conf.settings](#9-uso-do-django.conf.settings)     
 [10. Estruturas de Decisão](#11-estruturas-de-decisão)     
 [11. Diversos](#11-diversos)     
 
 ------------------------------------------------------------------------
-### 1. NOMEAÇÃO
+### 1. Nomeação
 * #### 1.1. Os atributos devem ser nomeados em caixa baixa, com cada palavra separada com um _underscore_ .
           Exemplo : exemplo_de_variavel
 * #### 1.2. Os atributos devem ter nomes significativos e auto explicativos.
@@ -29,11 +29,11 @@ Menu
 * #### 1.5. As classes e interfaces devem ser nomeados com a primeira letra em caixa alta.
 * #### 1.6. Os acrônimos devem ser tratados como palavras.
 
-### 2. FORMATAÇÃO
+### 2. Formatação
 * #### 2.1. O código deve ser identado com espaços, utilizando 4 espaços para cada nível de identação.
 * #### 2.2. Os grupos lógicos devem ser separados por uma linha sem nenhum conteúdo.
 
-### 3. COMENTÁRIOS
+### 3. Comentários
 * #### 3.1. Os comentários sempre devem possuir o ponto final, ".", no fechamento do comentário.
 * #### 3.2. Os comentários devem estar no mesmo idioma que está sendo utilizada como padrão de desenvolvimento.
 * #### 3.3. O início do comentário deve ser feito com uma letra Maiúscula.
@@ -62,10 +62,10 @@ def function():
 # TODO(João) Mudar esse formato de cálculo.
 ```
 
-### 4. TESTES
+### 4. Testes
 * #### 4.1. Nos testes deve se usar _assertRaisesMessage()_ em vez de  _assertRaises()_ para que a mensagem de exceção possa ser checada.
 
-### 5. IMPORTS
+### 5. Imports
 * #### 5.1. Os _imports_ devem estar separados nos seguintes grupos:
   * Future	                 ( futuro )
   * Standard library	         ( biblioteca padrão)
@@ -122,7 +122,7 @@ from django.views import View
 from django.views.generic.base import View
 ```
 
-### 6. ESTILO DO TEMPLATE
+### 6. Estilo do template
 * #### 6.1. Coloque um (e apenas um) espaço entre os colchetes e a informação presente.Faça isso:
 ```py
 {{ information }}
@@ -132,7 +132,7 @@ Em vez de :
 {{information}}
 ```
 
-### 7. VIEW STYLE
+### 7. Estilo da View
 * #### 7.1. O primeiro parâmetro em uma função de exibição deve ser chamado de _request_.Faça isso:
 ```python
 def my_view(request, foo):
@@ -144,7 +144,7 @@ def my_view(req, foo):
     # ...
 ```
 
-### 8. MODEL STYLE
+### 8. Estilo da Model
 * #### 8.1. Os nomes dos campos devem ser minúsculos, usando _underscores_ em vez de _camelCase_.Exemplo:
 Faça isso:
 ```python
