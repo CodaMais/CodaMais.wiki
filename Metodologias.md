@@ -22,7 +22,7 @@
 <h3 id="sumrio">Sumário</h3>
 
 <p><a href="#1-introdução">1. Introdução</a> <br />
-<a href="#2-metodologias-utilizadas">2. Metodologias Utilizadas</a>  <br />
+<a href="#2-metodologias-utilizadas">2. Metodologias Utilizadas</a>  
 &nbsp;&nbsp;<a href="#21-scrum">2.1 Scrum</a><br />
 &nbsp;&nbsp;<a href="#22-extreme-programming-xp">2.2 eXtreme Programming (XP)</a></p>
 <hr />
