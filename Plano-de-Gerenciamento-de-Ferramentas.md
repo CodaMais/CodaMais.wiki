@@ -35,7 +35,7 @@
 
 ![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/telegram.png)
 
-<p align="justify"><i>Telegram</i> é um aplicativo para troca de mensagens, permitindo envio e recebimento de conteúdos em texto, vídeo, áudio e imagem. Além da versão para <i>smartphones</i> é possível usa-lo em <i>browsers</i>, o que acaba facilitando a integração entre os membros do projeto.
+<p align="justify"><i>Telegram</i> é um aplicativo para troca de mensagens, permitindo envio e recebimento de conteúdos em texto, vídeo, áudio e imagem. Além da versão para <i>smartphones</i> é possível usa-lo em <i>browsers</i>, o que acaba facilitando a integração entre os membros do projeto. Outra funcionalidade que o <i>telegram</i> oferece, e que será utilizada, é um <i>bot</i> que possui integração com o <i>github</i>, onde a cada <i>commit</i> é enviada uma mensagem, no aplicativo, para os desenvolvedores do projeto.
 
 #### 3.2 _Hangouts_
 
