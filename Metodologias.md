@@ -11,6 +11,7 @@
 | 20/03/2017 | 1.8 | Papéis (Scrum Team) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.9 | Eventos (Sprint Review Meeting) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 2.0 | Eventos (Sprint Retrospective) | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 2.1 | Artefatos (Product Backlog, Sprint Backlog) | Roger Lenke, Allan Jefrey |
 
 ------------------------------------
 
@@ -53,6 +54,12 @@ O **scrum** foi escolhido por ser um processo iterativo e adaptável. Além diss
 * _**Sprint Review Meeting:**_ Esta reunião é realizada no fim de cada sprint, onde o *scrum team* mostra quais foram as funcionalidades desenvolvidas durante a *sprint*, e quais metas foram alcançadas. Normalmente a **sprint review meeting** é realizada presencialmente, porém, a equipe de desenvolvimento definiu que a reunião pode ser realizada remotamente caso seja necessário.
 
 * _**Sprint Retrospective:**_ É uma reunião realizada ao final da *sprint*, onde a equipe identifica o que funcionou, quais foram os pontos positivos e quais foram os pontos negativos.
+
+#### 2.1.3 **Artefatos**
+
+* _**Product Backlog:**_ É uma lista das funcionalidades que irão ser desenvolvidas no projeto, definidas e priorizadas pelo *product owner*. No CodaMais, este *backlog* será feito por completo pelo *scrum team* na fase de planejamento, já que o escopo é bem definido e o papel de *product owner* não foi utilizado.
+
+* _**Sprint Backlog:**_ Este *backlog* é originado da reunião de planejamento da *sprint*, onde são definidas quais funcionalidades serão construídas ao longo do ciclo de desenvolvimento, seguindo a ordem de prioridade escolhida pelo *scrum team*.
 
 [CodaMais]:https://github.com/CodaMais/CodaMais/wiki
 [Plano de Gerenciamento de Ferramentas]:https://github.com/CodaMais/CodaMais/wiki/Plano-de-Gerenciamento-de-Ferramentas
