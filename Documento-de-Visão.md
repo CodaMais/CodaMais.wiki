@@ -125,8 +125,8 @@ HackerRank é uma empresa de tecnologia que se concentra em desafios de programa
 | Kairon Velozo Brito               | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
 | Roger da Silva Lenke              | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
 | Ronyell Henrique dos Santos       | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
-| Thiago Nogueira Freire            | Orientador e Avaliador do Projeto e Produto. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
-| Maurício Serrano            | Membro da equipe de desenvolvimento. | Acompanhar, avaliar e orientar o desenvolvimento do projeto. |
+| Thiago Nogueira Freire            | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+| Maurício Serrano            | Orientador e Avaliador do Projeto e Produto. | Acompanhar, avaliar e orientar o desenvolvimento do projeto. |
 | (Coach)            | Orientador do Projeto. | Acompanhar e orientar o desenvolvimento do projeto. |
 
 ## 5. Visão Geral do Produto
@@ -151,7 +151,7 @@ O sistema tem como objetivo proporcionar uma maneira interativa e simples do usu
 
 | Usabilidade     | A aplicação deve oferecer uma interface moderna e simples de ser utilizada, possibilitando uma boa experiência de uso ao usuário.                                  |
 |-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Confiabilidade  | A aplicação deve usufruir de boas práticas de segurança afim de garantir a proteção de dados dos usuários e a frustração de possíveis ataques de mal-intecionados. |
+| Confiabilidade  | A aplicação deve usufruir de boas práticas de segurança a fim de garantir a proteção de dados dos usuários e a frustração de possíveis ataques de mal-intecionados. |
 | Desempenho      | A aplicação deve oferecer desempenho rápido e satistatório em tarefas que envolvam feedback para o usuário.                                                        |
 | Suportabilidade | A aplicação deve ser compatível com os navegadores mais utilizados no mercado, tais como: Chrome, Firefox, Safari e Opera.                                         |
 
