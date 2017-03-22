@@ -3,8 +3,8 @@
 | Date | Version | Description | Author(s) |
 |:-------:|:--------:|:------:|:-------:|
 | 20/03/2017 | 1.0 | Introduction | Roger Lenke, Allan Jefrey |
-| 20/03/2017 | 1.1 | Metodologias Utilizadas | Roger Lenke, Allan Jefrey |
-| 20/03/2017 | 1.2 | Metodologias Utilizadas (Scrum) | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 1.1 | Methodologies Used | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 1.2 | Methodologies Used (Scrum) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.3 | Events (Sprint) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.4 | Events (Daily Scrum) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 1.5 | Events (Sprint Planning Meeting) | Roger Lenke, Allan Jefrey |
@@ -33,7 +33,7 @@ Este documento tem como objetivo explicar as metodologias utilizadas no projeto 
 
 ## 2. Methodologies Used
 
-As metodologias aqui descritas foram escolhidas em conjunto pela equipe de desenvolvimento, de modo a atender as necessidades do projeto. Tais processos foram adaptados para melhor se adequarem à realidade dos desenvolvedores, levando em consideração os aspectos avaliados na disciplina de Técnicas de Programação.
+The methodologies described here were chosen jointly by the development team in order to meet the needs of the project. These processes were adapted to better suit the reality of the developers, taking into consideration the aspects evaluated in the course of Programming Techniques.
 
 ### **2.1 Scrum**
 
