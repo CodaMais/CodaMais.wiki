@@ -27,11 +27,11 @@
 &nbsp;&nbsp;[2.2 eXtreme Programming (XP)](#22-extreme-programming-xp)
 
 ------------------------------------
-## **1. Introduction **
+## 1. Introduction
 
 Este documento tem como objetivo explicar as metodologias utilizadas no projeto [CodaMais][CodaMais], para a disciplina de Técnicas de Programação, bem como suas adaptações e mudanças.
 
-## **2. Methodologies Used **
+## 2. Methodologies Used
 
 As metodologias aqui descritas foram escolhidas em conjunto pela equipe de desenvolvimento, de modo a atender as necessidades do projeto. Tais processos foram adaptados para melhor se adequarem à realidade dos desenvolvedores, levando em consideração os aspectos avaliados na disciplina de Técnicas de Programação.
 
