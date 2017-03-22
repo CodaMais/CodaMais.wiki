@@ -112,3 +112,18 @@ HackerRank is a technology company that focuses on competitive programming chall
 #### 3.4.3. Uri Online Judge
 
 It is a platform that aims to solve problems and challenges in different programming languages, with a competitive format. In addition, there is an academic mode where it is possible for teachers to create disciplines and exercise lists for students.
+
+## 4. Involved
+
+| Name                             | Description                            | Major Responsabilities                                              |
+|-----------------------------------|--------------------------------------|---------------------------------------------------------------------------|
+| Allan Jefrey Pereira Nobre        | Member of the development team. | Fulfill the project, developing and maintaining the documentation and software. |
+| Hugo Alves dos Santos Barbosa     | Member of the development team. | Fulfill the project, developing and maintaining the documentation and software. |
+| Igor Gabriel Marciano Evangelista | Member of the development team. | Fulfill the project, developing and maintaining the documentation and software. |
+| João Paulo Nunes Soares           | Member of the development team. | Fulfill the project, developing and maintaining the documentation and software. |
+| Kairon Velozo Brito               | Member of the development team. | Fulfill the project, developing and maintaining the documentation and software. |
+| Roger da Silva Lenke              | Member of the development team. | Fulfill the project, developing and maintaining the documentation and software. |
+| Ronyell Henrique dos Santos       | Member of the development team. | Fulfill the project, developing and maintaining the documentation and software. |
+| Thiago Nogueira Freire            | Member of the development team. | Fulfill the project, developing and maintaining the documentation and software. |
+| Maurício Serrano            | Project and Product Advisor and Evaluator. | Follow, evaluate and guide the development of the project. |
+| (Coach)            | Product Advisor. | Follow and guide the development of the project. |
