@@ -51,3 +51,29 @@ In recent years, the technological growth has strengthened the distribution of i
 This document contains details about the characteristics of the system to be build, clarifying the problems that stimulated its creation and the solutions proposed to them.
 
 The organization is as follows: initially the reasons that influenced the development of the application, as well as the description of those involved, are clarified. Subsequently, the features of the product and its functionalities are presented.
+
+## 2. Positioning
+
+### 2.1. Business Opportunity
+
+The traditional study model, where the teacher exposes the content and the student only receives the information - in most cases passively - is increasingly inadequate to the current reality. Several people study independently, seeking knowledge about various subjects that may interest them.
+
+Thus, CodaMais can be inserted in the context of the information market, in order to present safe content, theory and practice in one place, an independent and efficient way of learning, as well as means to keep the student interested in knowledge and constantly practicing programming in C language to solve logical problems that can help you in real day-to-day problems.
+
+### 2.2. Problem Description
+
+| The problem would be       | the difficulty in learning and exercising the use of C language in traditional forms,                                                                                                              |
+|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| that affects               | people who want to learn to program in this language,                                                                                                                                      |
+| whose impact is          | the low performance in language learning, both independently and academically                                                                                                     |
+| and a good solution would be | an interactive software that will help students learn C language in an intuitive and simple way using gamification techniques to achieve this goal efficiently. |
+
+### 2.3. Product Position Statement
+
+| For          | independent students                                                                                                                                                                                                                                                                                                                                                  |
+|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| who           | wish to learn to program or practice programming logics using C Language,                                                                                                                                                                                                                                                                               |
+| the CodaMais    | is a Web aplication,                                                                                                                                                                                                                                                                                                                                                      |
+| that           | presents safe content and exercises with code correction submitted referring to Language C,                                                                                                                                                                                                                                                                         |
+| different from | other websites and tools (Uri Online Judge, Codecademy, Hackerrank) that offer mostly only practice or only content in various languages,,                                                                                                                                                                                                             |
+| our product | Is focused on the free and efficient learning of Language C, linking theory - source of safe information - and practice - fixing  and detached exercises to maintain the constant practice - in a single platform, where the student is stimulated by techniques of gamification to solve logical problems that strengthen the notion of algorithms and pattern perception. |
