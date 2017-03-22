@@ -127,3 +127,29 @@ It is a platform that aims to solve problems and challenges in different program
 | Thiago Nogueira Freire            | Member of the development team. | Fulfill the project, developing and maintaining the documentation and software. |
 | Maurício Serrano            | Project and Product Advisor and Evaluator. | Follow, evaluate and guide the development of the project. |
 | (Coach)            | Product Advisor. | Follow and guide the development of the project. |
+
+## 5. Product Overview
+
+### 5.1. Product Perspective
+
+The system aims to provide an interactive and user-friendly way to learn programming logic and C-language structures in a way that makes it less difficult and more interesting to learn.
+
+### 5.2. Product Features
+
+| Manage user profile  | The resource will allow the registration of the user through data such as email and password. The user will also have the possibility to access the restricted area using his personal access data.                                                                                                                  |
+|------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Post forum              | It allows the posting of doubts about the content proposed in the platform by the user. The feature provides greater interaction among platform users.                                                                                                                                      |
+| View content          | This feature allows the user to view contents of the platform by the user. These resources could be explanatory texts, images to aid understanding of the content and videos related to the theme.                                                                                  |
+| View exercises        | Through the resource the users of the platform will be able to see the exercises related to the topic studied.                                                                                                                                                                                          |
+| Submit exercises          | The functionality will allow users to submit their solutions to the exercises proposed in the contents. In addition, the user can get feedback on the solution sent.                                                                                                                        |
+| Obtain help about the exercises | With this feature you can get tips on solving exercises, if you need to.                                                                                                                                                                                                           |
+| Unlock achievements           | This feature is related to the gamification proposal. This feature will allow the user to obtain achievements taking into account their engagement with the platform content. Achievements can also be obtained by the time of participation and interaction with other users. |
+| Users Ranking          | This functionality is also involved with the gamification proposal. Users will be ranked taking into account the points obtained during the realization of several activities available on the platform, be they theoretical or practical.
+
+### 5.3. Non-Functional Requirements
+
+| Usability     | The application should offer a modern and simple interface to be used, allowing a good user experience.                                  |
+|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Reliability | The application must use good security practices to ensure the protection of user data and the frustration of possible malicious attacks. |
+| Performance      | The application should provide fast and satisfying performance in tasks involving feedback to the user.                                                        |
+| Supportability | The application must be compatible with the most used browsers in the market, such as: Chrome, Firefox, Safari and Opera.
