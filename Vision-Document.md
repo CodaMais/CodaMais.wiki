@@ -153,3 +153,9 @@ The system aims to provide an interactive and user-friendly way to learn program
 | Reliability | The application must use good security practices to ensure the protection of user data and the frustration of possible malicious attacks. |
 | Performance      | The application should provide fast and satisfying performance in tasks involving feedback to the user.                                                        |
 | Supportability | The application must be compatible with the most used browsers in the market, such as: Chrome, Firefox, Safari and Opera.
+
+## 6. References
+
+### 6.1. URI Online Judge. Disponível em <[www.urionlinejudge.com.br](www.urionlinejudge.com.br)>. Access in: 18/03/2017.
+### 6.2. Hackerrank. Disponível em <[https://www.hackerrank.com/aboutus](https://www.hackerrank.com/aboutus)>. Access in: 18/03/2017.
+### 6.3. Codecademy. Disponível em <[https://www.codecademy.com/pt/about](https://www.codecademy.com/pt/about)>. Access in: 18/03/2017.
