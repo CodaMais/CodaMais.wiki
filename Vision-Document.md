@@ -1,4 +1,4 @@
-## Revision Historic 
+## Revision History 
 
 | Date       | Version | Description                                                               | Author(s)                               |
 |------------|--------|--------------------------------------------------------------------------|-----------------------------------------|
@@ -6,7 +6,7 @@
 | 18/03/2017 | 1.1    | Introduction.                                                              | Thiago Freire, Roger Lenke e João Paulo |
 | 18/03/2017 | 1.2    | Product Overview.                                                  | Roger Lenke e João Paulo                |
 | 18/03/2017 | 1.3    | User Positioning and View.                                       | Thiago Freire                           |
-| 18/03/2017 | 1.4    | Key User Needs and Environment.                           | Ronyell                                 |
+| 18/03/2017 | 1.4    | Main User Needs and Environment.                           | Ronyell                                 |
 | 18/03/2017 | 1.5    | Competition Alternatives.                                               | João Paulo e Igor Gabriel               |
 | 18/03/2017 | 1.6    | Review, Complements and Scope.                                           | Allan Jefrey                            |
 | 18/03/2017 | 1.7    | Resources.                                                                | Kairon Velozo                           |
@@ -26,7 +26,7 @@
 &nbsp;&nbsp;[2.3. Product Position Statement](#23-sentence-of-product-position)  
 [3. User Description](#3-User-Description)  
 &nbsp;&nbsp;[3.1. User](#31-user)  
-&nbsp;&nbsp;[3.2. Key User Needs](#32-main-user-needs)  
+&nbsp;&nbsp;[3.2. Main User Needs](#32-main-user-needs)  
 &nbsp;&nbsp;[3.3. User Environment](#33-user-environment)  
 &nbsp;&nbsp;[3.4. Alternatives and Competition](#34-alternatives-and-competition)  
 [4. Involved](#4-involved)  
@@ -77,3 +77,38 @@ Thus, CodaMais can be inserted in the context of the information market, in orde
 | that           | presents safe content and exercises with code correction submitted referring to Language C,                                                                                                                                                                                                                                                                         |
 | different from | other websites and tools (Uri Online Judge, Codecademy, Hackerrank) that offer mostly only practice or only content in various languages,,                                                                                                                                                                                                             |
 | our product | Is focused on the free and efficient learning of Language C, linking theory - source of safe information - and practice - fixing  and detached exercises to maintain the constant practice - in a single platform, where the student is stimulated by techniques of gamification to solve logical problems that strengthen the notion of algorithms and pattern perception. |
+
+## 3. User Description
+
+### 3.1. User
+
+| Name          | Description                                                                         | Responsibility                                                                                                                                                                                       |
+|---------------|-----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Administrator | Person who manages the language C learning platform                  | Add new exercises for students, add content to make learning more complete and efficient, check malicious students in doubting forums, and drive them away. |
+| Student     | Person who will use the platform to get more knowledge in the C language | View learning content, respond to exercises, take questions.                                                                                                                              |
+
+### 3.2. Main User Needs
+
+| Need                                                           | Concern                                                   | Propose Solution                                                                                                                                              | Actual Solution                                                                                                                   |
+|-----------------------------------------------------------------------|----------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| Learn how to program in C interactively                         | Root the knowledge gained on programming               | Join of theoretical and practical contents in the same environment                                                                                                     | Platforms only with theory or only with practice and without focus on one language.                                             |
+| Exercise logical reasoning to solve programming exercises | Help to understand programming problems              | Obtain help to understand the problem in the exercise itself or in a forum on the platform itself                                                     | Get help through third party forums/sites.                                                                         |
+| Practice constantly programming in Language C              | Offer means to motivate consistent practice in a fair way | Single exercises and other activities on the platform, which worth points for a healthy competition among students, and the only allowed language is C | Competition among users of websites regarding programming problems, which can be solved in more than one language. |
+
+### 3.3. User Environment
+
+The software must be accessed from a device connected to the internet using a browser. The user experience should be similar on any device, but can be compromised by the speed of the internet.
+
+### 3.4. Alternatives and Competition
+
+#### 3.4.1. Codecademy
+
+It is a site that has an interactive platform online and offers free coding classes in programming languages. The service works in a way that allows users to progress through the lessons, getting in touch with more language concepts progressively.
+
+#### 3.4.2. Hackerrank
+
+HackerRank is a technology company that focuses on competitive programming challenges for consumers and businesses. It has a community of more than one million developers. HackerRank programming challenges can be solved in such a variety of programming languages (including Java, C++, PHP, Python, SQL).
+
+#### 3.4.3. Uri Online Judge
+
+It is a platform that aims to solve problems and challenges in different programming languages, with a competitive format. In addition, there is an academic mode where it is possible for teachers to create disciplines and exercise lists for students.
