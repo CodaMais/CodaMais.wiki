@@ -19,19 +19,19 @@
 
 ------------------------------------
 
-### Sumário
+### Contents
 
-[1. Introdução](#1-introdução)  
-[2. Metodologias Utilizadas](#2-metodologias-utilizadas)  
+[1. Introduction](#1-introduction)  
+[2. Methodologies Used](#2-methodologies-used)  
 &nbsp;&nbsp;[2.1 Scrum](#21-scrum)  
 &nbsp;&nbsp;[2.2 eXtreme Programming (XP)](#22-extreme-programming-xp)
 
 ------------------------------------
-## **1. Introdução**
+## **1. Introduction **
 
 Este documento tem como objetivo explicar as metodologias utilizadas no projeto [CodaMais][CodaMais], para a disciplina de Técnicas de Programação, bem como suas adaptações e mudanças.
 
-## **2. Metodologias utilizadas**
+## **2. Methodologies Used **
 
 As metodologias aqui descritas foram escolhidas em conjunto pela equipe de desenvolvimento, de modo a atender as necessidades do projeto. Tais processos foram adaptados para melhor se adequarem à realidade dos desenvolvedores, levando em consideração os aspectos avaliados na disciplina de Técnicas de Programação.
 
@@ -41,7 +41,7 @@ As metodologias aqui descritas foram escolhidas em conjunto pela equipe de desen
 
 O *scrum* foi escolhido por ser um processo iterativo e adaptável. Além disso, a metodologia é adequada ao tamanho do projeto e à quantidade de integrantes da equipe.
 
-#### 2.1.1 **Papéis**
+#### 2.1.1 **Roles**
 
 * _**Scrum Master:**_  O *scrum master* é o responsável por assegurar que a equipe siga as práticas da metodologia, removendo os obstáculos que atrapalham a produtividade da equipe. Ele deve facilitar a realização das reuniões, o contato com os interessados no projeto e manter as informações sobre o projeto organizadas e disponíveis para o time. No projeto CodaMais, o *scrum master* muda a cada *sprint*, sendo ele o responsável por garantir a realização de todos os eventos e por organizar a lista de atividades e seu progresso. Também é sua responsabilidade analisar o código que está sendo desenvolvido, verificando se cada *pull request* atende à política de aprovação de código descrita no [Plano de Gerenciamento e Configuração de Software][Plano de Gerenciamento e Configuração de Software]. Ele também deve documentar, as informações relevantes do planejamento e os resultados de cada ciclo de desenvolvimento.
 
@@ -49,7 +49,7 @@ O *scrum* foi escolhido por ser um processo iterativo e adaptável. Além disso,
 
 * _**Scrum Team:**_ O time *scrum* é responsável pela execução do projeto, desenvolvendo todos os requisitos levantados pelo *product owner*. A equipe define a forma como as atividades serão realizadas e também a ordem de realização das funcionalidades num ciclo de desenvolvimento, respeitando a prioridade. No CodaMais, a equipe *scrum* possui mais responsabilidades, de modo que os desenvolvedores devam definir todos os requisitos do produto, e priorizá-los.
 
-#### 2.1.2 **Eventos**
+#### 2.1.2 **Events**
 
 * _**Sprint:**_ Uma *sprint* é, no *scrum*, um ciclo de desenvolvimento de tempo determinado, onde as funcionalidades de um projeto são, de fato, desenvolvidas. Para o *CodaMais*, o tempo de cada sprint foi definido para duas semanas. Esse tempo foi escolhido pela equipe, porque uma sprint mais longa possibilita um maior estudo da linguagem na qual o projeto irá ser realizado, além de permitir uma adaptação segura dos membros à forma como a equipe funciona.
 
@@ -61,7 +61,7 @@ O *scrum* foi escolhido por ser um processo iterativo e adaptável. Além disso,
 
 * _**Sprint Retrospective:**_ É uma reunião realizada ao final da *sprint*, onde a equipe identifica o que funcionou, quais foram os pontos positivos e quais foram os pontos negativos.
 
-#### 2.1.3 **Artefatos**
+#### 2.1.3 **Artifacts**
 
 * _**Product Backlog:**_ É uma lista das funcionalidades que irão ser desenvolvidas no projeto, definidas e priorizadas pelo *product owner*. No CodaMais, este *backlog* será feito por completo pelo *scrum team* na fase de planejamento, já que o escopo é bem definido e o papel de *product owner* não foi utilizado.
 
