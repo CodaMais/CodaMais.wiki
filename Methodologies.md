@@ -33,7 +33,7 @@ Este documento tem como objetivo explicar as metodologias utilizadas no projeto 
 
 ## 2. Methodologies Used
 
-The methodologies described here were chosen jointly by the development team in order to meet the needs of the project. These processes were adapted to better suit the reality of the developers, taking into consideration the aspects evaluated in the course of Programming Techniques.
+The methodologies described here were chosen jointly by the development team in order to meet the needs of the project. The processes were adapted to better suit the needs of the developers, taking into consideration the aspects evaluated in the course of Programming Techniques.
 
 ### **2.1 Scrum**
 
