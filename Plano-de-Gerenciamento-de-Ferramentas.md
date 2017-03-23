@@ -89,4 +89,4 @@
 
 ![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/code-climate.png)
 
-<p align="justify">O <i>Code Climate</i> é uma ferramenta de automatização de código. Ele utiliza a análise estática para gerar relatórios de pontos onde deve-se melhorar o código-fonte. Ele detecta duplicação, más práticas, nível de complexidade, vulnerabilidades, entre outros. Ele utiliza a métrica <i>GPA</i> como forma de indicar a qualidade geral do código da aplicação. O <i>Code Climate</i> também indica o índice de cobertura de testes.
+<p align="justify">O <i>Code Climate</i> é uma ferramenta que utiliza a análise estática para gerar relatórios de pontos onde deve-se melhorar o código-fonte. Ele detecta duplicação, más práticas, nível de complexidade, vulnerabilidades, entre outros. Ele utiliza a métrica <i>GPA</i> como forma de indicar a qualidade geral do código da aplicação. O <i>Code Climate</i> também indica o índice de cobertura de testes.
