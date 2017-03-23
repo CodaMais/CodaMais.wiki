@@ -4,41 +4,41 @@ Para configurar corretamente siga os passos abaixo direto no seu terminal:
 **OBS:** Configuração realizada em linux 64 bits.  
 
 **Passo 1**  
-Verifique se você possui uma versão do python em sua máquina.  
+Verifique se possui python em sua máquina.  
       ``$ python3 --version``  
 
 **Passo 2**  
-Caso não tenha essa ou nenhuma versão instalada, execute:  
+Caso não tenha, execute:  
 **Ubuntu**  
       ``$ sudo apt-get install python3.4``  
 
 Feito isso, vamos agora instalar o ambiente virtual (**virtualenv**).  
 
 **Passo 3**  
-Primeiro vamos verificar se possui uma versão do virtualenv através do comando:  
+Verificar se possui virtualenv:  
 	``$ virtualenv --version``  
 	
 **Passo 4**  
-Caso não possua uma versão instalada, efetue o download usando:  
+Caso não possua uma versão instalada, execute:  
 	``$ sudo apt-get install python-virtualenv``  
 
 Pronto, com o virtualenv instalado podemos continuar.  
 
 **Passo 5**  
-Inicie agora um diretório qualquer(com nome a seu gosto):  
-	``$ mkdir meu_django``  
+Crie um diretório(qualquer nome):  
+	``$ mkdir tec_prog``  
 Acesse o diretório:  
-	``$ cd meu_django``  
-E aqui vamos criar o ambiente virutal chamado ambvirtual(nome definido a seu gosto), digite:  
-	``python3 -m venv ambvirtual``  
+	``$ cd tec_prog``  
+E aqui vamos criar o ambiente virutal chamado virtual(qualquer nome), digite:  
+	``python3 -m venv virtual``  
 
 **Passo 6**  
-Feito isso, perceba que teremos um novo diretório chamado ambvirtual.  
+Feito isso, perceba que teremos um novo diretório chamado virtual.  
 Vamos iniciar sua execução através de:  
-	``$ source ambvirtual/bin/activate``  
+	``$ source virtual/bin/activate``  
 
 Para finalizar essa etapa, seu terminal deve-se parecer com algo assim:  
-	``(ambvirtual) ~/meu_django $``  
+	``(virtual) ~/meu_django $``  
 
    <i>  **Passo 6.1 (Opcional)**</i>  
 <i>Para facilitar a ativação do ambiente virtual, também é possível instalar o virtualenvwrapper, utilizando o seguinte comando:</i>  
@@ -48,11 +48,11 @@ Para finalizar essa etapa, seu terminal deve-se parecer com algo assim:
         ``$ workon ambvirtual``  
 
 Assim como no outro método, ao final, seu terminal deve-se parecer com algo assim:  
-	``(ambvirtual) ~/meu_django $``  
+	``(virtual) ~/meu_django $``  
 
 **Passo 7**  
 Agora dentro da virtualenv basta instalar o Django:  
-	``(ambvirtual) ~$ pip install django``  
+	``(virtual) ~$ pip install django``  
 
 OBS.: caso não possua o pip instalado em sua máquina, execute o comando:  
         ``apt-get install python-pip``  
