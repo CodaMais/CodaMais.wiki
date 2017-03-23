@@ -2,7 +2,7 @@
 
 | Date      | Version | Description     | Author(s)   |
 |:---------:|:------:|:-------------:|:-------:|
-|20/03/2017 |  1.0   | Initial Vertion| Igor Gabriel |
+|20/03/2017 |  1.0   | Initial Version| Igor Gabriel |
 |20/03/2017 |  2.0   | Ferramentas de Comunicação| Igor Gabriel |
 |20/03/2017 |  3.0   | GitHub, ZenHub| Igor Gabriel |
 |20/03/2017 |  4.0   | Python, Django, Atom, Travis CI, Code Climate| Ronyell Henrique |
