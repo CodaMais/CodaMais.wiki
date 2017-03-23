@@ -69,7 +69,7 @@ O *scrum* foi escolhido por ser um processo iterativo e adaptável. Além disso,
 
 ### **2.2 eXtreme Programming (XP)**
 
-*eXtreme Programming* é uma metodologia de desenvolvimento de software que tem como objetivo criar produtos com uma maior qualidade. Muitas das regras desta metodologia são similares aos eventos utilizados no *scrum* e se relacionam com boas práticas de programação. Assim, o objetivo da disciplina pode ser alcançado de maneira mais eficiente.
+*eXtreme Programming* is a software development methodology that aims to create high-quality products. Many of the rules of this methodology are similar to the events used in the scrum and relate to good programming practices. Thus, the objective of the course can be achieved more efficiently.
 
 Entre as diversas práticas do XP, serão utilizadas no projeto:
 
