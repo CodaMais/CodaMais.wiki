@@ -9,8 +9,8 @@
   
 [1. Introdução](#1-introdução)  
 [2. Ferramentas](#2-ferramentas)  
-[3. Políticas](#2-politicas)  
-[4. Configuração de Ambiente](#2-configuração-de-ambiente)
+[3. Políticas](#3-políticas)  
+[4. Configuração de Ambiente](#4-configuração-de-ambiente)
 
 -----
 
