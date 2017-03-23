@@ -40,15 +40,15 @@
 
 ### 1.1. Objetivos
 
-O objetivo deste documento é auxiliar a equipe de desenvolvimento, provendo uma visão mais alinhada do escopo do produto para os desenvolvedores. Também é objetivo deste documento validar a ideia central do sistema com o cliente, assim como promover o entendimento do leitor, seja ele usuário ou investidor, acerca da ideia central da plataforma.
+<p align="justify">O objetivo deste documento é auxiliar a equipe de desenvolvimento, provendo uma visão mais alinhada do escopo do produto para os desenvolvedores. Também é objetivo deste documento validar a ideia central do sistema com o cliente, assim como promover o entendimento do leitor, seja ele usuário ou investidor, acerca da ideia central da plataforma.
 
 ### 1.2. Escopo
 
-Nos últimos anos o crescimento tecnológico vem fortalecendo a distribuição de informação ao redor do mundo. Dessa forma, fica cada vez mais fácil adquirir conhecimento sobre os mais diversos assuntos. Nesse contexto, o CodaMais foi idealizado com o objetivo de facilitar ainda mais aquisição de conhecimento, oferecendo uma fonte segura e interativa de informação a respeito da programação na linguagem C. Além disso, o sistema conta com técnicas de gamificação implementadas para tornar o aprendizado mais interessante, estimulando o estudante a continuar praticando.
+<p align="justify">Nos últimos anos o crescimento tecnológico vem fortalecendo a distribuição de informação ao redor do mundo. Dessa forma, fica cada vez mais fácil adquirir conhecimento sobre os mais diversos assuntos. Nesse contexto, o CodaMais foi idealizado com o objetivo de facilitar ainda mais aquisição de conhecimento, oferecendo uma fonte segura e interativa de informação a respeito da programação na linguagem C. Além disso, o sistema conta com técnicas de gamificação implementadas para tornar o aprendizado mais interessante, estimulando o estudante a continuar praticando.
 
 ### 1.3. Visão Geral do Documento
 
-Este documento contém detalhes a respeito das características do sistema a ser construído, esclarecendo os problemas que estimularam sua criação e as soluções a eles propostas.
+<p align="justify">Este documento contém detalhes a respeito das características do sistema a ser construído, esclarecendo os problemas que estimularam sua criação e as soluções a eles propostas.
 
 A organização se dá da seguinte forma: inicialmente estão esclarecidas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. Posteriormente, são apresentados os recursos do produto e suas funcionalidades.
 
@@ -56,7 +56,7 @@ A organização se dá da seguinte forma: inicialmente estão esclarecidas as ra
 
 ### 2.1. Oportunidade de Negócios
 
-O modelo tradicional de estudo, onde o professor expõe o conteúdo e o aluno  somente recebe a informação - na maioria dos casos de forma passiva -, está cada vez mais inadequado à realidade atual. Várias pessoas estudam de forma independente, buscando conhecimento a respeito de diversos assuntos que possam lhes interessar.
+<p align="justify">O modelo tradicional de estudo, onde o professor expõe o conteúdo e o aluno  somente recebe a informação - na maioria dos casos de forma passiva -, está cada vez mais inadequado à realidade atual. Várias pessoas estudam de forma independente, buscando conhecimento a respeito de diversos assuntos que possam lhes interessar.
 
 Dessa forma, o CodaMais pode ser inserido no contexto do mercado de informação, de modo a apresentar conteúdos seguros, teoria e prática em um só lugar, uma forma de aprendizado independente e eficiente, bem como meios para manter o estudante interessado no conhecimento e constantemente praticando a programação em linguagem C para solucionar problemas lógicos que podem auxiliá-lo em problemas reais do dia a dia.
 
@@ -66,7 +66,7 @@ Dessa forma, o CodaMais pode ser inserido no contexto do mercado de informação
 |-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | que afeta               | as pessoas que buscam aprender a programar nessa linguagem,                                                                                                                                      |
 | cujo impacto é          | o baixo rendimento no aprendizado da linguagem, tanto de forma independente quanto acadêmica                                                                                                     |
-| e uma boa solução seria | um software interativo que auxíliem os estudantes no aprendizado da linguagem C de uma forma intuitiva e simples, utilizando técnicas de gamificação para alcançar esse objetivo eficientemente. |
+| e uma boa solução seria | um software interativo que auxiliem os estudantes no aprendizado da linguagem C de uma forma intuitiva e simples, utilizando técnicas de gamificação para alcançar esse objetivo eficientemente. |
 
 ### 2.3. Sentença de Posição do Produto
 
@@ -75,7 +75,7 @@ Dessa forma, o CodaMais pode ser inserido no contexto do mercado de informação
 | que           | desejam aprender a programar ou praticar lógicas de programação utilizando Linguagem C,                                                                                                                                                                                                                                                                               |
 | o CodaMais    | é uma aplicação Web,                                                                                                                                                                                                                                                                                                                                                      |
 | que           | apresenta conteúdos seguros e exercícios com correção de código submetido referente a Linguagem C                                                                                                                                                                                                                                                                         |
-| diferente de  | outros sites e ferramentas (Uri Online Judge, Codecademy, Hackerrank) que oferecem, em sua maioria, somente prática ou somente conteúdo em várias linguagens,                                                                                                                                                                                                             |
+| diferente de  | outros sites e ferramentas (<i>Uri Online Judge, Codecademy, Hackerrank</i>) que oferecem, em sua maioria, somente prática ou somente conteúdo em várias linguagens,                                                                                                                                                                                                             |
 | nosso produto | é focado no aprendizado grátis e eficiente da Linguagem C, unindo teoria - fonte de informação segura - e prática - exercícios de fixação e avulsos para manter a prática constante - em uma só plataforma, onde o estudante é estimulado por meio de técnicas de gamificação a solucionar problemas lógicos que fortalecem a noção de algoritmos e percepção de padrões. |
 
 
@@ -98,62 +98,62 @@ Dessa forma, o CodaMais pode ser inserido no contexto do mercado de informação
 
 ### 3.3. Ambiente do Usuário
 
-O software deve ser acessado a partir de um dispositivo conectado a internet, utilizando um navegador. A experiência do usuário deve ser similar em qualquer que seja o dispositivo, porém pode ser comprometida pela velocidade da internet.
+<p align="justify">O <i>software</i> deve ser acessado a partir de um dispositivo conectado a internet, utilizando um navegador. A experiência do usuário deve ser similar em qualquer que seja o dispositivo, porém pode ser comprometida pela velocidade da internet.
 
 ### 3.4. Alternativas e Competição
 
-#### 3.4.1. Codecademy
+#### 3.4.1. _Codecademy_
 
-É um site que possui uma plataforma interativa online e oferece aulas gratuitas de codificação em linguagens de programação. O serviço funciona de maneira que os usuários avancem nas lições, tendo contato com mais conceitos da linguagem progressivamente.
+<p align="justify">É um site que possui uma plataforma interativa online e oferece aulas gratuitas de codificação em linguagens de programação. O serviço funciona de maneira que os usuários avancem nas lições, tendo contato com mais conceitos da linguagem progressivamente.
 
 #### 3.4.2. _Hackerrank_
 
-_HackerRank_ é uma empresa de tecnologia que se concentra em desafios de programação competitiva para consumidores e empresas. Possui uma comunidade com mais de um milhão de programadores. Os desafios de programação do _HackerRank_ podem ser resolvidos em uma variedade de linguagens de programação (incluindo Java, C ++, PHP, Python, SQL).
+<p align="justify"><i>HackerRank</i> é uma empresa de tecnologia que se concentra em desafios de programação competitiva para consumidores e empresas. Possui uma comunidade com mais de um milhão de programadores. Os desafios de programação do <i>HackerRank</i> podem ser resolvidos em uma variedade de linguagens de programação (incluindo <i>Java, C ++, PHP, Python, SQL</i>).
 
-#### 3.4.3. Uri Online _Judge_
+#### 3.4.3. _Uri Online Judge_
 
-É uma plataforma que tem como finalidade a resolução de problemas e desafios em diferentes linguagens de programação, com formato competitivo. Além disso, existe um modo acadêmico, onde é possível que professores criem disciplinas e listas de exercícios para os alunos.
+<p align="justify">É uma plataforma que tem como finalidade a resolução de problemas e desafios em diferentes linguagens de programação, com formato competitivo. Além disso, existe um modo acadêmico, onde é possível que professores criem disciplinas e listas de exercícios para os alunos.
 
 ## 4. Envolvidos
 
 | Nome                              | Descrição                            | Principais Responsabilidades                                              |
 |-----------------------------------|--------------------------------------|---------------------------------------------------------------------------|
-| Allan Jefrey Pereira Nobre        | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
-| Hugo Alves dos Santos Barbosa     | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
-| Igor Gabriel Marciano Evangelista | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
-| João Paulo Nunes Soares           | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
-| Kairon Velozo Brito               | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
-| Roger da Silva Lenke              | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
-| Ronyell Henrique dos Santos       | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
-| Thiago Nogueira Freire            | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o software. |
+| Allan Jefrey Pereira Nobre        | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o <i>software</i>. |
+| Hugo Alves dos Santos Barbosa     | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o <i>software</i>. |
+| Igor Gabriel Marciano Evangelista | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o <i>software</i>. |
+| João Paulo Nunes Soares           | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o <i>software</i>. |
+| Kairon Velozo Brito               | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o <i>software</i>. |
+| Roger da Silva Lenke              | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o <i>software</i>. |
+| Ronyell Henrique dos Santos       | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o <i>software</i>. |
+| Thiago Nogueira Freire            | Membro da equipe de desenvolvimento. | Executar o projeto, desenvolvendo e mantendo a documentação e o <i>software</i>. |
 | Maurício Serrano            | Orientador e Avaliador do Projeto e Produto. | Acompanhar, avaliar e orientar o desenvolvimento do projeto. |
-| (Coach)            | Orientador do Projeto. | Acompanhar e orientar o desenvolvimento do projeto. |
+| (<i>Coach</i>)            | Orientador do Projeto. | Acompanhar e orientar o desenvolvimento do projeto. |
 
 ## 5. Visão Geral do Produto
 
 ### 5.1. Pespectiva do Produto
 
-O sistema tem como objetivo proporcionar uma maneira interativa e simples do usuário aprender a lógica de programação e as estruturas da linguagem C de maneira gamificada, o que permite que esse aprendizado seja menos árduo e mais interessante.
+<p align="justify">O sistema tem como objetivo proporcionar uma maneira interativa e simples do usuário aprender a lógica de programação e as estruturas da linguagem C de maneira gamificada, o que permite que esse aprendizado seja menos árduo e mais interessante.
 
 ### 5.2. Recursos do Produto
 
-| Gerenciar perfil de usuário  | O recurso permitirá o cadastro do usuário através dados como email e senha. O usuário também terá a possibilidade de acessar a área restrita utilizando seus dados de acesso pessoais.                                                                                                                  |
+| Gerenciar perfil de usuário  | O recurso permitirá o cadastro do usuário através de dados como <i>e-mail</i> e senha. O usuário também terá a possibilidade de acessar a área restrita utilizando seus dados de acesso pessoais.                                                                                                                  |
 |------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Postar no fórum              | Possibilita a postagem de dúvidas sobre o conteúdo proposto na plataforma pelo usuário. O recurso proporciona uma maior interação entre os usuários da plataforma.                                                                                                                                      |
-| Visualizar conteúdo          | Este recurso permite a visualização de conteúdos da plataforma pelo usuário cadastro. Estes recursos poderão ser textos explicativos, imagens para auxílio à compreensão do conteúdo e vídeos relacionados com o tema.                                                                                  |
+| Visualizar conteúdo          | Este recurso permite a visualização de conteúdos da plataforma pelo usuário cadastrado. Estes recursos poderão ser textos explicativos, imagens para auxílio à compreensão do conteúdo e vídeos relacionados com o tema.                                                                                  |
 | Visualizar exercícios        | Através de recurso os usuários da plataforma poderão visualizar os exercícios relacionados ao tópico estudado.                                                                                                                                                                                          |
-| Submeter exercícios          | A funcionalidade permitirá que os usuários submeta suas soluções aos exercícios propostos nos conteúdos. Além disso, o usuário poderá obter um feedback sobre a solução enviada.                                                                                                                        |
-| Obter ajuda sobre exercícios | Com esse recurso o usuário pode obter dicas sobre como solucionar exercícios, caso necessite.                                                                                                                                                                                                           |
-| Obter achievements           | Este recurso está relacionado à proposta de gamificação. Esta funcionalidade permitirá que o usuário obtenha achievements levando em consideração o seu engajamento com o conteúdo plataforma. Os achievements poderão ser obtidos também pelo o tempo de participação e interação com outros usuários. |
-| Ranking de Usuários          | Esta funcionalidade também está envolvida com a proposta de gamificação. Os usuários serão ranqueados levando em consideração os pontos obtidos durante a realização de diversas atividades disponíveis na plataforma, sejam elas teóricas ou práticas.                                                 |
+| Submeter exercícios          | A funcionalidade permitirá que os usuários submeta suas soluções aos exercícios propostos nos conteúdos. Além disso, o usuário poderá obter um <i>feedback</i> sobre a solução enviada.                                                                                                                        |
+| Obter ajuda sobre exercícios | Com esse recurso o usuário poderá obter dicas sobre como solucionar exercícios, caso necessite.                                                                                                                                                                                                           |
+| Obter <i>achievements</i>           | Este recurso está relacionado à proposta de gamificação. Esta funcionalidade permitirá que o usuário obtenha <i>achievements</i> levando em consideração o seu engajamento com o conteúdo plataforma. Os <i>achievements</i> poderão ser obtidos também pelo o tempo de participação e interação com outros usuários. |
+| <i>Ranking</i> de Usuários          | Esta funcionalidade também está envolvida com a proposta de gamificação. Os usuários serão ranqueados levando em consideração os pontos obtidos durante a realização de diversas atividades disponíveis na plataforma, sejam elas teóricas ou práticas.                                                 |
 
 ### 5.3. Requisitos Não Funcionais
 
 | Usabilidade     | A aplicação deve oferecer uma interface moderna e simples de ser utilizada, possibilitando uma boa experiência de uso ao usuário.                                  |
 |-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Confiabilidade  | A aplicação deve usufruir de boas práticas de segurança a fim de garantir a proteção de dados dos usuários e a frustração de possíveis ataques de mal-intecionados. |
-| Desempenho      | A aplicação deve oferecer desempenho rápido e satistatório em tarefas que envolvam feedback para o usuário.                                                        |
-| Suportabilidade | A aplicação deve ser compatível com os navegadores mais utilizados no mercado, tais como: Chrome, Firefox, Safari e Opera.                                         |
+| Confiabilidade  | A aplicação deve usufruir de boas práticas de segurança a fim de garantir a proteção de dados dos usuários e a frustração de possíveis ataques de mal-intencionados. |
+| Desempenho      | A aplicação deve oferecer desempenho rápido e satisfatório em tarefas que envolvam <i>feedback</i> para o usuário.                                                        |
+| Suportabilidade | A aplicação deve ser compatível com os navegadores mais utilizados no mercado, tais como: <i>Chrome, Firefox, Safari, Edge e Opera</i>.                                         |
 
 ## 6. Referências
 
