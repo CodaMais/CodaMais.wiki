@@ -51,7 +51,7 @@ Exemplos: “US01-<i>Login</i>”, “TS01-<i>RestructureDatabase</i>”
 ### 3.3 Política de Aprovação do Código
 
 <p align="justify">O código será aprovado caso seja funcional e siga todas as especificações da folha de estilo com a aplicação das técnicas de programação, tais como: indentação, presença de <i>loggings</i>, comentários, ou seja, o uso de programação defensiva. Além disso o código deverá conter uma cobertura de testes mínima determinada pelo time.
-O <i>Scrum master</i>* da <i>sprint</i> em questão deverá revisar o código presente em cada <i>pull request</i>. Caso não obedeça às regras e não seja explicado o não uso de uma das especificações estabelecidas acima o <i>Scrum master</i> <b>deverá recusar o <i>pull request</i></b> ao repositório oficial e voltar a <i>branch master</i> do repositório de desenvolvimento para a última versão estável.
+O <i>Scrum master</i>* da <i>sprint</i> em questão deverá revisar o código presente em cada <i>pull request</i>. Caso não obedeça às regras e não seja explicado o não uso de uma das especificações estabelecidas acima o <i>Scrum master</i> <b>deverá recusar o <i>pull request</i></b> a <i>branch master</i> e voltar a <i> branch devel</i> para a última versão estável.
 
 *Todos os integrantes do time também podem, e devem, revisar o código.
 
