@@ -47,7 +47,7 @@ O *scrum* foi escolhido por ser um processo iterativo e adaptável. Além disso,
 
 * _**Product Owner:**_ O *product owner* é quem possui conhecimento sobre o negócio no qual o projeto está inserido. É ele que descreve os requisitos que o projeto deve cumprir, priorizando cada uma das funcionalidades do produto. Como o CodaMais não possui cliente, a equipe de desenvolvimento considerou este papel irrelevante para o projeto, sendo a própria equipe responsável por definir os requisitos e priorizá-los.
 
-* _**Scrum Team:**_ O time *scrum* é responsável pela execução do projeto, desenvolvendo todos os requisitos levantados pelo *product owner*. A equipe define a forma como as atividades serão realizadas e também a ordem de realização das funcionalidades num ciclo de desenvolvimento, respeitando a prioridade. No CodaMais, a equipe *scrum* possui mais responsabilidades, de modo que os desenvolvedores devam definir todos os requisitos do produto, e priorizá-los.
+* _**Scrum Team:**_ The *scrum* team is responsible for the execution of the project, developing all the requirements raised by the *product owner*. The team defines how the activities will be performed and the order of accomplishment of the functionalities in a development cycle, respecting the priority. In this project, the *scrum* team has more responsibilities, so developers must set all product requirements, and prioritize them.
 
 #### 2.1.2 **Events**
 
