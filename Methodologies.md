@@ -37,9 +37,9 @@ The methodologies described here were chosen jointly by the development team in 
 
 ### **2.1 Scrum**
 
-*Scrum* é uma metodologia ágil para gerenciamento de projetos. Nela, os projetos são divididos em várias funcionalidades, as quais são desenvolvidas durante um período de tempo determinado.
+*Scrum* is an agile methodology for project management, which allows projects to be divided into several functionalities, which are developed over a given duration of time.
 
-O *scrum* foi escolhido por ser um processo iterativo e adaptável. Além disso, a metodologia é adequada ao tamanho do projeto e à quantidade de integrantes da equipe.
+Scrum has been chosen because it allows the process to be iterative and adaptive. In addition, the methodology is appropriate to the size of the project and the number of team members.
 
 #### 2.1.1 **Roles**
 
