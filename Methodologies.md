@@ -39,7 +39,7 @@ The methodologies described here were chosen jointly by the development team in 
 
 *Scrum* is an agile methodology for project management, which allows projects to be divided into several functionalities, which are developed over a given duration of time.
 
-Scrum has been chosen because it allows the process to be iterative and adaptive. In addition, the methodology is appropriate to the size of the project and the number of team members.
+*Scrum* has been chosen because it allows the process to be iterative and adaptive. In addition, the methodology is appropriate to the size of the project and the number of team members.
 
 #### 2.1.1 **Roles**
 
@@ -73,11 +73,9 @@ Scrum has been chosen because it allows the process to be iterative and adaptive
 
 Among the many practices of XP, the following will be used in the project:
 
-* _**User Stories:**_ As histórias de usuário são, normalmente, cartões que descrevem uma funcionalidade e indicam o objetivo em relação a desenvolvedores, usuários, ou outros envolvidos com o projeto. No CodaMais, as histórias são definidas pelo *scrum team* no formato "Eu, como ______, desejo ______ para ______.", sendo detalhadas posteriormente no *sprint backlog*.
-
+* _**User Stories:**_ User stories are typically cards that describe a feature and indicate the purpose in relation to the developers, users, or others involved with the project. In the project, stories are defined by the *scrum team* in the following format "I, as ______, wish ______ to ______." and are detailed later in the *sprint backlog*.
 
 * _**Pair Programming:**_ A programação pareada é uma prática que sugere que todo código seja feito em pares, com o objetivo de encontrar erros durante o período de desenvolvimento. 
-
 
 * _**Continuous Integration**_ The continuous integration is a practice used to ensure the consistency of the code, even though there are many developers working on it. In the project, the continuous integration will be accomplished using the *Travis* tool, that is described in the [Tool Management Plan][Tool Management Plan].
 
