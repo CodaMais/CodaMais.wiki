@@ -12,7 +12,7 @@
 [2. Introdução](#2-introdução)  
 [3. Ferramentas de Comunicação](#3-ferramentas-de-comunicação)  
 [4. _GitHub_](#4-github)  
-[5. Distribuição de Tarefas](#5-distribuição-de-tarefas)  
+[5. _ZenHub_](#5-zenhub)  
 [6. _Python_](#6-python)  
 [7. _Django_](#7-django)  
 [8. _Atom_](#8-atom)  
