@@ -29,7 +29,7 @@
 ------------------------------------
 ## 1. Introduction
 
-Este documento tem como objetivo explicar as metodologias utilizadas no projeto [CodaMais][CodaMais], para a disciplina de Técnicas de Programação, bem como suas adaptações e mudanças.
+This document aims to describe the methodologies used in the [CodaMais] [CodaMais] project, for the course of Programming Techniques, as well as the adaptations and changes made to meet the needs of the project.
 
 ## 2. Methodologies Used
 
