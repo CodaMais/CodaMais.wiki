@@ -55,16 +55,11 @@
 
 <p align="justify">Para o controle de versão será usada a ferramenta <i>GitHub</i>. Além de ser uma plataforma bem completa, existem diversas ferramentas de integração que facilita o desenvolvimento, como o <i>ZenHub</i>.  
 
-### 5. <i>Kanban<i>
+### 5. <i>ZenHub<i>
 
-#### 5.1 <i>ZenHub<i>
 ![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Logo_Zenhub.io.png)
 
 <p align="justify">O <i>ZenHub</i> será a ferramenta para controle e distribuição de <i>issues</i>/histórias. Ele oferece um quadro inspirado em <i>KanBan</i> para o gerenciamento do andamento do projeto, possibilita a criação de épicos, pontuação de histórias, acompanhamento do <i>burning down</i>, entre outras funcionalidades.
-
-#### 5.2 Quadro de Conhecimentos
-
-#### 5.3 Quadro de Humor
 
 ### 6. _Python_
 
@@ -95,3 +90,11 @@
 ![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/code-climate.png)
 
 <p align="justify">O <i>Code Climate</i> é uma ferramenta que utiliza a análise estática para gerar relatórios de pontos onde deve-se melhorar o código-fonte. Ele detecta duplicação, más práticas, nível de complexidade, vulnerabilidades, entre outros. Ele utiliza a métrica <i>GPA</i> como forma de indicar a qualidade geral do código da aplicação. O <i>Code Climate</i> também indica o índice de cobertura de testes.
+
+### 11. Quadros
+
+#### 11.1 Quadro de Conhecimentos
+
+#### 11.2 Quadro de Humor
+
+#### 11.3 Quadro de Pareamento
