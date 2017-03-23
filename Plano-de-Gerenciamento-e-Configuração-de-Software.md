@@ -48,7 +48,7 @@ Para finalizar essa etapa, seu terminal deve-se parecer com algo assim:
         ``$ workon ambvirtual``  
 
 Assim como no outro método, ao final, seu terminal deve-se parecer com algo assim:  
-	``(virtual) ~/meu_django $``  
+	``(virtual) ~/tec_prog $``  
 
 **Passo 7**  
 Agora dentro da virtualenv basta instalar o Django:  
