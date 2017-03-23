@@ -51,7 +51,7 @@ O *scrum* foi escolhido por ser um processo iterativo e adaptável. Além disso,
 
 #### 2.1.2 **Events**
 
-* _**Sprint:**_ Uma *sprint* é, no *scrum*, um ciclo de desenvolvimento de tempo determinado, onde as funcionalidades de um projeto são, de fato, desenvolvidas. Para o *CodaMais*, o tempo de cada sprint foi definido para duas semanas. Esse tempo foi escolhido pela equipe, porque uma sprint mais longa possibilita um maior estudo da linguagem na qual o projeto irá ser realizado, além de permitir uma adaptação segura dos membros à forma como a equipe funciona.
+* _**Sprint:**_ A *sprint* in *scrum* is a cycle of development with a certain duration time, where the functionalities of a project are, in fact, developed. For this project, the duration of each sprint has been set for two weeks. This duration was chosen by the team, because a longer sprint allows a greater study of the language in which the project will be developed, besides allowing a safe adaptation of the members to the way the team works.
 
 * _**Daily Scrum:**_ O *daily scrum* é uma reunião realizada diariamente durante a *sprint*. O objetivo desta reunião é manter todos os membros atualizados sobre o que foi feito no dia anterior, as dificuldades que estão sendo encontradas e o que foi planejado para o dia em questão. A equipe do projeto definiu que, caso não seja possível realizar a reunião presencialmente por conta de diferenças nos horários, ela deve ser realizada digitalmente, utilizando um dos meios de comunicação listadas no [Plano de Gerenciamento de Ferramentas][Plano de Gerenciamento de Ferramentas].
 
