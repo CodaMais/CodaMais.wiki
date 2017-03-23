@@ -65,7 +65,7 @@ The methodologies described here were chosen jointly by the development team in 
 
 * _**Product Backlog:**_ It is a list of the features that will be developed in the project, defined and prioritized by the *product owner*. In the project, this *backlog* will be made entirely by the *scrum team* in the planning phase, since the scope is well defined and the role of *product owner* has been removed.
 
-* _**Sprint Backlog:**_ Este *backlog* é originado da reunião de planejamento da *sprint*, onde são definidas quais funcionalidades serão construídas ao longo do ciclo de desenvolvimento, seguindo a ordem de prioridade escolhida pelo *scrum team*.
+* _**Sprint Backlog:**_ This *backlog* comes from the sprint planning meeting, which defines which features will be developed along the development cycle, respecting the order of priority defined by the *scrum team*.
 
 ### **2.2 eXtreme Programming (XP)**
 
