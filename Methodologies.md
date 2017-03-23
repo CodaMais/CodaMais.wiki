@@ -75,12 +75,9 @@ Among the many practices of XP, the following will be used in the project:
 
 * _**User Stories:**_ User stories are typically cards that describe a feature and indicate the purpose in relation to the developers, users, or others involved with the project. In the project, stories are defined by the *scrum team* in the following format "I, as ______, wish ______ to ______." and are detailed later in the *sprint backlog*.
 
-* _**Pair Programming:**_ A programação pareada é uma prática que sugere que todo código seja feito em pares, com o objetivo de encontrar erros durante o período de desenvolvimento. 
+* _**Pair Programming:**_ It is a practice that suggests that the code must be developed in pairs, thus contributing to the avoidance of possible errors. 
 
 * _**Continuous Integration**_ The continuous integration is a practice used to ensure the consistency of the code, even though there are many developers working on it. In the project, the continuous integration will be accomplished using the *Travis* tool, that is described in the [Tool Management Plan][Tool Management Plan].
-
-
-
 
 [CodaMais]:https://github.com/CodaMais/CodaMais/wiki
 [Tool Management Plan]:https://github.com/CodaMais/CodaMais/wiki/Tool-Management-Plan
