@@ -57,7 +57,7 @@ O *scrum* foi escolhido por ser um processo iterativo e adaptável. Além disso,
 
 * _**Sprint Planning Meeting:**_ The sprint planning meeting happens at the beginning of each one. At this meeting, the *product owner* prioritizes which features to develop. However, as it was decided that this role would not be adopted in the project, the responsibility for prioritization was migrated to the development team. A *sprint review meeting* is held in person, however, the development team has defined that the meeting can be held remotely if necessary.
 
-* _**Sprint Review Meeting:**_ Esta reunião é realizada no fim de cada sprint, onde o *scrum team* mostra quais foram as funcionalidades desenvolvidas durante a *sprint*, e quais metas foram alcançadas. No CodaMais, a equipe de desenvolvimento definiu que a reunião pode ser realizada remotamente caso seja necessário.
+* _**Sprint Review Meeting:**_ This meeting is held at the end of each sprint, where the *scrum team* shows what features were developed during the sprint, and what goals were achieved. In the project, the development team has defined that the meeting can be held remotely if necessary.
 
 * _**Sprint Retrospective:**_ É uma reunião realizada ao final da *sprint*, onde a equipe identifica o que funcionou, quais foram os pontos positivos e quais foram os pontos negativos.
 
