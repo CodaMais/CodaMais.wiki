@@ -55,11 +55,16 @@
 
 <p align="justify">Para o controle de versão será usada a ferramenta <i>GitHub</i>. Além de ser uma plataforma bem completa, existem diversas ferramentas de integração que facilita o desenvolvimento, como o <i>ZenHub</i>.  
 
-### 5. Distribuição de Tarefas
+### 5. <i>Kanban<i>
 
+#### 5.1 <i>ZenHub<i>
 ![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Logo_Zenhub.io.png)
 
 <p align="justify">O <i>ZenHub</i> será a ferramenta para controle e distribuição de <i>issues</i>/histórias. Ele oferece um quadro inspirado em <i>KanBan</i> para o gerenciamento do andamento do projeto, possibilita a criação de épicos, pontuação de histórias, acompanhamento do <i>burning down</i>, entre outras funcionalidades.
+
+#### 5.2 Quadro de Conhecimentos
+
+#### 5.3 Quadro de Humor
 
 ### 6. _Python_
 
