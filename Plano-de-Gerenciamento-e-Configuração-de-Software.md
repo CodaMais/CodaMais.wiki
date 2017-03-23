@@ -37,7 +37,7 @@
 
 ### 3.1 Política de _Commits_
 
-<p align="justify">Os <i>commits<i> devem ser atômicos, representando uma funcionalidade ou parte dela. A mensagem deve descrever o que foi produzido de forma sucinta, resumida e em inglês respeitando o seguinte padrão: <b><Texto com a primeira letra da frase maiúscula, verbo no gerúndio, terminando com ponto final.></b> .
+<p align="justify">Os <i>commits</i> devem ser atômicos, representando uma funcionalidade ou parte dela. A mensagem deve descrever o que foi produzido de forma sucinta, resumida e em inglês respeitando o seguinte padrão: <b><Texto com a primeira letra da frase maiúscula, verbo no gerúndio, terminando com ponto final.></b> .
 Exemplo: “<i>Adding makefile.</i>”
 
 ### 3.2 Política de _Branches_
