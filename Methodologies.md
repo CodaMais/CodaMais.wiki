@@ -63,7 +63,7 @@ O *scrum* foi escolhido por ser um processo iterativo e adaptável. Além disso,
 
 #### 2.1.3 **Artifacts**
 
-* _**Product Backlog:**_ É uma lista das funcionalidades que irão ser desenvolvidas no projeto, definidas e priorizadas pelo *product owner*. No CodaMais, este *backlog* será feito por completo pelo *scrum team* na fase de planejamento, já que o escopo é bem definido e o papel de *product owner* não foi utilizado.
+* _**Product Backlog:**_ It is a list of the features that will be developed in the project, defined and prioritized by the *product owner*. In the project, this *backlog* will be made entirely by the *scrum team* in the planning phase, since the scope is well defined and the role of *product owner* has been removed.
 
 * _**Sprint Backlog:**_ Este *backlog* é originado da reunião de planejamento da *sprint*, onde são definidas quais funcionalidades serão construídas ao longo do ciclo de desenvolvimento, seguindo a ordem de prioridade escolhida pelo *scrum team*.
 
