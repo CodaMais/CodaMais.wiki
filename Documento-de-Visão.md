@@ -106,11 +106,11 @@ O software deve ser acessado a partir de um dispositivo conectado a internet, ut
 
 É um site que possui uma plataforma interativa online e oferece aulas gratuitas de codificação em linguagens de programação. O serviço funciona de maneira que os usuários avancem nas lições, tendo contato com mais conceitos da linguagem progressivamente.
 
-#### 3.4.2. Hackerrank
+#### 3.4.2. _Hackerrank_
 
-HackerRank é uma empresa de tecnologia que se concentra em desafios de programação competitiva para consumidores e empresas. Possui uma comunidade com mais de de mais de um milhão de programadores. Os desafios de programação do HackerRank podem ser resolvidos em uma variedade de linguagens de programação (incluindo Java, C ++, PHP, Python, SQL).
+_HackerRank_ é uma empresa de tecnologia que se concentra em desafios de programação competitiva para consumidores e empresas. Possui uma comunidade com mais de um milhão de programadores. Os desafios de programação do _HackerRank_ podem ser resolvidos em uma variedade de linguagens de programação (incluindo Java, C ++, PHP, Python, SQL).
 
-#### 3.4.3. Uri Online Judge
+#### 3.4.3. Uri Online _Judge_
 
 É uma plataforma que tem como finalidade a resolução de problemas e desafios em diferentes linguagens de programação, com formato competitivo. Além disso, existe um modo acadêmico, onde é possível que professores criem disciplinas e listas de exercícios para os alunos.
 
