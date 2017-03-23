@@ -71,7 +71,7 @@ O *scrum* foi escolhido por ser um processo iterativo e adaptável. Além disso,
 
 *eXtreme Programming* is a software development methodology that aims to create high-quality products. Many of the rules of this methodology are similar to the events used in the scrum and relate to good programming practices. Thus, the objective of the course can be achieved more efficiently.
 
-Entre as diversas práticas do XP, serão utilizadas no projeto:
+Among the many practices of XP, the following will be used in the project:
 
 * _**User Stories:**_ As histórias de usuário são, normalmente, cartões que descrevem uma funcionalidade e indicam o objetivo em relação a desenvolvedores, usuários, ou outros envolvidos com o projeto. No CodaMais, as histórias são definidas pelo *scrum team* no formato "Eu, como ______, desejo ______ para ______.", sendo detalhadas posteriormente no *sprint backlog*.
 
