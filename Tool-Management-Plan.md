@@ -34,13 +34,13 @@ This document aims to describe the tools used for the development of the project
 
 ![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/telegram.png)
 
-<p align="justify"><i>Telegram</i> is an application for messaging, allowing the sending and receiving of content in text, video, audio and image. Besides the version for smartphones, it is possible to use it in browsers, which facilitates the integration between the members of the project. Another feature that Telegram offers is a notification system integrated with <i>GitHub</i>. It allows to sending a message to the developers in each <i>commit</ i> to the repository.
+<p align="justify"><i>Telegram</i> is an application for messaging, allowing the sending and receiving of content in text, video, audio and image. Besides the version for smartphones, it is possible to use it in browsers, which facilitates the integration between the members of the project. Another feature that Telegram offers is a notification system integrated with <i>GitHub</i>. It allows to sending a message to the developers in each <i>commit</i> to the repository.
 
 #### 3.2 _Hangouts_
 
 ![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/hangouts.png)
 
-<p align="justify">O <i>hangouts</i> é um recurso que permite a interação dos usuários através de videoconferência. Ele será usado para reuniões não presenciais entre os desenvolvedores.
+<p align="justify"><i>Hangouts</i> is a service that allows users to interact through videoconferencing. It will be used for remote meetings.
 
 #### 3.3 _Google Drive_
 
