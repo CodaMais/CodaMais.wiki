@@ -23,3 +23,4 @@ Este documento tem como objetivo tornar claro o planejamento da release do softw
 ## 4. Product Backlog
 
 ## 5. Quadro de conhecimento
+![Remotos](https://lh6.googleusercontent.com/QVvjnEVZZEEl7Hf5X2fc-befCubDdhY9Tj3Zty_tDfp4XdTZ9EORZ3YRb8eUOn16luHmEy3y-LVgSSU=w1366-h662-rw)
