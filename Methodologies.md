@@ -15,7 +15,7 @@
 | 20/03/2017 | 2.0 | Events (Sprint Retrospective) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 2.1 | Artifacts (Product Backlog, Sprint Backlog) | Roger Lenke, Allan Jefrey |
 | 20/03/2017 | 2.2 | Methodologies Used (XP) | Roger Lenke, Allan Jefrey |
-| 20/03/2017 | 2.3 | Práticas (XP) | Roger Lenke, Allan Jefrey |
+| 20/03/2017 | 2.3 | Practices (XP) | Roger Lenke, Allan Jefrey |
 
 ------------------------------------
 
