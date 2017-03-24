@@ -156,6 +156,6 @@ The system aims to provide an interactive and user-friendly way to learn program
 
 ## 6. References
 
-### 6.1. URI Online Judge. Disponível em <[www.urionlinejudge.com.br](www.urionlinejudge.com.br)>. Access in: 18/03/2017.
-### 6.2. Hackerrank. Disponível em <[https://www.hackerrank.com/aboutus](https://www.hackerrank.com/aboutus)>. Access in: 18/03/2017.
-### 6.3. Codecademy. Disponível em <[https://www.codecademy.com/pt/about](https://www.codecademy.com/pt/about)>. Access in: 18/03/2017.
+### 6.1. URI Online Judge. Available on <[www.urionlinejudge.com.br](www.urionlinejudge.com.br)>. Access in: 18/03/2017.
+### 6.2. Hackerrank. Available on <[https://www.hackerrank.com/aboutus](https://www.hackerrank.com/aboutus)>. Access in: 18/03/2017.
+### 6.3. Codecademy. Available on <[https://www.codecademy.com/pt/about](https://www.codecademy.com/pt/about)>. Access in: 18/03/2017.
