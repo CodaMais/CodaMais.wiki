@@ -59,7 +59,7 @@ The methodologies described here were chosen jointly by the development team in 
 
 * _**Sprint Review Meeting:**_ This meeting is held at the end of each sprint, where the *scrum team* shows what features were developed during the sprint, and what goals were achieved. In the project, the development team has defined that the meeting can be held remotely if necessary.
 
-*_**Sprint Retrospective:**_ This meeting held at the end of the *sprint*, where the team identifies what worked, what were the positive points and what were the negative ones.
+* _**Sprint Retrospective:**_ This meeting held at the end of the *sprint*, where the team identifies what worked, what were the positive points and what were the negative ones.
 
 #### 2.1.3 **Artifacts**
 
