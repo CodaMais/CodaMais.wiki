@@ -1,8 +1,6 @@
-/// OBJETIVO DO APLICATIVO \\\
+## Team
 
-## Equipe
-
-|               Membro              |           Email           |       GitHub      |
+|               Member              |           Email           |       GitHub      |
 |:---------------------------------:|:-------------------------:|:-----------------:|
 |     Allan Jefrey Pereira Nobre    |   allanjefrey9@gmail.com  |[@AllanNobre](https://github.com/AllanNobre)|
 |   Hugo Alves dos Santos Barbosa   |    hugo.asb96@gmail.com   |[@hugo-asb](https://github.com/hugo-asb)|
