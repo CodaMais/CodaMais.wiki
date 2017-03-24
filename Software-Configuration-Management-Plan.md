@@ -20,7 +20,7 @@
 
 ## 2. Tools
 
-| Tool | Versio | Description     |
+| Tool | Version | Description     |
 |:---------:|:------:|:-------------:|
 | _Python_ |  3.5.2  | Programming language used as the basis of the project | 
 | _Django_ |  1.10.6  | Framework used for web application development | 
@@ -38,7 +38,7 @@
 ### 3.1 Commits policy
 
 <p align="justify">Commits must be atomic, representing a feature or part of it. The message should describe what has been produced succinctly, summarized and in English respecting the following pattern: <b>< Text with the first letter of the sentence upper case, verb ending in ing, ending with end point. ></b>.
-Exemple: “<i>Adding makefile.</i>”
+Example: “<i>Adding makefile.</i>”
 
 ### 3.2 Branches policy
 
@@ -46,7 +46,7 @@ Exemple: “<i>Adding makefile.</i>”
 Upon completion of the feature, responsible developers should merge the contents of the helper branch in which the functionality was developed with the devel branch. This task must be performed with the <i>merge</i> command. The functionality should be integrated into the master through <i>pull request</i>, where the quality of the code will be analyzed.
 
 Auxiliary branches should be created from the following pattern: <b>US<Number of <i>User story</i>>-<Description (in English)> or TS<Number of <i>Technical story</i>>-<Description (in English)></b>. Where US stands for user stories and TS technical stories.
-Exemples: “US01-<i>Login</i>”, “TS01-<i>RestructureDatabase</i>”
+Examples: “US01-<i>Login</i>”, “TS01-<i>RestructureDatabase</i>”
 
 ### 3.3 Code Approval Policy
 
