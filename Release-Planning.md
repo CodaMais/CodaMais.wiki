@@ -25,6 +25,7 @@ The period between the start of the project (03/13/2017) and the start date of t
 
 ## 3. Organization of functionalities
 The functionalities were defined from 6 main groups:
+
  - Student and Administrator    
  - Exercises    
  - Content   
