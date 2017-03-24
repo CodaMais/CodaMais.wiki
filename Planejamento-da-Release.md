@@ -23,7 +23,7 @@ Pelo planejamento inicial, o projeto será composto de 5 Sprints. A primeira com
 
 O período entre o início do projeto (03/13/2017) e a data de início da primeira sprint foi destinado ao planejamento, a fim de mitigar possíveis problemas o desenvolvimento.
 
-![Remotos](https://lh3.googleusercontent.com/NOwEHbLc1-08WEwscmxqFYTVl8JVRaaVjRDakfw2ZbpkjOIiPfpb7iJtfuz-tbgWexFOQYeX_3_0Rd0=w1920-h950)
+![Remotos](https://lh3.googleusercontent.com/UBHfgPtBk_IIvNVXrSBDaoT0nLOBfgOdGsNFQtqHFmOKLfge6xX5qyLaqVKYblC7ZsrIvRa7=w1920-h950)
 
 ## 3. Product Backlog
 
@@ -35,7 +35,7 @@ As histórias de usuário responsáveis por guiar o desenvolvimento estão indic
 Essas histórias foram agrupadas em _Epics_, ou Épicos, utilizando a ferramenta [Zenhub][Zenhub]. Essa decisão foi tomada para que houvesse uma melhor organização das atividades que serão realizadas e para possibilitar a rastreabilidade entre histórias e funcionalidades. O estado de cada história pode ser encontrado, caso o navegador possua o _Zenhub_ na aba [Boards][Boards] do repositório.
 
 ## 5. Quadro de conhecimento
-![Remotos](https://lh3.googleusercontent.com/gzdpHkdS0TFTBgSFYo1W67m1c6v4Et0aasJMibTtnCHpnfigNjwan602aZhMUEndLsLWw1XkcVaK2ek=w1920-h901-rw)
+![Remotos](https://lh6.googleusercontent.com/gZxxgrBGN1FZiDpTILcXovpwhSMYu36u-c22sUEg5jUMWBCyZPIZm4Q0kvTohrbxhJH3sYHT=w1920-h950-rw)
 
 
 [Issues]:https://github.com/CodaMais/CodaMais/issues  
