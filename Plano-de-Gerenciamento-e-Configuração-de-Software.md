@@ -95,7 +95,7 @@ Vamos iniciar sua execução através de:
 	``$ source virtual/bin/activate``  
 
 Para finalizar essa etapa, seu terminal deve-se parecer com algo assim:  
-	``(virtual) ~/meu_django $``  
+	``(virtual) ~/tec_prog $``  
 
 **Passo 7**  
 Agora dentro da virtualenv basta instalar o Django:  
@@ -113,7 +113,7 @@ Pronto! Seu ambiente para desenvolvimento Django está configurado.
 
 **Saindo do ambiente virtual**  
 Caso você precise sair do ambiente virtual (para criar um outro ambiente por exemplo), utilizando o virtualenvwrapper, você só precisa utilizar o seguinte comando:  
-        ``(ambvirtual) ~$ deactivate``  
+        ``(virtual) ~$ deactivate``  
 
 Em seguida, seu terminal terá o seguinte modelo:  
          ``~$``
