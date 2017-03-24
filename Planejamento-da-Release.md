@@ -19,9 +19,9 @@
 Este documento tem como objetivo tornar claro o planejamento da release do software _CodaMais_, especificando a organização das funcionalidades e quais são elas.
 
 ## 2. Planejamento
-Pelo planejamento inicial, o projeto será composto de 5 Sprints. A primeira começará em 25/03/2017 e a última terminará em 03/03/2017.
+Pelo planejamento inicial, o projeto será composto de 5 Sprints. A primeira começará em 25/03/2017 e a última terminará em 02/06/2017.
 
-O período entre o início do projeto (03/13/2017) e a data de início da primeira sprint foi destinado ao planejamento, a fim de mitigar possíveis problemas o desenvolvimento.
+O período entre o início do projeto (13/03/2017) e a data de início da primeira sprint foi destinado ao planejamento, a fim de mitigar possíveis problemas o desenvolvimento.
 
 ![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/pt_planning.png)
 
