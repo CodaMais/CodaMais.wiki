@@ -54,3 +54,66 @@ Exemples: “US01-<i>Login</i>”, “TS01-<i>RestructureDatabase</i>”
 The <i>sprint</i> <i>Scrum master</i>* concerned shall review the present code in each <i>pull request</i>. If you do not obey the rules and do not explain why you did not use one of the specifications the <i>Scrum master</i> <b>shall refuse the <i>pull request</i></b> of <i>branch master</i> and come back to <i> branch devel</i> to the last stable version.
 
 *All team members can also, and should, revise the code.
+
+## 4. Environment Setting  
+
+To set up correctly follow the steps below straight into your terminal:  
+**OBS:** Configurations accomplished in linux 64 bits.  
+
+**Step 1**  
+Check if you already have python in your machine.  
+      ``$ python3 --version``  
+
+**Step 2**  
+If you do not, execute:  
+**Ubuntu**  
+      ``$ sudo apt-get install python3.4``  
+
+Done it, now is necessary install the virtual environment (**virtualenv**).  
+
+**Step 3**  
+Check if you already have virtualenv:  
+	``$ virtualenv --version``  
+	
+**Step 4**  
+If you do not have an installed version, execute:  
+	``$ sudo apt-get install python-virtualenv``  
+
+Done, with virtualenv installed we can continue.  
+
+**Step 5**  
+Create a folder(any name):  
+	``$ mkdir tec_prog``  
+Acessess this folder:  
+	``$ cd tec_prog``  
+And here we will create the virtual environment called virtual(any name), type it:  
+	``python3 -m venv virtual``  
+
+**Step 6**  
+Done it, Realize that we will have a new directory called virtual.  
+Let's start your execution through:  
+	``$ source virtual/bin/activate``  
+
+To finish this step, your terminal should look something like this:  
+	``(virtual) ~/my_django $``  
+
+**Step 7**  
+Now inside virtualenv just install Django:  
+	``(virtual) ~$ pip install django``  
+
+OBS.: If you do not have the pip installed on your machine, run the command:  
+        ``apt-get install python-pip``  
+
+And to have the most recent version, execute:   
+        ``pip install -U pip``
+or 
+        ``pip install --upgrade pip`` 
+ 
+Ready! Your Django development environment is configured.    
+
+**Exiting from the virtual environment**  
+If you need to exit the virtual environment (to create another environment for example) using virtualenvwrapper, you only need to use the following command:  
+        ``(ambvirtual) ~$ deactivate``  
+
+Then your terminal will have the following template:  
+         ``~$``
