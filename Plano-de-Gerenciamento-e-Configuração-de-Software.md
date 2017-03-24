@@ -3,7 +3,7 @@
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
 |18/03/2017 |  1.0   | Ferramentas e Políticas| Ronyell |
-|18/03/2017 |  2.0   | Introdução| Roger Lenke |
+|18/03/2017 |  1.1   | Introdução| Roger Lenke |
 
 -----
   
