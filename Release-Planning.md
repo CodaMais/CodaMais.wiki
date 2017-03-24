@@ -37,3 +37,4 @@ From then on, the stories were defined. Below is the Product Backlog with all us
 
 ## 5. Initial knowledge table
 At the start of the project, the team's knowledge framework is as follows:
+![Remotos](https://lh6.googleusercontent.com/QVvjnEVZZEEl7Hf5X2fc-befCubDdhY9Tj3Zty_tDfp4XdTZ9EORZ3YRb8eUOn16luHmEy3y-LVgSSU=w1366-h662-rw)
