@@ -4,6 +4,7 @@
 |:-----:|:-----:|:----------:|:-----:|
 | 23/03/2017 | 1.0 | Início do Documento | Roger Lenke |
 | 23/03/2017 | 1.1 | Organização das histórias de usuário no repositório | Roger Lenke |
+| 23/03/2017 | 1.2 | Adicionando imagens | Roger Lenke |
 
 ## Sumário
 
@@ -22,6 +23,8 @@ Pelo planejamento inicial, o projeto será composto de 5 Sprints. A primeira com
 
 O período entre o início do projeto (03/13/2017) e a data de início da primeira sprint foi destinado ao planejamento, a fim de mitigar possíveis problemas o desenvolvimento.
 
+![Remotos](https://lh3.googleusercontent.com/NOwEHbLc1-08WEwscmxqFYTVl8JVRaaVjRDakfw2ZbpkjOIiPfpb7iJtfuz-tbgWexFOQYeX_3_0Rd0=w1920-h950)
+
 ## 3. Product Backlog
 
 
@@ -32,7 +35,7 @@ As histórias de usuário responsáveis por guiar o desenvolvimento estão indic
 Essas histórias foram agrupadas em _Epics_, ou Épicos, utilizando a ferramenta [Zenhub][Zenhub]. Essa decisão foi tomada para que houvesse uma melhor organização das atividades que serão realizadas e para possibilitar a rastreabilidade entre histórias e funcionalidades. O estado de cada história pode ser encontrado, caso o navegador possua o _Zenhub_ na aba [Boards][Boards] do repositório.
 
 ## 5. Quadro de conhecimento
-![Remotos](https://lh6.googleusercontent.com/QVvjnEVZZEEl7Hf5X2fc-befCubDdhY9Tj3Zty_tDfp4XdTZ9EORZ3YRb8eUOn16luHmEy3y-LVgSSU=w1366-h662-rw)
+![Remotos](https://lh3.googleusercontent.com/gzdpHkdS0TFTBgSFYo1W67m1c6v4Et0aasJMibTtnCHpnfigNjwan602aZhMUEndLsLWw1XkcVaK2ek=w1920-h901-rw)
 
 
 [Issues]:https://github.com/CodaMais/CodaMais/issues  
