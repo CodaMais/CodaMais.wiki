@@ -95,11 +95,3 @@ This document aims to describe the tools used for the development of the project
 
 <p align="justify"><i>Code Climate</i> is a tool that uses static analysis to generate reports of points where the source code should be improved. It detects duplication, bad practices, complexity level, vulnerabilities, among others. It uses the <i>GPA</i> metric as a way to indicate the overall quality of the application code. <i>Code Climate</i> also indicates the coverage rate for tests.
 </p>
-
-### 11. Boards
-
-#### 11.1 Knowledge board
-
-#### 11.2 Mood board
-
-#### 11.3 Pairing board
