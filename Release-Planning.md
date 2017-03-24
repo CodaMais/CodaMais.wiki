@@ -24,7 +24,7 @@ By the initial planning, the project will have five sprints. The first one will 
 
 The week between the project start and the first sprint start was destinated to planning.
 
-![Remotos](https://lh5.googleusercontent.com/l050EvkCl6wIUpQCUuEu8nnPXF1mHISZJ94F2WPFB7AfSGqBBNiqshkGDtE75ZIFlHrjOzBA=w1920-h950)
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/en_planning.png)
 
 ## 3. Product Backlog
 
@@ -36,7 +36,7 @@ The User Stories are indicated at the [Issues][Issues] tab. Each issue correspon
 Those stories were grouped in Epics, using [Zenhub][Zenhub]. This was done to better organize the project tasks and to provide a way to track stories and features. The state of each story can be found at the [Boards][Boards] tab.
 
 ## 5. Knowledge Board
-![Remotos](https://lh6.googleusercontent.com/gZxxgrBGN1FZiDpTILcXovpwhSMYu36u-c22sUEg5jUMWBCyZPIZm4Q0kvTohrbxhJH3sYHT=w1920-h950-rw)
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/initial_knowledge.png)
 
 
 [Issues]:https://github.com/CodaMais/CodaMais/issues  
