@@ -28,6 +28,8 @@ The week between the project start and the first sprint start was destinated to 
 
 ## 3. Product Backlog
 
+![Imgur](http://i.imgur.com/Ytokr2u.png)  
+![Imgur](http://i.imgur.com/ncz8LaT.png)  
 
 ## 4.User Stories Organization
 
