@@ -50,7 +50,7 @@
 
 <p align="justify">Este documento contém detalhes a respeito das características do sistema a ser construído, esclarecendo os problemas que estimularam sua criação e as soluções a eles propostas.
 
-A organização se dá da seguinte forma: inicialmente estão esclarecidas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. Posteriormente, são apresentados os recursos do produto e suas funcionalidades.
+<p align="justify">A organização se dá da seguinte forma: inicialmente estão esclarecidas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. Posteriormente, são apresentados os recursos do produto e suas funcionalidades.
 
 ## 2. Posicionamento
 
@@ -58,7 +58,7 @@ A organização se dá da seguinte forma: inicialmente estão esclarecidas as ra
 
 <p align="justify">O modelo tradicional de estudo, onde o professor expõe o conteúdo e o aluno  somente recebe a informação - na maioria dos casos de forma passiva -, está cada vez mais inadequado à realidade atual. Várias pessoas estudam de forma independente, buscando conhecimento a respeito de diversos assuntos que possam lhes interessar.
 
-Dessa forma, o CodaMais pode ser inserido no contexto do mercado de informação, de modo a apresentar conteúdos seguros, teoria e prática em um só lugar, uma forma de aprendizado independente e eficiente, bem como meios para manter o estudante interessado no conhecimento e constantemente praticando a programação em linguagem C para solucionar problemas lógicos que podem auxiliá-lo em problemas reais do dia a dia.
+<p align="justify">Dessa forma, o CodaMais pode ser inserido no contexto do mercado de informação, de modo a apresentar conteúdos seguros, teoria e prática em um só lugar, uma forma de aprendizado independente e eficiente, bem como meios para manter o estudante interessado no conhecimento e constantemente praticando a programação em linguagem C para solucionar problemas lógicos que podem auxiliá-lo em problemas reais do dia a dia.
 
 ### 2.2. Descrição do Problema
 
