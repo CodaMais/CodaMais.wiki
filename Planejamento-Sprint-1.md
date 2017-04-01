@@ -28,6 +28,7 @@
 ## 3. Histórias da _Sprint_
 
 **US01** - Eu, como estudante, desejo criar uma conta para usufruir das funcionalidades do CodaMais.  
+
 **_Tasks_**:  
 - Criar página de registro, recebendo email, senha, nickname e nome.
 
@@ -48,84 +49,180 @@
 
 
 **US04** - Eu, como estudante ou administrador, desejo realizar _login_ para acessar minha conta e utilizar as funcionalidades do site.  
-**_Tasks_**:  
 
-**Pontos**:  
-**Responsáveis**:  
+**_Tasks_**:  
+- Criar página de login.
+
+- Verificar se a conta existe.
+
+- Apresentar erro caso a conta não exista.
+
+- Acessar página pós login (dashboard). 
+
+- Criar estrutura para diferenciar o usuário administrador. 
+
+- Verificar se o email foi confirmado.  
+
+**Pontos**: 8  
+**Responsáveis**: Roger Lenke e João Paulo  
 
 ----------
 
 
 **US05** - Eu, como estudante ou administrador, desejo realizar _sign out_ para sair do site com segurança.  
+  
 **_Tasks_**:  
+- Verificar se o usuário está logado.
 
-**Pontos**:  
-**Responsáveis**:  
+- Encerrar sessão.
+
+**Pontos**: 1    
+**Responsáveis**: Roger Lenke e João Paulo   
 
 ----------
 
 
-**US07** - Eu, como estudante ou administrador, desejo visualizar a página inicial do site antes de efetuar o login para obter informações sobre o site.  
+**US07** - Eu, como estudante ou administrador, desejo visualizar a página inicial do site antes de efetuar o login para obter informações sobre o site. 
+ 
 **_Tasks_**:  
+- Escolher template.
 
-**Pontos**:  
-**Responsáveis**:  
+- Aplicar template.
+
+- Adicionar informações referentes ao site. 
+
+- Criar botões de _sign in_, _sign out_.
+
+**Pontos**: 3   
+**Responsáveis**: Hugo Alves e Kairon Velozo  
 
 ----------
 
 **US08** - Eu, como administrador, desejo visualizar a página de administrador para poder gerenciar o site.  
-**_Tasks_**:  
 
-**Pontos**:  
-**Responsáveis**:  
+**_Tasks_**:  
+- Criar página de administrador.
+
+- Escolher template.
+
+- Aplicar template.
+
+**Pontos**: 3   
+**Responsáveis**: Hugo Alves e Kairon Velozo    
 
 ----------
 
 **US15** - Eu, como estudante ou administrador, desejo visualizar conteúdos para poder adquirir conhecimento.  
-**_Tasks_**:  
 
-**Pontos**:  
-**Responsáveis**:  
+**_Tasks_**:  
+- Criar página sobre o conteúdo de programação. 
+
+- Escolher template. 
+
+- Aplicar template.
+
+- Carregar os dados do conteúdo de programação do banco de dados. 
+
+- Mostrar o conteúdo de programação na página.  
+
+- Criar área dos exercícios sobre o conteúdo de programação. 
+
+**Pontos**: 5  
+**Responsáveis**: Allan Jefrey e Igor Gabriel  
 
 ----------
 
 **US17** - Eu, como administrador, desejo adicionar novos conteúdos para que os usuários tenham mais informações disponíveis para o estudo.  
-**_Tasks_**:  
 
-**Pontos**:  
-**Responsáveis**:  
+**_Tasks_**:  
+- Criar página de adição de conteúdo de programação. 
+
+- Linkar a página de adição com a página do administrador. 
+
+- Criar estrutura de conteúdo de programação no banco de dados. 
+
+- Adicionar conteúdo de programação no banco de dados.
+
+**Pontos**: 8   
+**Responsáveis**: Allan Jefrey e Igor Gabriel    
 
 ----------
 
 **US32** - Eu, como estudante ou administrador, desejo visualizar todos os conteúdos disponíveis para poder vê-los de maneira organizada.  
-**_Tasks_**:  
 
-**Pontos**:  
-**Responsáveis**:  
+**_Tasks_**:  
+- Criar página para visualizar todos os conteúdos de programação. 
+
+- Listar todos os conteúdos de programação. 
+
+- Pegar todos os conteúdos de programação do banco de dados. 
+
+- Linkar cada conteúdo de programação da lista com sua respectiva página. 
+
+- Escolher template. 
+
+- Aplicar template.
+
+**Pontos**: 5  
+**Responsáveis**: Allan Jefrey e Igor Gabriel  
 
 ----------
 
 **US12** - Eu, como administrador, desejo adicionar um novo exercício para aumentar a  diversidade abordada pelos exercícios disponíveis na plataforma.  
-**_Tasks_**:  
 
-**Pontos**:  
-**Responsáveis**:  
+**_Tasks_**:  
+- Criar página de adição de exercício. 
+
+- Linkar a página de adição com a página do administrador. 
+
+- Criar estrutura de exercício no banco de dados. 
+
+- Definir tipo do exercício em avulso ou sobre um conteúdo (e qual conteúdo relacionado a esse tipo de exercício). 
+- Adicionar exercício no banco de dados.
+
+- Adicionar casos de teste do exercício no banco de dados. 
+
+**Pontos**: 5   
+**Responsáveis**: Ronyell Henrique e Thiago Nogueira
 
 ----------
 
 **US13** - Eu, como estudante ou administrador, desejo visualizar todos os exercícios para poder elaborar uma resposta e submetê-la no sistema.  
-**_Tasks_**:  
 
-**Pontos**:  
-**Responsáveis**:  
+**_Tasks_**:  
+- Criar página para visualizar todos exercícios. 
+
+- Listar todos os exercícios. 
+
+- Pegar todos os exercícios do banco de dados. 
+- Linkar cada exercício da lista com sua respectiva página.
+
+- Verificar se o exercício não é deprecated.  
+
+**Pontos**: 5  
+**Responsáveis**: Ronyell Henrique e Thiago Nogueira  
 
 ----------
 
 **US29** - Eu, como estudante, desejo visualizar um exercício para poder respondê-lo.  
-**_Tasks_**:  
 
-**Pontos**:  
-**Responsáveis**:  
+**_Tasks_**:  
+- Criar página do exercício. 
+
+- Carregar os dados do exercício do banco de dados. 
+
+- Mostrar o exercício na página.  
+
+- Criar área de feedback. 
+
+- Criar caixa de texto para envio da resposta do exercício. 
+
+- Verificar se o exercício não é deprecated. 
+
+- Exibir pontuação ganha pelo exercício aceito.
+
+**Pontos**: 8  
+**Responsáveis**: Ronyell Henrique e Thiago Nogueira   
 
 ----------
 
