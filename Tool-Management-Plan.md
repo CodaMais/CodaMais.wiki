@@ -7,6 +7,7 @@
 |20/03/2017 |  3.0   | GitHub, ZenHub| Igor Gabriel |
 |20/03/2017 |  4.0   | Python, Django, Atom, Travis CI, Code Climate| Ronyell Henrique |
 |20/03/2017 |  5.0   | Revision| Igor Gabriel |
+|01/04/2017 |  6.0   | Coveralls| Hugo Alves |
 -----
 [1. Purpose](#1-purpose)  
 [2. Introduction](#2-introduction)  
@@ -89,9 +90,9 @@ This document aims to describe the tools used for the development of the project
 </p>
 
 
-### 10. _Code Climate_
+### 10. _Coveralls_
 
 ![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/code-climate.png)
 
-<p align="justify"><i>Code Climate</i> is a tool that uses static analysis to generate reports of points where the source code should be improved. It detects duplication, bad practices, complexity level, vulnerabilities, among others. It uses the <i>GPA</i> metric as a way to indicate the overall quality of the application code. <i>Code Climate</i> also indicates the coverage rate for tests.
+<p align="justify"><i>Coveralls</i> is a web service to help you track code coverage over time and ensure that the entire new code is covered. This service is language-agnostic and CI-agnostic.
 </p>
