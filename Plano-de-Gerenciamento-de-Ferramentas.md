@@ -7,6 +7,7 @@
 |20/03/2017 |  3.0   | GitHub, ZenHub| Igor Gabriel |
 |20/03/2017 |  4.0   | Python, Django, Atom, Travis CI, Code Climate| Ronyell Henrique |
 |20/03/2017 |  5.0   | Revisão| Igor Gabriel |
+|01/04/2017 |  6.0   | Coveralls| Hugo Alves |
 -----
 [1. Objetivo](#1-objetivo)  
 [2. Introdução](#2-introdução)  
@@ -85,8 +86,8 @@
 
 <p align="justify">O <i>Travis CI</i> oferece serviço de integração contínua em nuvem. O <i>Travis CI</i> é gratuíto para repositórios públicos, é fácil de usar e é integrado com repositórios no <i>GitHub</i>. 
 
-### 10. _Code Climate_
+### 10. _Coveralls_
 
 ![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/code-climate.png)
 
-<p align="justify">O <i>Code Climate</i> é uma ferramenta que utiliza a análise estática para gerar relatórios de pontos onde deve-se melhorar o código-fonte. Ele detecta duplicação, más práticas, nível de complexidade, vulnerabilidades, entre outros. Ele utiliza a métrica <i>GPA</i> como forma de indicar a qualidade geral do código da aplicação. O <i>Code Climate</i> também indica o índice de cobertura de testes.
+<p align="justify">O <i>Coveralls</i> é um serviço da Web com o intuito de ajudar a rastrear a cobertura de código ao longo do tempo e garantir que todo o novo código seja totalmente coberto. É agnóstico de linguagem e agnóstico de CI.
