@@ -88,6 +88,6 @@
 
 ### 10. _Coveralls_
 
-![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/code-climate.png)
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/coveralls-logo.png)
 
 <p align="justify">O <i>Coveralls</i> é um serviço da Web com o intuito de ajudar a rastrear a cobertura de código ao longo do tempo e garantir que todo o novo código seja totalmente coberto. É agnóstico de linguagem e agnóstico de CI.
