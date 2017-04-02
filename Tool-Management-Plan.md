@@ -92,7 +92,7 @@ This document aims to describe the tools used for the development of the project
 
 ### 10. _Coveralls_
 
-![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/code-climate.png)
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/coveralls-logo.png)
 
 <p align="justify"><i>Coveralls</i> is a web service to help you track code coverage over time and ensure that the entire new code is covered. This service is language-agnostic and CI-agnostic.
 </p>
