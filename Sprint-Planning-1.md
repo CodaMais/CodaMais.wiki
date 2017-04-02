@@ -17,15 +17,28 @@
 
 [2. Pairing](#2-pairing)
 
+[3. Stories Planning](#3-stories-planning)
+
 [3. Sprint Histories](#3-sprint-histories)
 
 -------
 
-## Roles
+## 1. Roles
 
-## Pairing
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint1_roles.png)
 
-## Sprint Histories  
+## 2. Pairing
+
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint1_pairing_board.png)
+
+## 3. Stories Planning
+
+In order to be able to define the stories that would be made in the first sprint , we get tasks from most of them. With this we have a more general view of the dependency between them and for this sprint we choose stories that could in the future stop the development of other stories, since the other functionalities would be dependent of these, like register, perform Log in , show contents and exercises. To punctuate the stories we assume that each point would be equivalent to approximately two hours of work.  
+
+Because no member had knowledge of the language, the pairing was defined at random, by means of a lottery. The stories that each pair would be responsible for were also defined by lottery, but each pair got stories of the same epic, such as user, exercise or content.  
+
+
+## 4. Sprint Histories  
 
 **US01** - I, as a student, wish to create an account to take advantage of CodaMais features.  
 
