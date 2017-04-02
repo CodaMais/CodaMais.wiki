@@ -17,7 +17,9 @@
 
 [2. Pareamento](#2-pareamento)
 
-[3. Histórias da _Sprint_](#3-histórias-da-sprint)
+[3. Planejamento das Histórias](#3-planejamento-das-historias)
+
+[4. Histórias da _Sprint_](#4-histórias-da-sprint)
 
 -------
 
@@ -25,7 +27,13 @@
 
 ## 2. Paremento
 
-## 3. Histórias da _Sprint_
+## 3. Planejamento das Histórias  
+
+Para podermos definir as histórias que seriam feitas na primeira _Sprint_, levantamos as _Tasks_ da maioria delas. Com isso temos uma visão mais geral da dependência entre elas e para essa _Sprint_ escolhemos histórias que futuramente poderiam travar o desenvolvimento de outras histórias, pois as outras funcionalidades seriam dependentes dessas, como fazer cadastro, realizar _Log in_, mostrar conteúdos e exercícios. Para pontuar as histórias supomos que cada ponto seria equivalente a aproximadamente duas horas de trabalho.  
+  
+Devido a nenhum integrante ter conhecimento da linguagem, o pareamento foi definido de forma aleatória, por meio de um sorteio. As histórias que cada dupla ficaria responsável também foi definida por sorteio, porém cada dupla ficou com histórias de um mesmo épico, como usuário, exercício ou conteúdo.
+
+## 4. Histórias da _Sprint_
 
 **US01** - Eu, como estudante, desejo criar uma conta para usufruir das funcionalidades do CodaMais.  
 
