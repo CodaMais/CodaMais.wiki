@@ -25,7 +25,11 @@
 
 ## 1. Papéis
 
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint1_roles.png)
+
 ## 2. Paremento
+
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint1_pairing_board.png)
 
 ## 3. Planejamento das Histórias  
 
