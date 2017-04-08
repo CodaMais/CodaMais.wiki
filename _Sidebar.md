@@ -12,7 +12,9 @@
  * **_Sprint 1_**
      * [Planejamento][Planejamento Sprint 1]
      * [Resultados][Resultados Sprint 1]
-
+* **_Sprint 2_**
+     * [Planejamento][Planejamento Sprint 2]
+     * [Resultados][Resultados Sprint 2]
 
 
 [Documento de Visão]:https://github.com/CodaMais/CodaMais/wiki/Documento-de-Vis%C3%A3o
@@ -24,7 +26,8 @@
 
 [Planejamento Sprint 1]:https://github.com/CodaMais/CodaMais/wiki/Planejamento-Sprint-1
 [Resultados Sprint 1]:https://github.com/CodaMais/CodaMais/wiki/Resultados-Sprint-1
-
+[Planejamento Sprint 2]:https://github.com/CodaMais/CodaMais/wiki/Planejamento-Sprint-2
+[Resultados Sprint 2]:https://github.com/CodaMais/CodaMais/wiki/Resultados-Sprint-2
 
 ------------------------------------------------------
 
