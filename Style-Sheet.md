@@ -8,7 +8,7 @@
 | 20/03/2017 |   3.0    |     Document Adjustment     |  João Paulo   |
 | 21/03/2017 |   4.0    |     Adding Menu             |  João Paulo   |
 | 10/04/2017 |   5.0    |   Recreating Document Structure | Roger Lenke |
-
+| 15/04/2017 | 6.0 | Adding Comments Section | Roger Lenke |
 
 ------------------------------------------------------------------------
 
@@ -26,7 +26,7 @@
 -------------------------------------------------------------------------
 
 ### 1. Code layout
-#### 1.2 Indentation
+#### 1.1 Indentation
 * 4 indentation spaces per indentation level.
 * Continuation lines should be done using _hanging indent_. When using this, there should be no arguments on the fist line.  
 
@@ -50,7 +50,110 @@ foo = long_function_name(var_one, var_two,
 foo = long_function_name(var_one, var_two, var_three, var_four)`
 ```
 * Maximum line-length is 79 characters.
+
 ### 3. Comments
+* Comments that specify a variable should start with #, followed by a single space, and end with a period. They should aways be inline, if possbile. If it isn't, they should come one line before the variable.  
+
+Yes:  
+
+```py
+x = x + 10 # Integer.
+```
+```py
+# Integer.
+x = x + 10
+```  
+
+No:  
+
+```py
+# Integer
+  
+x = x + 10
+```  
+
+```py
+#Integer
+x = x + 10
+```  
+
+```py  
+x = x + 10 #Integer
+```  
+
+```py
+x = x + 10 # Integer
+```
+
+* Comments that specify a code block should follow the same rules as variables do.  
+
+```py
+def NiceFunction(request):
+x = x + 10
+
+    # Form Fields.
+    username = forms.CharField(label=constants.USERNAME,
+                               max_length=constants.USERNAME_MAX_LENGHT)
+
+    email = forms.EmailField(label=constants.EMAIL)
+
+    password = forms.CharField(widget=forms.PasswordInput,
+                               label=_('Password'))
+
+    password_confirmation = forms.CharField(widget=forms.PasswordInput,
+                                            label=_('Password Confirmation'))
+```  
+
+* If the block is too big, consider using a comment to make the ending of the block explicit.  
+
+```py
+def OtherFunction():
+# Code block that do something very specific.
+# .... 
+# End of code block.
+```  
+
+* Comments that specify a function should be done using """ (docstrings). The starting """ should be in the same line as the start of the comment. They must have a single space after """, and end with a period. The ending """ should be one line after the end of the comment.  
+
+Yes:  
+
+```py
+""" Function to do this, 
+based on that.
+"""
+def NiceFunction(request):
+# Do something.
+```  
+
+No:  
+
+```py
+"""Function to do this,
+based on that.
+"""
+def NiceFunction(request):
+# Do something.
+```  
+
+```py
+""" Function to do this,
+based on that. """
+def NiceFunction(request):
+# Do something.
+```  
+
+```py
+""" Function to do this,
+based on that.
+"""
+
+def NiceFunction(request):
+# Do something.
+```  
+
+
+
+
 ### 4. Tests
 ### 5. Imports
 ### 6. Template Style
