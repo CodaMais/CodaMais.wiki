@@ -51,7 +51,8 @@ foo = long_function_name(var_one, var_two, var_three, var_four)`
 ```
 * Maximum line-length is 79 characters.
 
-### 3. Comments
+### 2. Comments  
+#### 2.1 Variable Comments  
 * Comments that specify a variable should start with #, followed by a single space, and end with a period. They should aways be inline, if possbile. If it isn't, they should come one line before the variable.  
 
 Yes:  
@@ -84,7 +85,7 @@ x = x + 10 #Integer
 ```py
 x = x + 10 # Integer
 ```
-
+#### 2.2 Code blocks comments  
 * Comments that specify a code block should follow the same rules as variables do.  
 
 ```py
@@ -112,6 +113,7 @@ def OtherFunction():
 # .... 
 # End of code block.
 ```  
+#### 2.3 Function comments
 
 * Comments that specify a function should be done using """ (docstrings). The starting """ should be in the same line as the start of the comment. They must have a single space after """, and end with a period. The ending """ should be one line after the end of the comment.  
 
