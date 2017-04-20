@@ -10,19 +10,19 @@
 | 10/04/2017 |   5.0    |   Recreating Document Structure | Roger Lenke |
 | 15/04/2017 | 6.0 | Adding Comments Section | Roger Lenke |
 |20/04/2017| 7.0 | Adding Logging Section | Roger Lenke |
+|20/04/2017| 8.0 | Adding Imports Section | Roger Lenke |
 ------------------------------------------------------------------------
 
 [1. Code layout](#1-code-layout)       
 [2. Comments](#2-comments)    
 [3. Logging](#3-logging)  
-[4. Tests](#4-tests)    
-[5. Imports](#4-imports)    
-[6. Template Style](#5-template-style)    
-[7. View Style](#7-view-style)     
-[8. Model Style](#8-model-style)    
-[9. Use of django.conf.settings](#9-use-of-django.conf.settings)     
-[10. Decision Structures](#10-decision-structures)     
-[11. Miscellaneous](#11-miscellaneous)    
+[4. Imports](#4-imports)    
+[5. Template Style](#5-template-style)    
+[6. View Style](#6-view-style)     
+[7. Model Style](#7-model-style)    
+[8. Use of django.conf.settings](#8-use-of-django.conf.settings)     
+[9. Decision Structures](#9-decision-structures)     
+[10. Miscellaneous](#10-miscellaneous)    
 
 -------------------------------------------------------------------------
 
@@ -174,13 +174,75 @@ def my_view(request, arg1, arg):
         logger.debug('Something went wrong!')
 ```
 
-### 4. Tests
-### 5. Imports
-### 6. Template Style
-### 7. View Style
-### 8. Model Style
-### 9. Use of `django.conf.settings`
-### 10. Decision Structures
+### 4. Imports  
+* Imports should be separated in groups: standard library, third-party libraries, other Django components and local Django components.  
+
+Yes:
+```py
+# standard library
+import json
+from itertools import chain
+
+# third-party
+import bcrypt
+```  
+
+No:  
+```py
+# third-party
+import bcrypt
+
+# standard library
+import json
+from itertools import chain
+```
+```py
+# third-party
+import bcrypt
+# standard library
+import json
+from itertools import chain
+```
+```py
+import bcrypt
+import json
+from itertools import chain
+```  
+* Multiple imports from the same module should be grouped using parentheses. Use a trailing comma after the last import in this case.  
+
+Yes:  
+
+```py
+from django.http.response import (
+    Http404, HttpResponse, HttpResponseNotAllowed, StreamingHttpResponse,
+    cookie,
+)
+```
+No:  
+```py
+from django.http.response import (
+    Http404, HttpResponse, HttpResponseNotAllowed, StreamingHttpResponse,
+    cookie
+)
+```
+```py
+from django.http.response import (
+    Http404, HttpResponse, HttpResponseNotAllowed, StreamingHttpResponse,
+    cookie,)
+```
+```py
+from django.http.response import (Http404, 
+    HttpResponse,
+    HttpResponseNotAllowed, StreamingHttpResponse,
+    cookie,
+)
+```
+
+### 5. Template Style
+### 6. View Style
+### 7. Model Style
+### 8. Use of `django.conf.settings`
+### 9. Decision Structures
 ### 11. Miscellaneous
 ### 12. References
   * [1]: [Django Project Style Guide](https://docs.djangoproject.com/en/1.10/internals/contributing/writing-code/coding-style/)
