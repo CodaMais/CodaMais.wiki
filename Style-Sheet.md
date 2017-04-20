@@ -11,6 +11,7 @@
 | 15/04/2017 | 6.0 | Adding Comments Section | Roger Lenke |
 |20/04/2017| 7.0 | Adding Logging Section | Roger Lenke |
 |20/04/2017| 8.0 | Adding Imports Section | Roger Lenke |
+|20/04/2017| 9.0 | Adding Decision Structures | Roger Lenke |
 ------------------------------------------------------------------------
 
 [1. Code layout](#1-code-layout)       
@@ -51,6 +52,34 @@ foo = long_function_name(var_one, var_two,
 foo = long_function_name(var_one, var_two, var_three, var_four)`
 ```
 * Maximum line-length is 79 characters.
+
+#### 1.2 Decision Structures
+
+* All decision structures must be finished with an else. If the else is not applicable, create a else with "pass" inside.
+
+Yes:
+```py
+def NiceFunction(number):
+    if number is not 1:
+        # Code.
+    else:
+        # Code
+```
+```py
+def NiceFunction(number):
+    if number is not 1:
+        # Code.
+    else:
+        pass
+```
+
+No:
+
+```py
+def NiceFunction(number):
+    if number is not 1:
+        # Code.
+```
 
 ### 2. Comments  
 #### 2.1 Variable Comments  
