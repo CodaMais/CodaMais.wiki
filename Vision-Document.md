@@ -3,16 +3,16 @@
 | Date       | Version | Description                                                               | Author(s)                               |
 |------------|--------|--------------------------------------------------------------------------|-----------------------------------------|
 | 17/03/2017 | 1.0    | Document Opening.                                                   | Thiago Freire                           |
-| 18/03/2017 | 1.1    | Introduction.                                                              | Thiago Freire, Roger Lenke e João Paulo |
-| 18/03/2017 | 1.2    | Product Overview.                                                  | Roger Lenke e João Paulo                |
-| 18/03/2017 | 1.3    | User Positioning and View.                                       | Thiago Freire                           |
-| 18/03/2017 | 1.4    | Main User Needs and Environment.                           | Ronyell                                 |
-| 18/03/2017 | 1.5    | Competition Alternatives.                                               | João Paulo e Igor Gabriel               |
-| 18/03/2017 | 1.6    | Review, Complements and Scope.                                           | Allan Jefrey                            |
-| 18/03/2017 | 1.7    | Resources.                                                                | Kairon Velozo                           |
-| 18/03/2017 | 1.8    | Involved.                                                              | João Paulo                              |
-| 19/03/2017 | 1.9    | Business Opportunity, Product Position Judgment and Complements. | Allan Jefrey                            |
-| 20/03/2017 | 2.0    | Non-Functional Requirements. | Kairon Velozo                            |
+| 18/03/2017 | 2.0    | Introduction.                                                              | Thiago Freire, Roger Lenke e João Paulo |
+| 18/03/2017 | 3.0    | Product Overview.                                                  | Roger Lenke e João Paulo                |
+| 18/03/2017 | 4.0    | User Positioning and View.                                       | Thiago Freire                           |
+| 18/03/2017 | 5.0    | Main User Needs and Environment.                           | Ronyell                                 |
+| 18/03/2017 | 6.0    | Competition Alternatives.                                               | João Paulo e Igor Gabriel               |
+| 18/03/2017 | 7.0    | Review, Complements and Scope.                                           | Allan Jefrey                            |
+| 18/03/2017 | 8.0    | Resources.                                                                | Kairon Velozo                           |
+| 18/03/2017 | 9.0    | Involved.                                                              | João Paulo                              |
+| 19/03/2017 | 10.0    | Business Opportunity, Product Position Judgment and Complements. | Allan Jefrey                            |
+| 20/03/2017 | 11.0    | Non-Functional Requirements. | Kairon Velozo                            |
 
 ## Summary
 
