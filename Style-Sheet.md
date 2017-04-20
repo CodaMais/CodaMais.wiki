@@ -14,7 +14,7 @@
 
 [1. Code layout](#1-code-layout)       
 [2. Comments](#2-comments)    
-[3. Logging](#3-logging)
+[3. Logging](#3-logging)  
 [4. Tests](#4-tests)    
 [5. Imports](#4-imports)    
 [6. Template Style](#5-template-style)    
