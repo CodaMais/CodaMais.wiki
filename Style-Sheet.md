@@ -53,33 +53,6 @@ foo = long_function_name(var_one, var_two, var_three, var_four)`
 ```
 * Maximum line-length is 79 characters.
 
-#### 1.2 Decision Structures
-
-* All decision structures must be finished with an else. If the else is not applicable, create a else with "pass" inside.
-
-Yes:
-```py
-def NiceFunction(number):
-    if number is not 1:
-        # Code.
-    else:
-        # Code
-```
-```py
-def NiceFunction(number):
-    if number is not 1:
-        # Code.
-    else:
-        pass
-```
-
-No:
-
-```py
-def NiceFunction(number):
-    if number is not 1:
-        # Code.
-```
 
 ### 2. Comments  
 #### 2.1 Variable Comments  
@@ -271,7 +244,35 @@ from django.http.response import (Http404,
 ### 6. View Style
 ### 7. Model Style
 ### 8. Use of `django.conf.settings`
-### 9. Decision Structures
+### 9. Decision Structures  
+
+* All decision structures must be finished with an else. If the else is not applicable, create a else with "pass" inside.
+
+Yes:
+```py
+def NiceFunction(number):
+    if number is not 1:
+        # Code.
+    else:
+        # Code
+```
+```py
+def NiceFunction(number):
+    if number is not 1:
+        # Code.
+    else:
+        pass
+```
+
+No:
+
+```py
+def NiceFunction(number):
+    if number is not 1:
+        # Code.
+```
+
+
 ### 11. Miscellaneous
 ### 12. References
   * [1]: [Django Project Style Guide](https://docs.djangoproject.com/en/1.10/internals/contributing/writing-code/coding-style/)
