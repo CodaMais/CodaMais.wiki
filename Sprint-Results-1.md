@@ -28,12 +28,15 @@
 **Completed Points:** | 46 |
 
 ## 2. _Velocity_
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Sprint1_velocity)
 
 
 ## 3. Retrospective
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Sprint1_retrospective.png)
 
 
-## 4. Knowledge Board
+## 4. Knowledge Board 
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Sprint1_knowledgeBoard.png)
 
 
 ## 5. Scrum Master Analysis
