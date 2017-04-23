@@ -9,3 +9,31 @@
 [5. Scrum Master Analysis](#5-scrum-master-analysis)
 
 -------------
+
+## 1. Sprint Close
+
+| Planned stories       | Status | 
+|------------|--------|
+| US01 | Completed    | 
+| US04 | Completed    | 
+| US05 | Completed    | 
+| US15 | Uncompleted    | 
+| US17 | Completed    | 
+| US32 | Uncompleted    | 
+| US12 | Completed    | 
+| US29 | Completed    | 
+| US13 | Completed    | 
+| US08 | Completed    | 
+| US07 | Completed    |  
+**Completed Points:** | 46 |
+
+## 2. _Velocity_
+
+
+## 3. Retrospective
+
+
+## 4. Knowledge Board
+
+
+## 5. Scrum Master Analysis
