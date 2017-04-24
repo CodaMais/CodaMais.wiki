@@ -12,6 +12,9 @@
  * **_Sprint 1_**
      * [Planning][Sprint Planning 1]
      * [Results][Sprint Results 1]
+ * **_Sprint 2_**
+     * [Planning][Sprint Planning 2]
+     * [Results][Sprint Results 2]
 
 
 [Vision Document]:https://github.com/CodaMais/CodaMais/wiki/Vision-Document
@@ -23,3 +26,5 @@
 
 [Sprint Planning 1]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Planning-1
 [Sprint Results 1]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Results-1
+[Sprint Planning 2]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Planning-2
+[Sprint Results 2]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Results-2
