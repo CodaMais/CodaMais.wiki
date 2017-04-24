@@ -23,7 +23,7 @@
 **Completed Points:** | 38 |
 
 ## 2. _Velocity_
-![Remotos]()
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint_2_knowledge.png)
 
 
 ## 3. Retrospective
