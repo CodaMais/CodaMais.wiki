@@ -27,7 +27,7 @@
 
 
 ## 3. Retrospective
-![Remotos]()
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint_2_retrospective.png)
 
 
 ## 4. Knowledge Board 
