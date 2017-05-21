@@ -32,12 +32,13 @@
 
 ## 3. Stories Planning
 
-
+In this sprint the stories were defined according to their importance for the next sprint.With this criterion, the stories chosen were: US15 - EarnAchievement, US33 - LockTopic, US34 - ChooseBestAnswer and TS01 - ApplyTemplate.
+In addition to these stories the team chose to add a technical story, which was responsible for resolving issues that needed to be solved.   
 
 ## 4. Sprint Stories  
 
 
-**US27** - I, as an user, want to get achievements tocComplete the achievements of the platform and track my income.
+**US27** - I, as an user, want to get achievements to Complete the achievements of the platform and track my income.
 
 **Tasks**:  
 - Define achievements.
@@ -99,4 +100,4 @@
 - Modify landingpage image.
 
 **Points**: 8   
-**Responsible**: João Paulo and Thiago Nogueira.
+**Responsible**: João Paulo and Ronyell.
