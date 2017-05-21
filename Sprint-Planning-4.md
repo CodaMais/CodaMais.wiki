@@ -33,6 +33,7 @@
 ## 3. Stories Planning
 
 In this sprint the stories were defined according to their importance for the next sprint.With this criterion, the stories chosen were: US15 - EarnAchievement, US33 - LockTopic, US34 - ChooseBestAnswer and TS01 - ApplyTemplate.
+
 In addition to these stories the team chose to add a technical story, which was responsible for resolving issues that needed to be solved.   
 
 ## 4. Sprint Stories  
