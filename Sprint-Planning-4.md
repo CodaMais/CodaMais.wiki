@@ -24,6 +24,7 @@
 
 ## 1. Roles
 
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint4_roles.png)
 
 ## 2. Pairing
 
