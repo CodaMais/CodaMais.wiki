@@ -14,22 +14,21 @@
 
 | Planned stories       | Status | 
 |------------|--------|
-| US27 |    | 
-| US33 |     | 
-| US34 |     | 
-| TS01 |   | 
-**Completed Points:** | 46 |
+| US27 | Completed   | 
+| US33 | Completed    | 
+| US34 | Completed    | 
+| TS01 | Completed  | 
+**Completed Points:** | 37 |
 
 ## 2. _Velocity_
 
-
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint4_velocity.png)
 
 ## 3. Retrospective
 
-
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint4_retrospective.png)
 
 ## 4. Knowledge Board 
-
 
 
 ## 5. Scrum Master Analysis
