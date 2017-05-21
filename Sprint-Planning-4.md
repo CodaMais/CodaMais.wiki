@@ -24,11 +24,10 @@
 
 ## 1. Roles
 
-![Remotos]()
 
 ## 2. Pairing
 
-![Remotos]()
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint4_pairing_board.png)
 
 ## 3. Stories Planning
 
