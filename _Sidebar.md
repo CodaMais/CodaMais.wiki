@@ -1,7 +1,5 @@
 ![logo](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/logo.png)
 
------------
-
 ## **Documents**
 
  * **[Vision Document][Vision Document]**
@@ -25,8 +23,6 @@
  ### **_Sprint 4_**
  * **[Planning][Sprint Planning 4]**
  * **[Results][Sprint Results 4]**
-
------------
 
 [Vision Document]:https://github.com/CodaMais/CodaMais/wiki/Vision-Document
 [Methodologies]:https://github.com/CodaMais/CodaMais/wiki/Methodologies
