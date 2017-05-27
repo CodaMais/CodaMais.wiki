@@ -1,3 +1,5 @@
+![logo](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/logo.png)
+
 **Documents**
 
  * [Vision Document][Vision Document]
