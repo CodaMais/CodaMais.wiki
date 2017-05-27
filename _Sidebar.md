@@ -2,27 +2,27 @@
 
 ## **Documents**
 
- * [Vision Document][Vision Document]
- * [Methodologies][Methodologies]
- * [Software Configuration Management Plan][Software Configuration Management Plan]
- * [Release Planning][Release Planning]
- * [Style Sheet][Style Sheet]
- * [Tool Management Plan][Tool Management Plan]
+ * **[Vision Document][Vision Document]**
+ * **[Methodologies][Methodologies]**
+ * **[Software Configuration Management Plan][Software Configuration Management Plan]**
+ * **[Release Planning][Release Planning]**
+ * **[Style Sheet][Style Sheet]**
+ * **[Tool Management Plan][Tool Management Plan]**
 
 ## **Sprints**
 
  ### **_Sprint 1_**
- * [Planning][Sprint Planning 1]
- * [Results][Sprint Results 1]
+ * **[Planning][Sprint Planning 1]**
+ * **[Results][Sprint Results 1]**
  ### **_Sprint 2_**
- * [Planning][Sprint Planning 2]
- * [Results][Sprint Results 2]
+ * **[Planning][Sprint Planning 2]**
+ * **[Results][Sprint Results 2]**
  ### **_Sprint 3_**
- * [Planning][Sprint Planning 3]
- * [Results][Sprint Results 3]
+ * **[Planning][Sprint Planning 3]**
+ * **[Results][Sprint Results 3]**
  ### **_Sprint 4_**
- * [Planning][Sprint Planning 4]
- * [Results][Sprint Results 4]
+ * **[Planning][Sprint Planning 4]**
+ * **[Results][Sprint Results 4]**
 
 
 [Vision Document]:https://github.com/CodaMais/CodaMais/wiki/Vision-Document
