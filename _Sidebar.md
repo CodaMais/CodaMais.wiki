@@ -1,6 +1,6 @@
 ![logo](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/logo.png)
 
-**Documents**
+## **Documents**
 
  * [Vision Document][Vision Document]
  * [Methodologies][Methodologies]
@@ -9,20 +9,20 @@
  * [Style Sheet][Style Sheet]
  * [Tool Management Plan][Tool Management Plan]
 
-**Sprints**
+## **Sprints**
 
- * **_Sprint 1_**
-     * [Planning][Sprint Planning 1]
-     * [Results][Sprint Results 1]
- * **_Sprint 2_**
-     * [Planning][Sprint Planning 2]
-     * [Results][Sprint Results 2]
-* **_Sprint 3_**
-     * [Planning][Sprint Planning 3]
-     * [Results][Sprint Results 3]
-* **_Sprint 4_**
-     * [Planning][Sprint Planning 4]
-     * [Results][Sprint Results 4]
+ ### **_Sprint 1_**
+ * [Planning][Sprint Planning 1]
+ * [Results][Sprint Results 1]
+ ### **_Sprint 2_**
+ * [Planning][Sprint Planning 2]
+ * [Results][Sprint Results 2]
+ ### **_Sprint 3_**
+ * [Planning][Sprint Planning 3]
+ * [Results][Sprint Results 3]
+ ### **_Sprint 4_**
+ * [Planning][Sprint Planning 4]
+ * [Results][Sprint Results 4]
 
 
 [Vision Document]:https://github.com/CodaMais/CodaMais/wiki/Vision-Document
