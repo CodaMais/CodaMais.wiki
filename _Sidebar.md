@@ -1,4 +1,4 @@
-# <center>**Coda Mais**</center>
+<h1 align="center">Coda Mais</h1>
 
 ![logo](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/logo.png)
 
