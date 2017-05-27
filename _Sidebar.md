@@ -1,27 +1,30 @@
-**Documents**
+<h1 align="center">Coda Mais</h1>
 
- * [Vision Document][Vision Document]
- * [Methodologies][Methodologies]
- * [Software Configuration Management Plan][Software Configuration Management Plan]
- * [Release Planning][Release Planning]
- * [Style Sheet][Style Sheet]
- * [Tool Management Plan][Tool Management Plan]
+![logo](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/logo.png)
 
-**Sprints**
+## **Documents**
 
- * **_Sprint 1_**
-     * [Planning][Sprint Planning 1]
-     * [Results][Sprint Results 1]
- * **_Sprint 2_**
-     * [Planning][Sprint Planning 2]
-     * [Results][Sprint Results 2]
-* **_Sprint 3_**
-     * [Planning][Sprint Planning 3]
-     * [Results][Sprint Results 3]
-* **_Sprint 4_**
-     * [Planning][Sprint Planning 4]
-     * [Results][Sprint Results 4]
+ * **[Vision Document][Vision Document]**
+ * **[Methodologies][Methodologies]**
+ * **[Software Configuration Management Plan][Software Configuration Management Plan]**
+ * **[Release Planning][Release Planning]**
+ * **[Style Sheet][Style Sheet]**
+ * **[Tool Management Plan][Tool Management Plan]**
 
+## **Sprints**
+
+ ### **_Sprint 1_**
+ * **[Planning][Sprint Planning 1]**
+ * **[Results][Sprint Results 1]**
+ ### **_Sprint 2_**
+ * **[Planning][Sprint Planning 2]**
+ * **[Results][Sprint Results 2]**
+ ### **_Sprint 3_**
+ * **[Planning][Sprint Planning 3]**
+ * **[Results][Sprint Results 3]**
+ ### **_Sprint 4_**
+ * **[Planning][Sprint Planning 4]**
+ * **[Results][Sprint Results 4]**
 
 [Vision Document]:https://github.com/CodaMais/CodaMais/wiki/Vision-Document
 [Methodologies]:https://github.com/CodaMais/CodaMais/wiki/Methodologies
