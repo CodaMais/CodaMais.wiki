@@ -1,4 +1,5 @@
 <p align="center"> <img src="https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/logo_big.png"> </p>
+
 ## Team
 
 |               Member              |           Email           |       GitHub      |
