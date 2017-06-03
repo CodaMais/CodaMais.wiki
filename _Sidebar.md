@@ -41,3 +41,4 @@
 [Sprint Results 3]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Results-3
 [Sprint Planning 4]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Planning-4
 [Sprint Results 4]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Results-4
+[Sprint Planning 5]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Planning-5
