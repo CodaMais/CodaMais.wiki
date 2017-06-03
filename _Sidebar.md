@@ -27,7 +27,6 @@
  * **[Results][Sprint Results 4]**
  ### **_Sprint 5_**
  * **[Planning][Sprint Planning 5]**
- * **[Results][Sprint Results 5]**
 
 [Vision Document]:https://github.com/CodaMais/CodaMais/wiki/Vision-Document
 [Methodologies]:https://github.com/CodaMais/CodaMais/wiki/Methodologies
