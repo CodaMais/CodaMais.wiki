@@ -32,10 +32,9 @@
 
 ## 4. Knowledge Board 
 
-![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Sprint5_Conhecimento.png)
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Sprint5_Humor.png)
 
 ## 5. Scrum Master Analysis
 
 Despite the problems pointed out during the sprint as members' time and planning errors, the sprint had all of its stories completed.
-
-It was seen that in this sprint, the team completed fewer points than the team's velocity. This happened because during the planning the team preferred to reduce the points by predicting problems related to the time available to carry out the work.
+It was a good and productive Sprint.
