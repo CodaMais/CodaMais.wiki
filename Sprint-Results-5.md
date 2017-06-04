@@ -24,15 +24,15 @@
 
 ## 2. _Velocity_
 
-![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint4_velocity.png)
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Sprint5_Velocity.png)
 
 ## 3. Retrospective
 
-![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint4_retrospective.png)
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Sprint5_Retrospective.png)
 
 ## 4. Knowledge Board 
 
-![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint4_knowledge.png)
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Sprint5_Conhecimento.png)
 
 ## 5. Scrum Master Analysis
 
