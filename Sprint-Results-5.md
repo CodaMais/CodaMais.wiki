@@ -32,7 +32,7 @@
 
 ## 4. Knowledge Board 
 
-![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Sprint5_Humor.png)
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/Sprint5__Humor.png)
 
 ## 5. Scrum Master Analysis
 
