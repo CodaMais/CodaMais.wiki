@@ -18,7 +18,7 @@
 
 [3. Stories Planning](#3-stories-planning)
 
-[3. Sprint Histories](#3-sprint-histories)
+[4. Sprint Stories](#4-sprint-stories)
 
 -------
 
