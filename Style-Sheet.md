@@ -162,7 +162,7 @@ based on that.
 def NiceFunction(request):
 # Do something.
 ```  
-#### 2.4. File comments
+#### 2.4. File comments (HEADERS)
 Comments that specify a file should be made using docstrings. The initial ''' should have a line above the beginning of the comment. The comment begins after an indentation. The end ''' should be one line after the end of the comment.
 
 Yes:  
