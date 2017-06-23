@@ -25,7 +25,7 @@
 
 In this sprint, the stories were set according to their importance for the next sprint. With this criterion, the selected stories were: US11-Feedback, US21-AnswerTopic, US22-DeleteTopic, US23-DeleteAnswer, US25-SeeRanking, US35-FilterExercise.
 
-In addition to these stories, the team had to complete two stories that were left over from the previous sprint debts US15-SeeProgrammingTheory, 
+In addition to these stories, the team had to complete two stories that were left over from the previous sprint debts US15-SeeProgrammingTheory and US32-SeeAllProgrammingTheory.
 
 
 ## 4. Sprint Stories  
