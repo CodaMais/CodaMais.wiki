@@ -23,7 +23,7 @@
 
 ## 3. Stories Planning
 
-
+In this sprint the stories were defined according to their importance for the next sprint.With this criterion, the stories chosen were: US11-Exercise Feedback, US21-AnswerTopic, US22-DeleteTopic, US23-DeleteAnswer, US25-SeeRanking, US35-FilterExercise.
 
 ## 4. Sprint Stories  
 
