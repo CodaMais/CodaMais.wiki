@@ -23,7 +23,10 @@
 
 ## 3. Stories Planning
 
-In this sprint the stories were defined according to their importance for the next sprint.With this criterion, the stories chosen were: US11-Exercise Feedback, US21-AnswerTopic, US22-DeleteTopic, US23-DeleteAnswer, US25-SeeRanking, US35-FilterExercise.
+In this sprint, the stories were set according to their importance for the next sprint. With this criterion, the selected stories were: US11-Feedback, US21-AnswerTopic, US22-DeleteTopic, US23-DeleteAnswer, US25-SeeRanking, US35-FilterExercise.
+
+In addition to these stories, the team had to complete two stories that were left over from the previous sprint debts US15-SeeProgrammingTheory, 
+
 
 ## 4. Sprint Stories  
 
@@ -110,7 +113,7 @@ In this sprint the stories were defined according to their importance for the ne
 
 ----------
 
-**US20** - I, as an user, want to filter exercises display to facilitate search.
+**US35** - I, as an user, want to filter exercises display to facilitate search.
 
 **Tasks**:  
 - Apply exercise listing template
@@ -121,3 +124,43 @@ In this sprint the stories were defined according to their importance for the ne
 
 **Points**: 5   
 **Responsible**: Thiago Freire and João Paulo.
+
+----------
+
+**US15** - I, as an user, want to view contents to improve my knowledge.
+
+
+**Tasks**:  
+- Create page on the programming content.
+
+- Choose template.
+
+- Apply template.
+
+- Load the data from the programming content of the database.
+
+- Show the programming content on the page.
+
+  Create exercises area on the programming content.**Points**: 5   
+**Responsible**: Allan Nobre e Igor Gabriel
+
+----------
+
+**US32** - I, as an user, want to view content choose one and learn more about it.
+
+**Tasks**:  
+
+- Create page to view all programming content.
+
+- List all programming content.
+
+- Get all the programming contents of the database.
+
+- Link each programming content in the list with its respective page.
+
+- Choose template.
+
+- Apply template..
+
+  Create exercises area on the programming content.**Points**: 5   
+**Responsible**: Allan Nobre e Igor Gabriel
