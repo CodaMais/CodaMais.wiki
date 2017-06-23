@@ -13,23 +13,13 @@
 **Total Points**: 52
 
 -------
-[1. Roles](#1-roles)
-
-[2. Pairing](#2-pairing)
-
-[3. Stories Planning](#3-stories-planning)
-
-[3. Sprint Histories](#3-sprint-histories)
-
--------
-
 ## 1. Roles
 
-![Remotos]()
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint3_roles.png)
 
 ## 2. Pairing
 
-![Remotos]()
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint3_pairing_board.png)
 
 ## 3. Stories Planning
 
