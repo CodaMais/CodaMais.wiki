@@ -30,6 +30,8 @@
  * **[Results][Sprint Results 5]**
  ### **_Sprint 6_**
  * **[Planning][Sprint Planning 6]**
+ * **[Results][Sprint Results 6]**
+
 
 [Vision Document]:https://github.com/CodaMais/CodaMais/wiki/Vision-Document
 [Methodologies]:https://github.com/CodaMais/CodaMais/wiki/Methodologies
@@ -49,3 +51,4 @@
 [Sprint Planning 5]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Planning-5
 [Sprint Results 5]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Results-5
 [Sprint Planning 6]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Planning-6
+[Sprint Results 6]:https://github.com/CodaMais/CodaMais/wiki/Sprint-Results-6
