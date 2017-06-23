@@ -24,10 +24,10 @@
 
 ## 1. Roles
 
-![Remotos]
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/roles_6.png)
 ## 2. Pairing
 
-![Remotos]
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/pairing.png)
 ## 3. Stories Planning
 
 In this sprint the stories were planned according to what was still in the backlog. With this criterion, the stories were: US42-CodeDefaultInExercise and US44-ForumPage.
