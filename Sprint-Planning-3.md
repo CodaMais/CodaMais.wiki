@@ -13,26 +13,19 @@
 **Total Points**: 52
 
 -------
-[1. Roles](#1-roles)
-
-[2. Pairing](#2-pairing)
-
-[3. Stories Planning](#3-stories-planning)
-
-[3. Sprint Histories](#3-sprint-histories)
-
--------
-
 ## 1. Roles
 
-![Remotos]()
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint3_roles.png)
 
 ## 2. Pairing
 
-![Remotos]()
+![Remotos](https://raw.githubusercontent.com/wiki/CodaMais/CodaMais/images/sprint3_pairing_board.png)
 
 ## 3. Stories Planning
 
+In this sprint, the stories were set according to their importance for the next sprint. With this criterion, the selected stories were: US11-Feedback, US21-AnswerTopic, US22-DeleteTopic, US23-DeleteAnswer, US25-SeeRanking, US35-FilterExercise.
+
+In addition to these stories, the team had to complete two stories that were left over from the previous sprint debts US15-SeeProgrammingTheory and US32-SeeAllProgrammingTheory.
 
 
 ## 4. Sprint Stories  
@@ -120,7 +113,7 @@
 
 ----------
 
-**US20** - I, as an user, want to filter exercises display to facilitate search.
+**US35** - I, as an user, want to filter exercises display to facilitate search.
 
 **Tasks**:  
 - Apply exercise listing template
@@ -131,3 +124,43 @@
 
 **Points**: 5   
 **Responsible**: Thiago Freire and João Paulo.
+
+----------
+
+**US15** - I, as an user, want to view contents to improve my knowledge.
+
+
+**Tasks**:  
+- Create page on the programming content.
+
+- Choose template.
+
+- Apply template.
+
+- Load the data from the programming content of the database.
+
+- Show the programming content on the page.
+
+  Create exercises area on the programming content.**Points**: 5   
+**Responsible**: Allan Nobre e Igor Gabriel
+
+----------
+
+**US32** - I, as an user, want to view content choose one and learn more about it.
+
+**Tasks**:  
+
+- Create page to view all programming content.
+
+- List all programming content.
+
+- Get all the programming contents of the database.
+
+- Link each programming content in the list with its respective page.
+
+- Choose template.
+
+- Apply template..
+
+  Create exercises area on the programming content.**Points**: 5   
+**Responsible**: Allan Nobre e Igor Gabriel
