@@ -19,9 +19,9 @@
 | US11 | Completed  |
 | US21 | Completed  |
 | US22 | Completed  | 
-| TS23 | Completed  |
-| TS25 | Completed  |
-| TS35 | Completed  | 
+| US23 | Completed  |
+| US25 | Completed  |
+| US35 | Completed  | 
 **Completed Points:** | 52 |
 
 ## 2. _Velocity_
