@@ -163,39 +163,39 @@ def NiceFunction(request):
 # Do something.
 ```  
 #### 2.4. File comments (HEADERS)
-Comments that specify a file should be made using docstrings. The initial  """ should have a line above the beginning of the comment. The comment begins after an indentation. The end """ should be one line after the end of the comment.
+Comments that specify a file should be made using docstrings. The initial  ''' should have a line above the beginning of the comment. The comment begins after an indentation. The end ''' should be one line after the end of the comment.
 
 Yes:  
 
 ```py
-"""
+'''
     Copyright (C) 2017, CodaMais.
     License: GNU General Public License v3.0, see LICENSE.txt
     App: forum
     File: models.py
     Contains all classes related to the forum, it is django's default to keep all models in single file.
-"""
+'''
 ``` 
 
 No:  
 
 ```py
-""" Copyright (C) 2017, CodaMais.
+''' Copyright (C) 2017, CodaMais.
     License: GNU General Public License v3.0, see LICENSE.txt
     App: forum
     File: models.py
     Contains all classes related to the forum, it is django's default to keep all models in single file.
-"""
+'''
 ``` 
 
 ```py
-""" 
+''' 
 Copyright (C) 2017, CodaMais.
 License: GNU General Public License v3.0, see LICENSE.txt
 App: forum
 File: models.py
 Contains all classes related to the forum, it is django's default to keep all models in single file.
-"""
+'''
 ``` 
 ### 3. Logging
 
