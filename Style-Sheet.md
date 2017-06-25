@@ -125,14 +125,13 @@ def OtherFunction():
 ```  
 #### 2.3 Function comments
 
-* Comments that specify a function should be done using """ (docstrings). The starting """ should be in the same line as the start of the comment. They must have a single space after """, and end with a period. The ending """ should be one line after the end of the comment.  
+* Comments that specify a function must be done using '#'. The initial '#' must be on the same line as the start of the comment. They should have a single space after '#' and end with a period. Each subsequent line must follow the same rules.  
 
 Yes:  
 
 ```py
-""" Function to do this, 
-based on that.
-"""
+# Function to do this, 
+# based on that.
 def NiceFunction(request):
 # Do something.
 ```  
@@ -140,24 +139,22 @@ def NiceFunction(request):
 No:  
 
 ```py
-"""Function to do this,
-based on that.
-"""
+#Function to do this,
+#based on that.
 def NiceFunction(request):
 # Do something.
 ```  
 
 ```py
-""" Function to do this,
-based on that. """
+# Function to do this,
+# based on that
 def NiceFunction(request):
 # Do something.
 ```  
 
 ```py
-""" Function to do this,
-based on that.
-"""
+# Function to do this,
+# based on that.
 
 def NiceFunction(request):
 # Do something.
